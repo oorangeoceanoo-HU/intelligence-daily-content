@@ -1,0 +1,859 @@
+{
+  "schemaVersion": 2,
+  "publishedAt": "2026-11-30T02:00:00.000Z",
+  "issue": {
+    "id": "daily-public-2026-11-30",
+    "date": "2026-11-30",
+    "userId": "public",
+    "cards": [
+      {
+        "id": "draft-real-xinhua-world-r0qs09",
+        "title": "伊朗海军：霍尔木兹海峡将继续保持关闭状态",
+        "oneLine": "政策变化：据伊朗伊斯兰共和国通讯社报道，伊朗海军司令伊拉尼29日表示，霍尔木兹海峡将继续保持关闭状态，直至伊朗的敌人承认伊朗国家地位并尊重伊朗人民。",
+        "importance": "S",
+        "credibility": "主流媒体",
+        "tags": [
+          "S",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "伊拉尼当天在一场活动上表示，针对伊朗的海上封锁“已被打破”，“‘封锁’一词必须永远从伊朗敌人的词汇中删除”。伊拉尼还表示，伊朗海军已做好与敌人对抗的准备。他同时指责外部势力破坏地区安全，并呼吁地区国家不要支持危害地区安全的行为。",
+          "keyProgress": "伊朗海军：霍尔木兹海峡将继续保持关闭状态。伊朗海军：霍尔木兹海峡将继续保持关闭状态",
+          "whyItMatters": "“霍尔木兹海峡局势”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在伊朗、霍尔木兹海峡，“霍尔木兹海峡局势”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看霍尔木兹海峡实际通航量、油价和保险成本是否继续变化，以及美伊双方是否出现新的正式行动。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261129/f9caf65f419b44c88b58ce69e108ca98/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-11-29T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-11-30T11:18:08.506Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-11-30T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-dduiyg",
+        "title": "美国大洛杉矶地区发生5级地震及数十次余震",
+        "oneLine": "风险提醒：美国加利福尼亚州大洛杉矶地区28日发生5级地震及数十次余震，目前尚无重大建筑物损失及人员伤亡报告。",
+        "importance": "S",
+        "credibility": "主流媒体",
+        "tags": [
+          "S",
+          "mustKnow",
+          "risk",
+          "industry",
+          "world",
+          "policy",
+          "disaster"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "risk",
+        "body": {
+          "background": "据当地媒体报道，这是过去12年来大洛杉矶地区发生的最强地震，当地许多居民报告称感受到强烈震动。” 洛杉矶市长卡伦·巴斯也在社交媒体上表示，尚未收到关键基础设施遭受重大损坏的报告。洛杉矶国际机场出现了少量窗户破损和天花板板块松动的情况，但航班运行未受影响。",
+          "keyProgress": "新华社记者所在房间出现明显晃动，门窗以及悬挂的灯具都剧烈摇摆。洛杉矶消防局在地震后数小时后发表声明说：“目前，洛杉矶市范围内尚未发现重大基础设施损坏或人员伤亡。美国国家铁路客运公司提示，该区域线路的列车已降低运行速度，由于铁路轨道正在接受检查，可能出现延误。加州理工学院地震学实验室在社交媒体发文说，“未来几天仍可能发生更多地震”，“预计大多数地震的震级较低，但也可能发生更强烈的地震并造成破坏”。",
+          "whyItMatters": "“美国大洛杉矶地区发生5级地震及数十次余震”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
+          "userRelevance": "对于“美国大洛杉矶地区发生5级地震及数十次余震”，如果你近期计划前往事发地区或与当地有工作、家人联系，需要留意后续预警；没有直接联系时，可把它作为区域风险背景了解。",
+          "whatToWatch": "接下来要看“美国大洛杉矶地区发生5级地震及数十次余震”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261129/679c491a24644bcfb2c898ed9d86dea2/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-11-29T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-11-30T11:18:08.506Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-11-30T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-1pxeew2",
+        "title": "也门胡塞武装称对停火倡议作出“积极回应”",
+        "oneLine": "最新进展：也门胡塞武装称对停火倡议作出“积极回应”。",
+        "importance": "A",
+        "credibility": "主流媒体",
+        "tags": [
+          "A",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "倡议还包括，确保也门石油出口不受阻碍、释放双方关押的所有被俘人员、取消对两国公民产生不利影响的措施。胡塞武装军事发言人叶海亚·萨雷亚29日发表声明说，该组织当天对沙特境内目标发动五次军事行动，包括沙特首都利雅得的国民卫队野战通信营、沙特西南部的一处雷达设施、红海沿岸的吉达港以及位于沙特东部省的两处天然气处理厂。视台发表声明说，胡塞武装已对一份由阿曼斡旋的与沙特阿拉伯的和平倡议作出“积极回应”，但沙特方面尚未回应。",
+          "keyProgress": "马沙特在声明中强调，“违反任何一项条款都意味着违反整个倡议”。马沙特表示，如果无法达成协议，胡塞武装将坚持现有立场，直至沙特停止军事行动并解除对该组织的封锁。马沙特没有说明这项由阿曼斡旋的和平倡议是何时提出的。",
+          "whyItMatters": "“也门胡塞武装称对停火倡议作出积极回应”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在也门，“也门胡塞武装称对停火倡议作出积极回应”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“也门胡塞武装称对停火倡议作出积极回应”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261130/bb61052eadf946afacc0c8d6e3e96c0b/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-11-30T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-11-30T11:18:08.506Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-11-30T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-l4zzmk",
+        "title": "受厄尔尼诺现象影响 厄瓜多尔提前举行地方选举",
+        "oneLine": "政策变化：11月29日，在厄瓜多尔首都基多一处投票站，选民将选票投入地方选举专用票箱。",
+        "importance": "A",
+        "credibility": "主流媒体",
+        "tags": [
+          "A",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "选举结果将于当天投票结束后陆续公布。受厄尔尼诺现象影响，厄全国选举委员会3月27日正式批准修改选举日程，将原定于2027年2月14日的地方选举投票日提前至今年11月29日，以避免恶劣天气阻碍选票运输及选民投票。本次投票前，部分地区遭受强降雨及洪涝灾害，分布在6个省的34个投票点紧急迁至其他地点。",
+          "keyProgress": "新华社发（里卡多·兰德塔摄） 11月29日，厄瓜多尔副总统玛丽亚·何塞·平托在位于首都基多的厄全国选举委员会总部举行的地方选举启动仪式上致辞。厄瓜多尔29日提前举行原定于明年初的地方选举，选举将产生23名省长、222名市长及地方各级议会议员等，本次选举还将选出7名厄公民参与和社会监督委员会成员。据厄全国选举委员会通报，将有超1380万名选民参加此次投票，共选出5742名地方各级政府官员及议员。此外，本次选举涉及公民参与和社会监督委员会，该机构负责推进公共管理透明化，并任命总检察长、总审计长等厄国家核心公职人员。",
+          "whyItMatters": "“受厄尔尼诺现象影响 厄瓜多尔提前举行地方选举”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在事发地区，“受厄尔尼诺现象影响 厄瓜多尔提前举行地方选举”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“受厄尔尼诺现象影响 厄瓜多尔提前举行地方选举”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261130/61e1646e9f1d40f29da53879659e248a/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-11-30T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-11-30T11:18:08.506Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.news.cn/world/20261130/61e1646e9f1d40f29da53879659e248a/60ea8f4e22f741b09612dbe78436c5be.jpg",
+            "sourceUrl": "https://www.news.cn/world/20261130/61e1646e9f1d40f29da53879659e248a/c.html"
+          },
+          {
+            "url": "https://www.news.cn/world/20261130/61e1646e9f1d40f29da53879659e248a/2bf922ff9ed941c2b9928d6bdccab228.jpg",
+            "sourceUrl": "https://www.news.cn/world/20261130/61e1646e9f1d40f29da53879659e248a/c.html"
+          },
+          {
+            "url": "https://www.news.cn/world/20261130/61e1646e9f1d40f29da53879659e248a/7aea5a91a81340b6983868bacedaa93c.jpg",
+            "sourceUrl": "https://www.news.cn/world/20261130/61e1646e9f1d40f29da53879659e248a/c.html"
+          },
+          {
+            "url": "https://www.news.cn/world/20261130/61e1646e9f1d40f29da53879659e248a/e00297bd4f0f421596e882fe1e33d0c6.jpg",
+            "sourceUrl": "https://www.news.cn/world/20261130/61e1646e9f1d40f29da53879659e248a/c.html"
+          },
+          {
+            "url": "https://www.news.cn/world/20261130/61e1646e9f1d40f29da53879659e248a/afb8e0b76e414591a2fea1dac6bbdcd2.jpg",
+            "sourceUrl": "https://www.news.cn/world/20261130/61e1646e9f1d40f29da53879659e248a/c.html"
+          }
+        ],
+        "generatedAt": "2026-11-30T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-15r1d87",
+        "title": "西班牙首相承认败选 左翼政府缘何失去优势",
+        "oneLine": "政策变化：西班牙首相、工人社会党总书记桑切斯29日晚承认在当天举行的议会选举中落败，并表示将领导反对派，继续捍卫公共服务和社会权利。",
+        "importance": "A",
+        "credibility": "主流媒体",
+        "tags": [
+          "A",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "西班牙内政部公布的初步计票结果显示，在完成99.50%的选票统计后，人民党获得众议院350个席位中的132席，位居第一；人民党与呼声党合计获得184席，超过组阁所需的绝对多数席位。",
+          "keyProgress": "西班牙首相承认败选 左翼政府缘何失去优势。西班牙首相承认败选 左翼政府缘何失去优势",
+          "whyItMatters": "“西班牙首相承认败选 左翼政府缘何失去优势”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在西班牙，“西班牙首相承认败选 左翼政府缘何失去优势”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“西班牙首相承认败选 左翼政府缘何失去优势”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261130/3107800b2e3c4132932af3f56ccf6f69/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-11-30T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-11-30T11:18:08.506Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-11-30T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-1xdrse2",
+        "title": "越来越多的上海制造企业 产品交付不是价值创造的终点 而是长周期服务的开始 跨界融合：塑造新场景拓展新空间 2026-11-30 今日上海",
+        "oneLine": "最新进展：越来越多的上海制造企业 产品交付不是价值创造的终点 而是长周期服务的开始 跨界融合：塑造新场景拓展新空间 2026-11-30 今日上海。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "local",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "localLife",
+          "generalPublic",
+          "operationsGrowth"
+        ],
+        "section": "local",
+        "body": {
+          "background": "人形机器人，价值不再只看售价，而是由能效单位衡量价值&hellip;&hellip; 在上海，这样的变化正发生在越来越多的制造企业中，制造与服务的边界正在消融，产品交付不再是价值创造的终点，而是长周期服务的开始。近日，上海箱箱智能科技股份有限公司（以下简称&ldquo;箱箱共用&rdquo;）与中国化工装备签署战略合作协议。制造业融合不仅发生在制造与服务的边界，也发生在产业链上下游之间。",
+          "keyProgress": "业内专家认为，制造业融合化发展，既要推动先进制造业与现代服务业深度融合，还要促进数字技术和实体经济深度融合，才能不断拓展制造业发展新空间。对客户而言，重资产采购转为按需使用，包装综合成本下降约30%，碳排放减少约70%。擎天租CEO邓丰表示，企业希望通过&ldquo;Worken&rdquo;逐步建立可记录、可比较、可结算的服务计量框架。过去一款燃油车开发需要36至48个月，如今新能源汽车开发周期缩短至18至24个月，时间窗口近乎减半，研发和制造环节一样没少，因此对制造效率提出了极高的要求。",
+          "whyItMatters": "“越来越多的上海制造企业 产品交付不是价值创造的终点 而是长周期服务的开始 跨界融合”可能改变个人办事、出行、公共服务或行业规则。提前确认适用范围和生效时间，可以减少信息滞后带来的判断偏差。",
+          "userRelevance": "作为中国居民，你需要留意“越来越多的上海制造企业 产品交付不是价值创造的终点 而是长周期服务的开始 跨界融合”是否改变办事、出行或公共服务规则；如果你从事本地生活、运营增长，还应关注行业执行细则。",
+          "whatToWatch": "接下来要看“越来越多的上海制造企业 产品交付不是价值创造的终点 而是长周期服务的开始 跨界融合”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "直辖市·上海本地公开信息",
+            "url": "https://www.shanghai.gov.cn/nw4411/20261130/6236db7063dc4b2b9d8dad5e8c6c5753.html",
+            "sourceId": "city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7",
+            "publishedAt": "2026-11-30T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-11-30T11:20:23.232Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-11-30T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-tech-784fbq",
+        "title": "从“更快”到“更聪明” 6G的落地场景长啥样？",
+        "oneLine": "最新进展：从“更快”到“更聪明” 6G的落地场景长啥样。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "industry",
+          "technology",
+          "ai",
+          "product"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch",
+          "aiProduct",
+          "aiTechnology",
+          "productManagement",
+          "operationsGrowth"
+        ],
+        "section": "ai",
+        "body": {
+          "background": "《新一代通信网建设实施方案》印发，“第三代合作伙伴计划”（3GPP）发布6G标准研制时间表，都折射着6G正渐行渐近，正从“描绘愿景”走向“标准落地”。",
+          "keyProgress": "从“更快”到“更聪明” 6G的落地场景长啥样？。从“更快”到“更聪明” 6G的落地场景长啥样？",
+          "whyItMatters": "“从更快到更聪明 6G的落地场景长啥样”能帮助你判断这项能力是否已经进入工程、产品或商业场景，并据此调整技术选型、产品规划、学习重点或职业判断。",
+          "userRelevance": "如果你从事技术研发、教育研究、AI 产品、AI 技术，可以重点判断“从更快到更聪明 6G的落地场景长啥样”是否已经具备产品落地、技术选型或业务合作价值。",
+          "whatToWatch": "接下来要看“从更快到更聪明 6G的落地场景长啥样”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网科技",
+            "url": "https://www.news.cn/tech/20261130/c550d4b364554322903377bf58cbf1b5/c.html",
+            "sourceId": "xinhua-tech",
+            "publishedAt": "2026-11-30T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-11-30T11:18:08.857Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-11-30T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-stats-cn-data-nnnxi",
+        "title": "2026年11月中国采购经理指数运行情况",
+        "oneLine": "经营环境信号：一、中国制造业采购经理指数运行情况 11 月份，制造业采购经理指数（ PMI ）为 49.4% ，比上月上升 0.1 个百分点，制造业景气水平略有回升。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "industry",
+          "china",
+          "consumer",
+          "operations"
+        ],
+        "industries": [
+          "operationsGrowth",
+          "consumerBrand",
+          "financeInvestment",
+          "ecommerceRetail",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "投入品价格指数为 49.1% ，比上月下降 2.4 个百分点，表明非制造业企业用于经营活动的投入品价格总体回落。采购经理指数（ PMI ），是通过对企业采购经理的月度调查结果统计汇总、编制而成的指数，它涵盖了企业采购、生产、流通等各个环节，包括制造业和非制造业领域，是国际上通用的监测宏观经济走势的先行性指数之一，具有较强的预测、预警作用。制造业采购经理调查指标体系包括生产、新订单、新出口订单、在手订单、产成品库存、采购量、进口、主要原材料购进价格、出厂价格、原材料库存、从业人员、供应商配送时间、生产经营活动预期等 13 个分类指数。",
+          "keyProgress": "从企业规模看，大型企业 PMI 为 49.6% ，比上月下降 0.6 个百分点；从分类指数看，构成制造业 PMI 的 5 个分类指数中，生产指数、供应商配送时间指数均高于临界点；新订单指数、原材料库存指数和从业人员指数均低于临界点。生产指数为 50.5% ，比上月上升 0.7 个百分点，表明制造业生产活动较上月扩张。",
+          "whyItMatters": "“2026年11月中国采购经理指数运行情况”反映了需求、成本或市场节奏的一次变化。它不一定马上改变日常生活，但会影响选品、定价、投放、库存和内容方向。",
+          "userRelevance": "如果你从事运营增长、消费品牌、金融投资、电商零售，“2026年11月中国采购经理指数运行情况”可用于观察需求和成本变化，并辅助定价、选品、投放或经营节奏判断。",
+          "whatToWatch": "接下来要看“2026年11月中国采购经理指数运行情况”是否出现更细的城市、行业、平台或企业数据，以及这一变化能否连续保持。"
+        },
+        "sourceLinks": [
+          {
+            "title": "国家统计局数据发布",
+            "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+            "sourceId": "stats-cn-data",
+            "publishedAt": "2026-11-30T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-11-30T11:18:19.673Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.stats.gov.cn/sj/zxfb/202611/W020261130312594304018_ORIGIN.png",
+            "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+          },
+          {
+            "url": "https://www.stats.gov.cn/sj/zxfb/202611/W020261130312594635304_ORIGIN.png",
+            "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+          },
+          {
+            "url": "https://www.stats.gov.cn/sj/zxfb/202611/W020261130312594821323_ORIGIN.png",
+            "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+          },
+          {
+            "url": "https://www.stats.gov.cn/sj/zxfb/202611/W020261130312595004466_ORIGIN.png",
+            "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+          },
+          {
+            "url": "https://www.stats.gov.cn/sj/zxfb/202611/W020261130312595188586_ORIGIN.png",
+            "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+          }
+        ],
+        "generatedAt": "2026-11-30T02:00:00.000Z"
+      },
+      {
+        "id": "draft-cluster-real-moe-cn-k1jmf4",
+        "title": "教育部印发《中小学生人工智能素养框架（2026年版）》",
+        "oneLine": "政策变化：《素养框架》遵循学生成长规律，针对小学、初中、高中三个不同学段，提出具体培养要求，小学阶段注重感知体验、初中阶段注重理解应用、高中阶段注重综合创新，是中小学推进人工智能教育课程建设、教学实施、资源开发、评价改革的重要依据，为各地各校科学规范开展人工智能教育提供指引。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "近日，教育部办公厅印发《中小学生人工智能素养框架（2026年版）》（以下简称《素养框架》）。《素养框架》坚持育人为本、安全向善，以“人机协同中的人类主导”为核心理念，构建了包含价值观、知识、技能、思维四个维度、共12项指标的素养体系，旨在引导学生正确认识、合理使用人工智能，在学习和实践中培养独立思考、解决问题和创新创造能力，形成适应智能时代发展的必备品格和关键能力。《素养框架》要求，各地要依据各学段指标要求，系统设计人工智能素养培育路径，将学生人工智能素养纳入教育质量评估体系和学生综合素质评价体系，建立分学段、分层级的常态化监测机制，避免人工智能技术的误用、滥用。",
+          "keyProgress": "要强化资源建设，构建线上线下融合、校内校外联动的学习支持体系，加强师资队伍建设，提升教师在人机协同环境下的教学指导能力。",
+          "whyItMatters": "“教育部印发中小学生人工智能素养框架”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“教育部印发中小学生人工智能素养框架”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“教育部印发中小学生人工智能素养框架”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "教育部",
+            "url": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202611/t20261130_1460032.html",
+            "sourceId": "moe-cn",
+            "publishedAt": "2026-11-30T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-11-30T11:18:16.288Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          },
+          {
+            "title": "教育部",
+            "url": "https://www.moe.gov.cn/jyb_xwfb/s271/202611/t20261130_1460034.html",
+            "sourceId": "moe-cn",
+            "publishedAt": "2026-11-30T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-11-30T11:18:16.288Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          },
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/yaowen/202611/t20261130_2800612.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-11-30T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-11-30T11:18:15.053Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.moe.gov.cn/images/scy_jyb_lgo_03.png",
+            "sourceUrl": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202611/t20261130_1460032.html"
+          },
+          {
+            "url": "http://www.moe.gov.cn/images/red.png",
+            "sourceUrl": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202611/t20261130_1460032.html"
+          }
+        ],
+        "generatedAt": "2026-11-30T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-mofcom-consumption-wbr42r",
+        "title": "关于绿色消费试点评审结果的公示",
+        "oneLine": "政策变化：根据《 商务部办公厅关于开展绿色消费试点工作的通知 》（商办流通函〔 202 6〕368号）有关要求，经有关省级部门推荐，我们组织专家对申报材料进行了评审，现将拟入选试点名单公示如下： 绿色消费试点名单 （按行政区划排序） 省（自治区、直辖市、计划单列市） 承德市围场满族蒙古族自治县 佛山市国家高新。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "industry",
+          "consumer",
+          "operations",
+          "policy"
+        ],
+        "industries": [
+          "operationsGrowth",
+          "consumerBrand",
+          "ecommerceRetail",
+          "startupBusiness",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "公示期间，如对公示名单有异议，请以书面（实名）形式反馈我们。联系邮箱： luominhui@mofcom.gov.cn 学习宣传贯彻党的二十大精神 国家层面海外综合服务平台 提振消费专项行动 政策集成和综合解读专栏 优化营商环境-国际贸易专题 外资企业问题诉求收集办理 国际消费中心城市培育建设 丝路电商——电子商务国际合作 《区域全面经济伙伴关系协定》（RCEP） 市场运行与流通发展服务平台 2025年度网站工作年度报表",
+          "keyProgress": "这条信息的核心变化围绕“关于绿色消费试点评审结果的公示”展开，后续需要重点观察数据是否连续变化，以及对运营、选品和消费判断的影响。",
+          "whyItMatters": "“关于绿色消费试点评审结果的公示”可能改变个人办事、出行、公共服务或行业规则。提前确认适用范围和生效时间，可以减少信息滞后带来的判断偏差。",
+          "userRelevance": "作为中国居民，你需要留意“关于绿色消费试点评审结果的公示”是否改变办事、出行或公共服务规则；如果你从事运营增长、消费品牌、电商零售、创业商业，还应关注行业执行细则。",
+          "whatToWatch": "接下来要看“关于绿色消费试点评审结果的公示”是否出现更细的城市、行业、平台或企业数据，以及这一变化能否连续保持。"
+        },
+        "sourceLinks": [
+          {
+            "title": "商务部市场运行和消费促进司",
+            "url": "https://www.mofcom.gov.cn/zwgk/gztz/art/2026/art_1e648915d0d14724880a0b19579d077e.html",
+            "sourceId": "mofcom-consumption",
+            "publishedAt": "2026-11-30T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-11-30T11:18:22.038Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-11-30T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-tech-1lq33k4",
+        "title": "第二十四届广州车展：新技术带来智能出行新体验",
+        "oneLine": "趋势信号：第二十四届广州国际汽车展览会正在广州市海珠区广交会展馆举行。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "industry",
+          "technology"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "展会以“新科技·新生活”为主题，展出整车1106台，新能源车占比超六成，首发新车115款。展会集中展示城市智驾、快充平台等前沿技术，汇聚多家车企与产业链科技企业，为观察中国汽车产业高质量发展提供窗口。",
+          "keyProgress": "第二十四届广州车展：新技术带来智能出行新体验。第二十四届广州车展：新技术带来智能出行新体验",
+          "whyItMatters": "“第二十四届广州车展：新技术带来智能出行新体验”能帮助你判断这项能力是否已经进入工程、产品或商业场景，并据此调整技术选型、产品规划、学习重点或职业判断。",
+          "userRelevance": "如果你从事技术研发、教育研究，可以重点判断“第二十四届广州车展：新技术带来智能出行新体验”是否已经具备产品落地、技术选型或业务合作价值。",
+          "whatToWatch": "接下来要看“第二十四届广州车展：新技术带来智能出行新体验”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网科技",
+            "url": "https://www.news.cn/tech/20261130/28e978ecead340bda3dacef74630e0d2/c.html",
+            "sourceId": "xinhua-tech",
+            "publishedAt": "2026-11-30T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-11-30T11:18:08.857Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-11-30T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-e5yyis",
+        "title": "《黑龙江省职业教育条例》2027年1月1日起施行",
+        "oneLine": "政策变化：合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 11月26日，黑龙江省十四届人大常委会第三十一次会议表决通过《黑龙江省职业教育条例》(以下简称《条例》)，《条例》自2027年1月1日起施行，为全省职业教育高质量发展筑牢法治保障。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "推行中国特色学徒制，依法对开展学徒培养的企业给予政策补贴，支持校企联合招生、联合育人。引导企业薪资分配向关键岗位、急需紧缺的技能人才倾斜，从提高收入水平入手，使高技术技能人才有价值、有地位、受尊重。黑龙江省人大法制委员会副主任委员华新野表示，《条例》共6章56条，立足省情实际，对标法律规定，针对问题立法，坚持目标导向，作出了一系列探索性制度创新。",
+          "keyProgress": "理顺中职、专科、本科接续培养链条，推动职业教育与普通教育资源共享，打破两类教育相互隔绝的壁垒。明确对技能人才的破格录取，为技能大赛获奖选手、劳动模范等技术骨干开辟升学通道。明确职业学校学生在升学、就业、职业发展等方面与同层次普通学校学生享有平等机会，从制度层面消除技能人才发展的身份壁垒，真正实现技能学习有路径、就业创业有岗位、持续发展有空间。《条例》大力推动市域产教联合体、行业产教融合共同体、产业学院、实训基地建设，把教育链办在产业链上。",
+          "whyItMatters": "“黑龙江省职业教育条例2027年1月1日起施行”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“黑龙江省职业教育条例2027年1月1日起施行”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“黑龙江省职业教育条例2027年1月1日起施行”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/zjyw/202611/t20261130_2801018.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-11-30T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-11-30T11:18:15.053Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/zjyw/202611/t20261130_2801018.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/zjyw/202611/t20261130_2801018.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/zjyw/202611/t20261130_2801018.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/zjyw/202611/t20261130_2801018.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/zjyw/202611/t20261130_2801018.shtml"
+          }
+        ],
+        "generatedAt": "2026-11-30T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-1bedi3",
+        "title": "压缩文科，布局工科？师范类院校正加快转型",
+        "oneLine": "政策变化：教育部职业院校教育类专业教指委主任刘兰明出席会议，并明确提出：“十五五”期间全国约三分之一师范类专科院校将纳入转型任务序列。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "与此同时，在近日合肥幼专举行的专题报告会上，教育部职业院校教育类专业教学指导委员会主任刘兰明表示：“十五五”期间，全国大约三分之一的师范专科学校，将纳入转型任务序列。在基础教育对教师综合能力要求持续提升的背景下，“师范类专业+X”的交叉培养，正在成为培养复合型师资的重要路径。此外，加码工科与加强师范可以同时发生。",
+          "keyProgress": "这些调整究竟是在回应教师需求变化，还是在打开师范院校新的发展空间？两条主线同步推进：本科拓工科，师专迎转型 今年11月4日，陕西师范大学启动材料、人工智能与计算机、食品工程等工科专业的工程教育认证校内申请与培育工作；刘兰明强调，专升本是学校提质升级的重要节点而非发展终点，必须前置谋划、主动布局，坚决防范同质化建设风险。教师需求在变，培养布局也要跟着变 要理解师范院校的“变阵”，首先得看清基础教育面临的现实。",
+          "whyItMatters": "“压缩文科，布局工科？师范类院校正加快转型”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“压缩文科，布局工科？师范类院校正加快转型”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“压缩文科，布局工科？师范类院校正加快转型”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/guancha/202611/t20261130_2800639.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-11-30T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-11-30T11:18:15.053Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/guancha/202611/t20261130_2800639.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/guancha/202611/t20261130_2800639.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/guancha/202611/t20261130_2800639.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/guancha/202611/t20261130_2800639.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/guancha/202611/t20261130_2800639.shtml"
+          }
+        ],
+        "generatedAt": "2026-11-30T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-1twwkl9",
+        "title": "吉林省多所高校领导班子调整",
+        "oneLine": "政策变化：合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 近日，吉林省人力资源和社会保障厅网站发布一批工作人员任免消息，涉及高校部分如下： 任命杨永刚为长春中医药大学校长(试用期一年)；",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "任命陈厚合为吉林建筑大学校长(试用期一年)；任命吴振利为长春师范大学校长(试用期一年)；任命吕鹰飞为吉林工商学院院长(试用期一年)；",
+          "keyProgress": "任命王朝勇为吉林开放大学校长(试用期一年)。任命张海龙为省经济管理干部学院院长(试用期一年)；任命祝国平为长春金融高等专科学校校长；任命高兴泉为吉林工业职业技术学院院长(试用期一年)。",
+          "whyItMatters": "“吉林省多所高校领导班子调整”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“吉林省多所高校领导班子调整”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“吉林省多所高校领导班子调整”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/yaowen/202611/t20261130_2800823.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-11-30T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-11-30T11:18:15.053Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202611/t20261130_2800823.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202611/t20261130_2800823.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202611/t20261130_2800823.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202611/t20261130_2800823.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202611/t20261130_2800823.shtml"
+          }
+        ],
+        "generatedAt": "2026-11-30T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-wl1xpe",
+        "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
+        "oneLine": "最新进展：习近平向联合国教科文组织第21届非遗大会致贺信。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 11月30日，国家主席习近平向联合国教科文组织第21届非遗大会致贺信。中国认真履行《保护非物质文化遗产公约》，不断加强系统性保护，促进非物质文化遗产融入现代生活、焕发时代光彩。习近平强调，中国愿同联合国教科文组织密切合作，与各国携手践行全球文明倡议，保护好、传承好、利用好非物质文化遗产，推动不同文明在交流互鉴中和合共生、美美与共，努力让世界文明百花园更加生机盎然。",
+          "keyProgress": "联合国教科文组织第21届非遗大会当日在福建省厦门市开幕，由联合国教科文组织主办，文化和旅游部、福建省人民政府合作举办。② 本站注明稿件来源为其他媒体的文/图等稿件均为转载稿，本站转载出于非商业性的教育和科研之目的，并不意味着赞同其观点或证实其内容的真实性。如转载稿涉及版权等问题，请作者在两周内速来电或来函联系。",
+          "whyItMatters": "“习近平向联合国教科文组织第21届非遗大会致贺信”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“习近平向联合国教科文组织第21届非遗大会致贺信”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“习近平向联合国教科文组织第21届非遗大会致贺信”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/yaowen/202611/t20261130_2800635.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-11-30T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-11-30T11:18:15.053Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202611/t20261130_2800635.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202611/t20261130_2800635.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202611/t20261130_2800635.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202611/t20261130_2800635.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202611/t20261130_2800635.shtml"
+          }
+        ],
+        "generatedAt": "2026-11-30T02:00:00.000Z"
+      }
+    ],
+    "estimatedReadMinutes": 21,
+    "pageCount": 3,
+    "topCardId": "draft-real-xinhua-world-r0qs09",
+    "generatedAt": "2026-11-30T02:00:00.000Z",
+    "pushSlots": [
+      "08:30",
+      "12:30",
+      "21:30"
+    ],
+    "edition": "morning",
+    "editionLabel": "晨报",
+    "coverageWindow": {
+      "start": "2026-11-29T00:00:00+08:00",
+      "end": "2026-11-30T10:00:00+08:00"
+    },
+    "editionCardIds": [
+      "draft-real-xinhua-world-r0qs09",
+      "draft-real-xinhua-world-dduiyg",
+      "draft-real-xinhua-world-1pxeew2",
+      "draft-real-xinhua-world-l4zzmk",
+      "draft-real-xinhua-world-15r1d87",
+      "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-1xdrse2",
+      "draft-real-xinhua-tech-784fbq",
+      "draft-real-stats-cn-data-nnnxi",
+      "draft-cluster-real-moe-cn-k1jmf4",
+      "draft-real-mofcom-consumption-wbr42r",
+      "draft-real-xinhua-tech-1lq33k4",
+      "draft-real-eol-education-e5yyis",
+      "draft-real-eol-education-1bedi3",
+      "draft-real-eol-education-1twwkl9",
+      "draft-real-eol-education-wl1xpe"
+    ],
+    "carriedCardIds": []
+  }
+}

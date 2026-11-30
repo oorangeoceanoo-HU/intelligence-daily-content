@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T11:39:42.485Z",
+  "status": "review",
+  "reviewMode": "generated",
+  "candidateSha256": "8d14ee425ffc763eb028ea57f594399a59d7ad7baa47cb9da781a91d56b4b22d",
+  "counts": {
+    "cards": 15,
+    "pages": 3,
+    "rawItems": 124,
+    "freshCandidates": 53,
+    "publishableCards": 14,
+    "reviewableCards": 9,
+    "rejectedCards": 30,
+    "blockers": 0,
+    "warnings": 11
+  },
+  "findings": [
+    {
+      "level": "warning",
+      "code": "translation-failures",
+      "message": "有 98 条英文或多语言候选没有完成中文化，当前翻译通道为 openai-compatible；这些候选已从最终日报排除。"
+    },
+    {
+      "level": "warning",
+      "code": "source-fetch-failures",
+      "message": "有 10 个来源抓取失败，需要确认是否影响当天覆盖面。"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "官方或主流媒体正文较短，但来源和事实可追溯，需要人工确认是否保留。",
+      "cardId": "draft-real-xinhua-world-r0qs09",
+      "cardTitle": "伊朗海军：霍尔木兹海峡将继续保持关闭状态"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "官方或主流媒体正文较短，但来源和事实可追溯，需要人工确认是否保留。",
+      "cardId": "draft-real-xinhua-world-15r1d87",
+      "cardTitle": "西班牙首相承认败选 左翼政府缘何失去优势"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "官方或主流媒体正文较短，但来源和事实可追溯，需要人工确认是否保留。",
+      "cardId": "draft-real-xinhua-world-7p1pvb",
+      "cardTitle": "外交部：愿推动中西全面战略伙伴关系稳定发展"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "官方或主流媒体正文较短，但来源和事实可追溯，需要人工确认是否保留。",
+      "cardId": "draft-real-xinhua-world-i3462j",
+      "cardTitle": "巴基斯坦总统祝贺神舟载人飞船安全返回"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "官方或主流媒体正文较短，但来源和事实可追溯，需要人工确认是否保留。",
+      "cardId": "draft-real-xinhua-tech-784fbq",
+      "cardTitle": "从“更快”到“更聪明” 6G的落地场景长啥样？"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "官方或主流媒体正文较短，但来源和事实可追溯，需要人工确认是否保留。",
+      "cardId": "draft-real-xinhua-tech-1lq33k4",
+      "cardTitle": "第二十四届广州车展：新技术带来智能出行新体验"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文篇幅较短且不是官方或主流来源，需要发布前复核。",
+      "cardId": "draft-real-eol-education-1twwkl9",
+      "cardTitle": "吉林省多所高校领导班子调整"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文篇幅较短且不是官方或主流来源，需要发布前复核。",
+      "cardId": "draft-real-eol-education-wl1xpe",
+      "cardTitle": "习近平向联合国教科文组织第21届非遗大会致贺信"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文篇幅较短且不是官方或主流来源，需要发布前复核。",
+      "cardId": "draft-real-eol-education-1jom32",
+      "cardTitle": "江涌任西南医科大学校长"
+    }
+  ]
+}

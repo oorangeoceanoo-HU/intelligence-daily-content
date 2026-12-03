@@ -1,0 +1,912 @@
+{
+  "schemaVersion": 2,
+  "publishedAt": "2026-12-03T02:00:00.000Z",
+  "issue": {
+    "id": "daily-public-2026-12-03",
+    "date": "2026-12-03",
+    "userId": "public",
+    "cards": [
+      {
+        "id": "draft-cluster-real-gov-cn-policy-library-135i9pk",
+        "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+        "oneLine": "最新进展：中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "mustKnow",
+          "industry",
+          "policy",
+          "china",
+          "education"
+        ],
+        "industries": [
+          "generalPublic",
+          "teacher",
+          "educationResearch"
+        ],
+        "section": "front",
+        "body": {
+          "background": "加强生命健康教育，开展健康促进行动，培养学生讲卫生爱锻炼防疾病的健康生活方式。全面实行中小学生每天一节体育课、综合体育活动时间不低于2小时，普遍开展班级赛、年级赛等全员性体育比赛活动，增加学生户外活动时间。深入实施青少年学生读书行动，广泛开展读经典活动，建设书香校园。",
+          "keyProgress": "坚持不懈用习近平新时代中国特色社会主义思想铸魂育人，全面推动党史、新中国史、改革开放史、社会主义发展史教育和新时代伟大实践及其成就融入学校思政教育，结合不同学段特点建设“思政大课”和“时政微课”，引导青少年学生树牢正确历史观、增强“四个自信”。实施国家通用语言文字普及攻坚和质量提升行动。推动地方党政领导、中小学校书记校长带头上思政课。完善保障学生安全、心理健康相关法律制度。",
+          "whyItMatters": "“中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "国务院政策文件库",
+            "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+            "sourceId": "gov-cn-policy-library",
+            "publishedAt": "2026-12-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-03T00:06:06.949Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          },
+          {
+            "title": "教育部",
+            "url": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202612/t20261202_1460476.html",
+            "sourceId": "moe-cn",
+            "publishedAt": "2026-12-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-03T00:06:15.690Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          },
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/yaowen/202612/t20261202_2802226.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-03T00:06:15.612Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-03T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-vobg42",
+        "title": "美众院法案要求强制公开更多爱泼斯坦案文件",
+        "oneLine": "政策变化：美国媒体报道说，这项新法案将赋予各州总检察长及爱泼斯坦案受害者起诉联邦政府的权利，以强制其完全遵守国会2025年通过的要求公开爱泼斯坦案所有文件的法案。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "2025年11月，美国国会以压倒性多数通过《爱泼斯坦档案透明法》，要求司法部在12月19日前公开爱泼斯坦案相关文件。司法部于截止日期（2025年12月19日）起分批公布了总计约350万页爱泼斯坦案相关文件。梅西等人表示，司法部仍扣留着约300万份爱泼斯坦案相关文件，且许多已公布的文件曾被大量删减。",
+          "keyProgress": "美国国会众议院12月1日以压倒性多数通过法案，旨在强制公开更多与美国已故富商杰弗里·爱泼斯坦案相关的文件。法案还需在参议院获得通过后才能送交总统特朗普签署。据此法案，国会议员也有权就司法部隐瞒爱泼斯坦案相关文件的行为提起诉讼。这项法案由肯塔基州共和党籍联邦众议员托马斯·梅西提出，在众议院以419票赞成、4票反对获得通过。",
+          "whyItMatters": "“美众院法案要求强制公开更多爱泼斯坦案文件”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在事发地区，“美众院法案要求强制公开更多爱泼斯坦案文件”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“美众院法案要求强制公开更多爱泼斯坦案文件”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261202/7d71a9ff5aa14894b95261fe0d3e5aa5/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-03T00:06:09.077Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-03T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-qs03ka",
+        "title": "中方敦促国际社会为实现巴以和平采取有力行动",
+        "oneLine": "政策变化：中国常驻联合国副代表孙磊12月1日在联大审议巴勒斯坦问题时发言，敦促国际社会为实现巴以持久和平采取有力行动。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "孙磊指出，巴勒斯坦问题延宕七十多年，一代代巴勒斯坦人历经苦难，是本世纪最大的历史不公。巴勒斯坦问题是中东问题的核心，当前中东地区紧张局势不应转移国际社会对巴勒斯坦问题的关注。国际社会应当汇聚更大努力，为实现巴以持久和平采取有力行动。",
+          "keyProgress": "国际社会要把声援巴勒斯坦的共识和承诺转为实际行动，敦促有关各方，特别是以色列全面落实停火协议，推动加沙真正实现持久停火，确保人道援助准入，防止人道灾难持续蔓延。孙磊强调，“两国方案”是解决巴勒斯坦问题的正确途径，必须成为所有国际努力的根本指导原则。国际社会应坚决反对任何蚕食“两国方案”基础的单边行动，反对任何改变巴勒斯坦领土和人口结构的危险企图，维护“两国方案”的现实基础。中方呼吁各方坚持和平理念，为早日重启巴以和谈积累条件。",
+          "whyItMatters": "“中方敦促国际社会为实现巴以和平采取有力行动”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在事发地区，“中方敦促国际社会为实现巴以和平采取有力行动”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“中方敦促国际社会为实现巴以和平采取有力行动”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261202/cc620fa684a340c9b0100f296d198840/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-03T00:06:09.077Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-03T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-ouu3tk",
+        "title": "菲律宾东部山体滑坡致4人死亡",
+        "oneLine": "政策变化：12月1日，救援人员在菲律宾卡坦端内斯省的山体滑坡现场进行搜救工作。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "菲律宾东部卡坦端内斯省一村庄12月1日凌晨发生山体滑坡，造成一栋房屋被埋，目前已确认4人遇难。据通报，连日强降雨还在当地多个城镇引发洪水和泥石流灾害。新华社发（菲律宾卡坦端内斯省警察局供图） pagebreak 新华社发（菲律宾卡坦端内斯省警察局供图）",
+          "keyProgress": "这条信息的核心变化围绕“菲律宾东部山体滑坡致4人死亡”展开，后续需要重点确认影响范围、执行节点和是否出现更多来源确认。",
+          "whyItMatters": "“菲律宾东部山体滑坡致4人死亡”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在菲律宾，“菲律宾东部山体滑坡致4人死亡”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“菲律宾东部山体滑坡致4人死亡”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261202/be3e25f3bcce474d9c197e5a46a82fe5/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-03T00:06:09.077Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.news.cn/world/20261202/be3e25f3bcce474d9c197e5a46a82fe5/202612017c6f9809c6f241b0a134f346da121f41_202612018ba138902d044438b2b596940dcdec88.jpg",
+            "sourceUrl": "https://www.news.cn/world/20261202/be3e25f3bcce474d9c197e5a46a82fe5/c.html"
+          },
+          {
+            "url": "https://www.news.cn/world/20261202/be3e25f3bcce474d9c197e5a46a82fe5/202612017c6f9809c6f241b0a134f346da121f41_20261201f9b90fe2de9b4689b1469278d53fd468.jpg",
+            "sourceUrl": "https://www.news.cn/world/20261202/be3e25f3bcce474d9c197e5a46a82fe5/c.html"
+          },
+          {
+            "url": "https://www.news.cn/world/20261202/be3e25f3bcce474d9c197e5a46a82fe5/202612017c6f9809c6f241b0a134f346da121f41_20261201a5fedea12d5a4e548c43d7f77fe7cff4.jpg",
+            "sourceUrl": "https://www.news.cn/world/20261202/be3e25f3bcce474d9c197e5a46a82fe5/c.html"
+          },
+          {
+            "url": "https://www.news.cn/world/20261202/be3e25f3bcce474d9c197e5a46a82fe5/202612017c6f9809c6f241b0a134f346da121f41_202612014e8f78c6624b4f61a2d0b0d294a53e58.jpg",
+            "sourceUrl": "https://www.news.cn/world/20261202/be3e25f3bcce474d9c197e5a46a82fe5/c.html"
+          },
+          {
+            "url": "https://www.news.cn/world/20261202/be3e25f3bcce474d9c197e5a46a82fe5/202612017c6f9809c6f241b0a134f346da121f41_202612012d3ac0f60f1c488c8f84b7c8b940b679.jpg",
+            "sourceUrl": "https://www.news.cn/world/20261202/be3e25f3bcce474d9c197e5a46a82fe5/c.html"
+          }
+        ],
+        "generatedAt": "2026-12-03T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-7vlzc",
+        "title": "俄总统新闻秘书：俄将延长对中国公民免签政策",
+        "oneLine": "政策变化：俄罗斯总统新闻秘书佩斯科夫1日在接受媒体采访时表示，俄罗斯将延长对中国公民的免签政策。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "根据中国领事服务网发布的信息，这49国中包括俄罗斯。记者当天提问俄方是否计划对中国宣布的延长免签政策作出回应，佩斯科夫回答：“当然。” 中国外交部发言人毛宁1日表示，为进一步扩大高水平对外开放，持续便利中外人员往来，中方决定将对法国等49国单方面免签政策延长至2028年12月31日。",
+          "keyProgress": "俄总统新闻秘书：俄将延长对中国公民免签政策。俄总统新闻秘书：俄将延长对中国公民免签政策",
+          "whyItMatters": "“俄总统新闻秘书：俄将延长对中国公民免签政策”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在中国，“俄总统新闻秘书：俄将延长对中国公民免签政策”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“俄总统新闻秘书：俄将延长对中国公民免签政策”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261202/c95f5bbb379048cd895ed15a12470781/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-03T00:06:09.077Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-03T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-mem-cn-53l2lh",
+        "title": "“应急使命・2026”大湾区超高层建筑火灾扑救演习将于12月3日上午在广州举行",
+        "oneLine": "风险提醒：为深入贯彻落实习近平总书记关于应急管理的重要论述，提升超高层建筑火灾事故应急处置能力， “应急使命・2026”大湾区超高层建筑火灾扑救演习将于12月3日上午在广东省广州市天河区举行。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "risk",
+          "industry",
+          "disaster",
+          "publicSafety",
+          "china"
+        ],
+        "industries": [
+          "generalPublic",
+          "localLife",
+          "operationsGrowth"
+        ],
+        "section": "risk",
+        "body": {
+          "background": "演习由广东省人民政府、应急管理部、工业和信息化部、中央广播电视总台联合主办，中央港澳工作办公室指导。届时，中央广播电视总台央视新闻客户端等新媒体矩阵将进行现场直播，人民网、新华网、央视网、中国网、中国新闻网、新京报、澎湃新闻、红星新闻、封面新闻、南方日报、南方都市报和应急管理部官方微信微博、广东广播电视台融媒矩阵等同步直播。",
+          "keyProgress": "“应急使命・2026”大湾区超高层建筑火灾扑救演习将于12月3日上午在广州举行。“应急使命・2026”大湾区超高层建筑火灾扑救演习将于12月3日上午在广州举行",
+          "whyItMatters": "“应急使命・2026大湾区超高层建筑火灾扑救演习将于12月3日上午在广州举行”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
+          "userRelevance": "对于“应急使命・2026大湾区超高层建筑火灾扑救演习将于12月3日上午在广州举行”，如果你居住、出行或有家人在广州，应及时查看当地预警和交通变化；不在相关地区时，通常无需改变日常安排。",
+          "whatToWatch": "接下来要看“应急使命・2026大湾区超高层建筑火灾扑救演习将于12月3日上午在广州举行”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
+        },
+        "sourceLinks": [
+          {
+            "title": "应急管理部",
+            "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261202_741361.shtml",
+            "sourceId": "mem-cn",
+            "publishedAt": "2026-12-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-03T00:06:07.355Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-03T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-tech-b1x7uj",
+        "title": "AI破解重要加密算法传闻搅动密码学界",
+        "oneLine": "趋势信号：最近，一则传闻吸引了国际密码学界和舆论场的广泛关注——AI大模型或已破解了应用广泛的加密算法。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "industry",
+          "technology",
+          "ai",
+          "product"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch",
+          "aiProduct",
+          "aiTechnology",
+          "productManagement",
+          "operationsGrowth"
+        ],
+        "section": "ai",
+        "body": {
+          "background": "11月30日，Anthropic公司终于公布多篇密码学研究论文，看似给这场风波画上了一个句号，但围绕AI对密码安全冲击的讨论，却并未终结，也不应终结。27日，阿伦森再次在博客中写道：“我掌握了一些确切消息，AI实验室很快就会发布一项理论密码分析方面的重大突破。该组织由21名美欧等国顶尖密码学家组成，其目标包括：审查密码分析领域的新进展，就如何披露密码学突破提供建议等。",
+          "keyProgress": "顶尖专家的不断爆料、AI企业的持续缄默及一个“神秘”密码学组织的突然成立，让这个传闻看起来并非空穴来风。据英国《卫报》报道，美国得克萨斯大学奥斯汀分校量子信息中心主任、顶尖理论计算机科学家斯科特·阿伦森告诉该报，有“确凿的传言”称，强大的AI模型已在一些困扰学界数十年的数学问题上取得突破，这些问题涉及人类如何对信息进行加密。11月25日，阿伦森曾在个人博客中讨论OpenAI和Anthropic公司取得的数学成果时透露，他从多个消息来源得知，几乎可以肯定，AI实验室现在掌握着密码学领域的一项或多项重磅消息。此外，我还听到了无数关于AI实验室可能掌握的其他技术的传闻和猜测，其中一些如果属实就会造成迫在眉睫的威胁。",
+          "whyItMatters": "“AI破解重要加密算法传闻搅动密码学界”能帮助你判断这项能力是否已经进入工程、产品或商业场景，并据此调整技术选型、产品规划、学习重点或职业判断。",
+          "userRelevance": "如果你从事技术研发、教育研究、AI 产品、AI 技术，可以重点判断“AI破解重要加密算法传闻搅动密码学界”是否已经具备产品落地、技术选型或业务合作价值。",
+          "whatToWatch": "接下来要看“AI破解重要加密算法传闻搅动密码学界”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网科技",
+            "url": "https://www.news.cn/tech/20261202/3af2863bd77a49829d43d9fbdc285463/c.html",
+            "sourceId": "xinhua-tech",
+            "publishedAt": "2026-12-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-03T00:06:09.171Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.news.cn/tech/20261202/3af2863bd77a49829d43d9fbdc285463/202612023af2863bd77a49829d43d9fbdc285463_20261202c10fa7bd37f04dc0830f0c9fa2f58207.jpg",
+            "sourceUrl": "https://www.news.cn/tech/20261202/3af2863bd77a49829d43d9fbdc285463/c.html"
+          }
+        ],
+        "generatedAt": "2026-12-03T02:00:00.000Z"
+      },
+      {
+        "id": "draft-cluster-real-eol-education-1xziwbw",
+        "title": "怀进鹏会见俄罗斯教育部部长克拉夫佐夫",
+        "oneLine": "政策变化：合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 11月30日，教育部部长怀进鹏在京会见俄罗斯教育部部长克拉夫佐夫。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "怀进鹏指出，中国教育部愿与俄罗斯教育部深入落实元首战略共识，高质量办好“中俄教育年”，深化基础教育、职业教育、教师教育、人工智能教育、语言教学等领域务实合作，打造“千校携手”、职教联盟等品牌项目，加强在金砖国家、上合组织等框架下教育合作，为中俄新时代全面战略协作伙伴关系贡献教育力量。克拉夫佐夫表示，俄中教育合作基础深厚、成果丰硕，俄方愿同中方加强人工智能教育、教师教育、职业教育、青少年交流等领域合作，更好地助力两国关系高质量发展。会后，双方有关机构签署教育研究合作备忘录。",
+          "keyProgress": "② 本站注明稿件来源为其他媒体的文/图等稿件均为转载稿，本站转载出于非商业性的教育和科研之目的，并不意味着赞同其观点或证实其内容的真实性。如转载稿涉及版权等问题，请作者在两周内速来电或来函联系。",
+          "whyItMatters": "“怀进鹏会见俄罗斯教育部部长克拉夫佐夫”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“怀进鹏会见俄罗斯教育部部长克拉夫佐夫”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“怀进鹏会见俄罗斯教育部部长克拉夫佐夫”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/yaowen/202612/t20261202_2801770.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-03T00:06:15.612Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          },
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261202_2111549012.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-03T00:06:16.946Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261202_2801770.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261202_2801770.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261202_2801770.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261202_2801770.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261202_2801770.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-03T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-1972sy8",
+        "title": "曹萍：高校持之以恒推进全面从严治党的内在逻辑、关键任务与实践指向",
+        "oneLine": "政策变化：深刻认识高校持之以恒推进全面从严治党的内在逻辑 “持之以恒”既是党的二十届五中全会对全面从严治党的鲜明要求，也深刻揭示了管党治党的长期性和艰巨性。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "党的十八大以来，高校党的建设取得历史性成就、发生格局性变化，党对高校的全面领导不断加强，为高等教育事业高质量发展提供了坚强保证。合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 党的二十届五中全会审议通过的《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》(以下简称《决定》)，系统总结新时代全面从严治党的伟大成就和宝贵经验，深入分析当前和今后一个时期管党治党、兴党强党面临的形势和任务，对持之以恒推进全面从严治党作出战略部署，是持续推进新时代党的建设新的伟大工程的纲领性文件。",
+          "keyProgress": "这一要求落实到高校，需要从政治逻辑、理论逻辑、历史逻辑和实践逻辑的相互贯通中把握其内在必然性。高校持之以恒推进全面从严治党，要通过强化政治统领、严密组织体系、压实政治责任，把高校党组织建设得更加坚强有力，推动高校党委切实履行把方向、管大局、作决策、抓班子、带队伍、保落实的领导职责，充分发挥各级党组织政治功能和组织功能，把党的领导落实到高校办学治校全过程各方面。高校持之以恒推进全面从严治党，要把习近平党建思想的核心要义和实践要求贯穿高校管党治校全过程，运用其中蕴含的科学思想方法审视形势、分析问题、谋划工作，不断深化对高校党的建设规律的认识，推动高校党建在守正中创新、在继承中发展。从革命战争年代创办新型高等学校、探索人民高等教育，到新中国成立后改造旧教育、逐步建立社会主义高等教育制度，再到改革开放后开辟并不断拓展中国特色社会主义高等教育发展道路，党始终重视加强党对高校的领导和高校党的建设。",
+          "whyItMatters": "“曹萍：高校持之以恒推进全面从严治党的内在逻辑、关键任务与实践指向”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“曹萍：高校持之以恒推进全面从严治党的内在逻辑、关键任务与实践指向”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“曹萍：高校持之以恒推进全面从严治党的内在逻辑、关键任务与实践指向”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/xueshu/hui/202612/t20261202_2802096.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-03T00:06:15.612Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/xueshu/hui/202612/t20261202_2802096.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/xueshu/hui/202612/t20261202_2802096.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/xueshu/hui/202612/t20261202_2802096.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/xueshu/hui/202612/t20261202_2802096.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/xueshu/hui/202612/t20261202_2802096.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-03T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-1i5wqxn",
+        "title": "两部门联合印发通知加强高校毕业生求职安全教育",
+        "oneLine": "政策变化：《通知》明确，构建全过程求职安全教育体系，推动求职安全教育实现全覆盖，丰富求职安全教育载体，健全离校跟踪教育机制。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 为全面筑牢毕业生求职安全防线，系统提升高校毕业生求职安全意识、风险识别能力，营造公平规范、安全有序的人力资源市场环境，近日，人力资源社会保障部、教育部联合印发《关于加强高校毕业生求职安全教育的通知》。《通知》要求，源头管控求职安全风险隐患，完善线下招聘活动安全风险管控机制，加大校园招聘活动审核把关力度，加强校园外招聘活动监督管理;完善网络招聘安全风险管控机制，加强招聘信息发布动态监测。《通知》提出，健全求职安全风险预警处置机制，畅通毕业生维权投诉渠道，加强日常监管和监察执法，持续开展专项行动，依法打击求职招聘违法违规行为。",
+          "keyProgress": "完善求职安全教育工作长效机制，人社、教育等多方联动，统筹开展宣传教育、风险排查等，推动各项举措落地落细。为全面筑牢毕业生求职安全防线，系统提升高校毕业生求职安全意识、风险识别能力与依法维权能力，现就有关工作通知如下： 一、构建全过程求职安全教育体系 (一)推动求职安全教育实现全覆盖。各高校应完善生涯教育与就业指导课程体系，增加求职安全教育在大学生职业发展与就业指导必修课中的权重，并探索扩展至研究生阶段，做到在校大学生宣传教育全员覆盖;实施分层施教，将求职安全教育贯穿高校学生学习生涯，非毕业班普及基础求职安全常识，毕业班聚焦毕业季高发骗局开展专门警示教育，提升风险识别、个人信息防护、保存证据维权等能力。各地人力资源社会保障、教育部门应结合就业公共服务进校园活动，邀请劳动监察执法人员、公安反诈民警、法官、检察官等进校园以案释法，在校园招聘会、就业服务大厅等重要场合、重点场所设置求职安全宣传专区，摆放警示展板、发放防骗手册，在教室、宿舍、食堂等学生聚集区张贴风险提示，开展高校毕业生求职安全集中宣传。",
+          "whyItMatters": "“两部门联合印发通知加强高校毕业生求职安全教育”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“两部门联合印发通知加强高校毕业生求职安全教育”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“两部门联合印发通知加强高校毕业生求职安全教育”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/yaowen/202612/t20261202_2802074.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-03T00:06:15.612Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261202_2802074.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261202_2802074.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261202_2802074.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261202_2802074.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261202_2802074.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-03T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-f91087",
+        "title": "一小时抢空!“无手机自习室”火了",
+        "oneLine": "政策变化：有意思的是，就在今年9月，为促进学风建设，提升课堂“抬头率”，多所高校出台“无手机课堂”规定，要求学生上课前将手机调至静音、统一放进收纳盒，未经教师许可不得使用。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "近日，北京工业大学通州校区一项名为“无手机自习室”的活动引发关注。据央视新闻消息，近日，多所高校通过发布倡议、提供配套措施等方式，帮助大学生做好手机管理。此前，同济大学数学科学学院、河北农业大学林学院(园林与旅游学院)也开设了“无手机自习室”。",
+          "keyProgress": "而此前一些高校推行的“无手机课堂”，属于嵌入教学环节的刚性制度，由学校、教师执行，学生没有选择空间。教育部《普通高等学校学生管理规定》明确\"鼓励和支持学生实行自我管理、自我服务、自我教育、自我监督\"。落到执行层面，常常变成了禁令、巡查、扣分等外部管控手段，因为执行成本低、也便于量化考核。教会学生看清推荐算法怎么工作、注意力怎么被劫持、AI工具该怎么有效使用，这属于课程和教学的事，一间自习室完不成。",
+          "whyItMatters": "“一小时抢空!无手机自习室火了”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“一小时抢空!无手机自习室火了”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“一小时抢空!无手机自习室火了”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/guancha/202612/t20261202_2801779.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-03T00:06:15.612Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/guancha/202612/t20261202_2801779.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/guancha/202612/t20261202_2801779.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/guancha/202612/t20261202_2801779.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/guancha/202612/t20261202_2801779.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/guancha/202612/t20261202_2801779.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-03T02:00:00.000Z"
+      },
+      {
+        "id": "draft-cluster-real-jyb-education-1vd10uc",
+        "title": "中共中央举行纪念朱德同志诞辰140周年座谈会",
+        "oneLine": "政策变化：admin | 退出 用户中心 0 新华社北京12月1日电 中共中央1日上午在人民大会堂举行座谈会，纪念朱德同志诞辰140周年。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "他指出，朱德同志是伟大的马克思主义者，伟大的无产阶级革命家、政治家、军事家，中国人民解放军的主要缔造者之一，中华人民共和国的开国元勋，是党的第一代中央领导集体的重要成员，为中国人民解放事业和我国社会主义革命和建设事业建立了不朽功勋，深受全党全军全国各族人民崇敬和爱戴。中共中央总书记、国家主席、中央军委主席习近平发表重要讲话强调，要学习朱德同志的崇高思想品德和精神风范，在中国特色社会主义康庄大道上奋勇前进，在以中国式现代化全面推进强国建设、民族复兴伟业中不断登攀，依靠顽强奋斗赢得更大胜利和荣光。中共中央政治局常委李强、王沪宁、蔡奇、丁薛祥、李希出席座谈会，中共中央政治局常委赵乐际主持座谈会。",
+          "keyProgress": "我们要向他学习，坚定不移走中国特色社会主义政治发展道路，在新征程上发展全过程人民民主，不断健全人民当家作主制度体系，推进全面依法治国。我们要向他学习，持之以恒推进全面从严治党，在新征程上驰而不息正风肃纪，一体推进不敢腐不能腐不想腐，不断实现党的自我净化、自我完善、自我革新、自我提高，确保党始终成为中国特色社会主义事业的坚强领导核心。（讲话全文见二版） 赵乐际在主持座谈会时说，习近平总书记的重要讲话，回顾了朱德同志光辉战斗的一生，高度评价了朱德同志为实现党的崇高理想、为人民军队创建和发展、为社会主义民主法制建设、为党的纪律检查工作建立的不朽功勋，号召全党学习朱德同志的崇高思想品德和精神风范，依靠顽强奋斗赢得更大胜利和荣光。习近平在讲话中回顾了朱德同志的光辉一生和卓越贡献。",
+          "whyItMatters": "“中共中央举行纪念朱德同志诞辰140周年座谈会”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“中共中央举行纪念朱德同志诞辰140周年座谈会”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“中共中央举行纪念朱德同志诞辰140周年座谈会”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261202_2111549009.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-03T00:06:16.946Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          },
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261202_2111549014.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-03T00:06:16.946Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261202_2111549009.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261202_2111549009.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261202_2111549009.html"
+          }
+        ],
+        "generatedAt": "2026-12-03T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-1j9wgy4",
+        "title": "始终坚定正确办学方向",
+        "oneLine": "政策变化：《始终坚定正确办学方向》教育的政治属性，突出强调了教育的方向性要求。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "admin | 退出 用户中心 0 ■ 学习贯彻党的二十届五中全会精神，就是要牢牢把握教育的政治属性、人民属性、战略属性，持续健全党中央重大决策部署落实机制 ■ 各级各类学校要善于在党和国家大局中找准自己的坐标，善于把贯彻落实党中央精神与结合实际创造性开展工作统一起来 方向决定道路，道路决定命运。当前，我国学龄人口总量和结构都发生了深刻变化，对资源配置提出了新的要求。各级各类学校要善于在党和国家大局中找准自己的坐标，善于把贯彻落实党中央精神与结合实际创造性开展工作统一起来，以钉钉子精神坚决抓好贯彻落实，不断增强抓落实的自觉性和坚定性，让正确的办学方向在每一所学校落实落细落小。",
+          "keyProgress": "学习贯彻党的二十届五中全会精神，就是要牢牢把握教育的政治属性、人民属性、战略属性，持续健全党中央重大决策部署落实机制，坚持和加强党对教育工作的全面领导，把“培养什么人、怎样培养人、为谁培养人”这一教育的根本问题和建设教育强国的核心课题解决好、回答好。在实践中，要用习近平新时代中国特色社会主义思想铸魂育人，构建固本铸魂的思想政治教育体系，高质量实施新时代立德树人工程。教育的政治属性最终要落在每一所学校的意识形态阵地上，落在每一位教师的政治自觉上，落在每一堂课的价值引导上。要实施教育家精神铸魂强师行动，建设高素质专业化教师队伍，构建素质精良的教师队伍体系。",
+          "whyItMatters": "“始终坚定正确办学方向”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“始终坚定正确办学方向”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“始终坚定正确办学方向”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261202_2111549021.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-03T00:06:16.946Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261202_2111549021.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261202_2111549021.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261202_2111549021.html"
+          }
+        ],
+        "generatedAt": "2026-12-03T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-13d9r77",
+        "title": "为境外高校来华独立办学立规",
+        "oneLine": "政策变化：为了进一步建立健全境外高水平大学、职业院校在海南自由贸易港办学政策体系，海南省教育厅于2025年起草了《海南自由贸易港境外高等教育机构独立办学若干规定（草案）》（以下简称《草案》）并公开征求意见。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "境外高校在我国境内独立办学，开展招生、教学和学术管理，需要妥善处理国家教育主权与学校办学自主权的关系。这有利于延续境外高校的学术传统与治理经验，并结合国际发展趋势开展学科建设；这有助于引进具有国际学术背景和前沿研究经验的教师，发挥境外高校的师资优势。",
+          "keyProgress": "admin | 退出 用户中心 0 2023年，教育部与海南省人民政府联合制定了《境外高等教育机构在海南自由贸易港办学暂行规定》（以下简称《暂行规定》），在推进教育对外开放、引进世界一流教育资源方面进行了大胆创新，允许符合条件的境外高校设立实施理工农医类学科专业教育的学校或具有独立法人资格的校区。境外高校在我国境内独立办学，是引进国际一流教育资源的有效途径，也对教育治理提出了更高要求。如何在发挥境外高校办学自主权、引进国际优质教育资源的同时，完善办学规则、规范教育教学活动并提升管理效能，成为高水平教育对外开放需要回应的重要问题。具体而言，境外高校的办学自主权主要体现在三个方面：一是学术管理自主权，《暂行规定》要求，“办学机构依据章程自主办学，可以参照境外高等教育机构的政策，建立学术管理制度和师生参与学校民主管理的制度”。",
+          "whyItMatters": "“为境外高校来华独立办学立规”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“为境外高校来华独立办学立规”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“为境外高校来华独立办学立规”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261202_2111549026.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-03T00:06:16.946Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/W020261202251525129994.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261202_2111549026.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261202_2111549026.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261202_2111549026.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261202_2111549026.html"
+          }
+        ],
+        "generatedAt": "2026-12-03T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-b76or0",
+        "title": "“一分钱早餐”唤醒学生自主性",
+        "oneLine": "政策变化：“一分钱早餐”不设强制要求，不绑定学分评优，专为愿意早起的学子送上一份实实在在的正向奖励。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "admin | 退出 用户中心 0 支付一分钱，在清晨限定时段内便可买到一份包含主食、鸡蛋、粥品与小菜的营养早餐。近期，南京理工大学、中国矿业大学等多所高校推出“一分钱早餐”，有的每日投放数百份，常常很快便被申领一空。这不是简单的餐饮福利，而是高校以正向激励引导学生规律作息、涵养良好学风的育人实践。",
+          "keyProgress": "我们也欣喜地看到，推出“一分钱早餐”的高校正持续投入真金白银将补贴机制稳定下来，根据学生参与规模灵活调整保障方案，推动“一分钱早餐”从一时的暖心成为长久的陪伴。也要清醒地看到，“一分钱早餐”可以增加学生早起的动力，却未必能直接帮助他们建立自律的生活观念。把学生从被窝里“拉”出来还远远不够，想要真正引导学生建立健康的生活方式，还需要配套睡眠科普、心理疏导、学业指导等多元举措，引导学生把追求短期的外部激励结果转化为主动经营生活的自觉。针对部分大学生晚睡晚起、作息颠倒的共性问题，以往一些高校采用强制打卡、硬性考核的方式倒逼学生早起。",
+          "whyItMatters": "“一分钱早餐唤醒学生自主性”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“一分钱早餐唤醒学生自主性”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“一分钱早餐唤醒学生自主性”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261202_2111549025.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-03T00:06:16.946Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261202_2111549025.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261202_2111549025.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261202_2111549025.html"
+          }
+        ],
+        "generatedAt": "2026-12-03T02:00:00.000Z"
+      }
+    ],
+    "estimatedReadMinutes": 24,
+    "pageCount": 3,
+    "topCardId": "draft-cluster-real-gov-cn-policy-library-135i9pk",
+    "generatedAt": "2026-12-03T02:00:00.000Z",
+    "pushSlots": [
+      "08:30",
+      "12:30",
+      "21:30"
+    ],
+    "edition": "morning",
+    "editionLabel": "晨报",
+    "coverageWindow": {
+      "start": "2026-12-02T00:00:00+08:00",
+      "end": "2026-12-03T10:00:00+08:00"
+    },
+    "editionCardIds": [
+      "draft-cluster-real-gov-cn-policy-library-135i9pk",
+      "draft-real-xinhua-world-vobg42",
+      "draft-real-xinhua-world-qs03ka",
+      "draft-real-xinhua-world-ouu3tk",
+      "draft-real-xinhua-world-7vlzc",
+      "draft-real-mem-cn-53l2lh",
+      "draft-real-xinhua-tech-b1x7uj",
+      "draft-cluster-real-eol-education-1xziwbw",
+      "draft-real-eol-education-1972sy8",
+      "draft-real-eol-education-1i5wqxn",
+      "draft-real-eol-education-f91087",
+      "draft-cluster-real-jyb-education-1vd10uc",
+      "draft-real-jyb-education-1j9wgy4",
+      "draft-real-jyb-education-13d9r77",
+      "draft-real-jyb-education-b76or0"
+    ],
+    "carriedCardIds": []
+  }
+}

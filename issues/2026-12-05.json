@@ -1,0 +1,885 @@
+{
+  "schemaVersion": 2,
+  "publishedAt": "2026-12-05T02:00:00.000Z",
+  "issue": {
+    "id": "daily-public-2026-12-05",
+    "date": "2026-12-05",
+    "userId": "public",
+    "cards": [
+      {
+        "id": "draft-real-xinhua-world-12i9f0p",
+        "title": "美军一架F-16战机在霍尔木兹海峡附近坠毁",
+        "oneLine": "政策变化：据美国《华尔街日报》4日报道，据知情人士透露，美军一架F-16战斗机当天在霍尔木兹海峡附近坠毁，飞行员被一艘美国无人艇救起。",
+        "importance": "S",
+        "credibility": "主流媒体",
+        "tags": [
+          "S",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "报道援引知情人士的话说，该飞行员当时正在海峡附近执行任务，随后飞机坠毁。报道说，参与救援的是一艘“萨罗尼克海盗”无人水面艇，这是该型无人艇在今年美伊冲突中第二次营救美军人员。今年6月，一艘该型无人艇曾救起在阿曼海岸附近被无人机击中的一架“阿帕奇”直升机上的机组人员。",
+          "keyProgress": "美军一架F-16战机在霍尔木兹海峡附近坠毁。美军一架F-16战机在霍尔木兹海峡附近坠毁",
+          "whyItMatters": "“霍尔木兹海峡局势”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在霍尔木兹海峡，“霍尔木兹海峡局势”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看霍尔木兹海峡实际通航量、油价和保险成本是否继续变化，以及美伊双方是否出现新的正式行动。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261205/fbc8210d8b054de5b9c140388dc377a1/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-05T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-05T10:23:58.728Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-05T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-1ip92rl",
+        "title": "俄核科研机构弹药生产设施发生爆炸 5名员工死亡",
+        "oneLine": "风险提醒：俄联邦核中心-全俄实验物理科学研究所4日在社交媒体上表示，该机构位于下诺夫哥罗德州萨罗夫市的一处常规弹药生产设施3日晚发生发射药爆炸并引发火灾，造成员工死亡。",
+        "importance": "S",
+        "credibility": "主流媒体",
+        "tags": [
+          "S",
+          "mustKnow",
+          "risk",
+          "industry",
+          "world",
+          "policy",
+          "disaster"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "risk",
+        "body": {
+          "background": "下诺夫哥罗德州紧急情况部4日发布消息说，萨罗夫核研究中心的一处非核生产设施区域发生紧急情况并引发火灾，5名员工在事故中死亡。该机构表示，事发工段处于完全隔离状态，因此火灾被迅速扑灭。俄联邦核中心-全俄实验物理科学研究所新闻处表示，此次事故与无人机袭击无关。",
+          "keyProgress": "另据今日俄罗斯通讯社4日报道，俄联邦核中心-全俄实验物理科学研究所隶属于俄罗斯国家原子能集团公司。",
+          "whyItMatters": "“俄核科研机构弹药生产设施发生爆炸 5名员工死亡”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
+          "userRelevance": "对于“俄核科研机构弹药生产设施发生爆炸 5名员工死亡”，如果你近期计划前往事发地区或与当地有工作、家人联系，需要留意后续预警；没有直接联系时，可把它作为区域风险背景了解。",
+          "whatToWatch": "接下来要看“俄核科研机构弹药生产设施发生爆炸 5名员工死亡”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261204/fafae22b873f45f0be4cc391a3f48b08/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-04T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-05T10:23:58.728Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-05T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-1momlb2",
+        "title": "中国驻法使馆：法方涉我外交人员间谍言论纯属无中生有",
+        "oneLine": "政策变化：法方错误言论严重损害中国外交人员的尊严和名誉，严重干扰中法关系和双边正常交往，中国驻法国使馆已就此向法方提出严正交涉和抗议。",
+        "importance": "A",
+        "credibility": "主流媒体",
+        "tags": [
+          "A",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "日前，法国《费加罗报》刊文报道，法国情报机构声称中国驻法国使馆外交官“活动异常频繁”“与间谍人员存在联系”。发言人重申，中国外交人员一贯遵守《维也纳外交关系公约》和法国当地法律法规，同法各界开展交往是正常履职，光明磊落，无可指责。11月13日，在法国新闻广播电台播出的一档谈话节目中，受邀嘉宾公然声称，“全体在法华侨华人都是潜在的间谍”。",
+          "keyProgress": "中国驻法国使馆发言人4日就法国媒体散布涉我外交人员错误言论事答记者问时表示，相关言论纯属无中生有、恶意诽谤，中方对此坚决反对，予以强烈谴责。中国驻法国使馆发言人就此表示，该报涉我馆外交人员言论纯属无中生有、恶意诽谤，中方对此坚决反对，予以强烈谴责。发言人表示，我们奉劝有关媒体立即停止诬蔑中国驻法使馆及其人员，不要捕风捉影、无事生非。强烈敦促有关媒体纠正错误，切实采取有效措施消除负面影响，保护中国外交人员依据《维也纳外交关系公约》所享有的正当权益。",
+          "whyItMatters": "“中国驻法使馆：法方涉我外交人员间谍言论纯属无中生有”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在中国，“中国驻法使馆：法方涉我外交人员间谍言论纯属无中生有”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“中国驻法使馆：法方涉我外交人员间谍言论纯属无中生有”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261205/52add270ba4d4eca9d000067a3f06a5f/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-05T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-05T10:23:58.728Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-05T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-nay07r",
+        "title": "美国前总统国家安全事务助理博尔顿获刑6个月",
+        "oneLine": "政策变化：曾在特朗普首个总统任期内担任总统国家安全事务助理的约翰·博尔顿4日被判处6个月监禁，罪名是非法留存国防信息。",
+        "importance": "A",
+        "credibility": "主流媒体",
+        "tags": [
+          "A",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "去年10月，马里兰州联邦地区法院一个大陪审团决定对博尔顿提起诉讼，罪名包括非法存储和传输机密信息等。今年6月，博尔顿在认罪协议中承认，他在撰写回忆录期间将部分涉密笔记分享给亲属。2019年9月，他任总统国家安全事务助理仅一年多就被解雇。",
+          "keyProgress": "博尔顿在其2020年出版的回忆录中批评特朗普的外交政策和政府方针。特朗普曾指控该书包含“高度机密信息”，博尔顿“没有获得批准”出版。博尔顿2024年初再次出书，在书中称特朗普“不适合当总统”。特朗普再度入主白宫后，立即下令剥夺博尔顿的安保待遇，并吊销博尔顿的涉密许可，理由是博尔顿在回忆录中泄露“在政府任职期间获得的敏感信息”。",
+          "whyItMatters": "“美国前总统国家安全事务助理博尔顿获刑6个月”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在美国，“美国前总统国家安全事务助理博尔顿获刑6个月”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“美国前总统国家安全事务助理博尔顿获刑6个月”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261205/22c4ab8a8b734e6485f2a3770fdd32b7/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-05T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-05T10:23:58.728Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-05T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-1d2sa3m",
+        "title": "上海政法机关大力弘扬宪法精神 助力建设更高水平的法治中国平安中国 巡回审判同步网络直播 庭后普法宣传法治精神 2026-12-05 今日上海",
+        "oneLine": "最新进展：上海政法机关大力弘扬宪法精神 助力建设更高水平的法治中国平安中国 巡回审判同步网络直播 庭后普法宣传法治精神 2026-12-05 今日上海。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "local",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "localLife",
+          "generalPublic",
+          "operationsGrowth"
+        ],
+        "section": "local",
+        "body": {
+          "background": "连日来，上海政法机关通过开展巡回审判、趣味普法、开放日等丰富多彩的活动，大力弘扬宪法精神，助力建设更高水平的法治中国、平安中国。12月4日上午，上海市黄浦区人民法院走进南京东路街道开展巡回审判，公开庭审这起&ldquo;狗咬狗&rdquo;引发的财产损害赔偿纠纷案件，并同步进行网络直播。所以，庭审结束后，本案承办法官、黄浦法院民事审判庭三级法官周璇结合本案裁判思路，围绕宠物的法律属性、饲养动物致害责任规则，以及宪法关于公民正确行使自由和权利的基本要求等内容，开展庭后普法互动。",
+          "keyProgress": "他从庭审细节切入，围绕校园安全中的常见风险、法律边界和行为后果进行讲解，并针对不同情形下教育机构应承担的责任作了具体说明，引导同学们增强规则意识、安全意识和自我保护意识。12月4日是第十三个国家宪法日，12月1日至7日是全国第九个&ldquo;宪法宣传周&rdquo;。一只宠物狗咬了另一只宠物狗，原告索赔宠物狗的医疗费，被告却说是对方的狗先动&ldquo;口&rdquo;。前两天，普陀法院也将一起金融借款合同纠纷案的庭审&ldquo;搬&rdquo;到上海科技金融产业集聚区数智金融巡回审判站。",
+          "whyItMatters": "“上海政法机关大力弘扬宪法精神 助力建设更高水平的法治中国平安中国 巡回审判同步网络直播 庭后普法”可能改变个人办事、出行、公共服务或行业规则。提前确认适用范围和生效时间，可以减少信息滞后带来的判断偏差。",
+          "userRelevance": "作为中国居民，你需要留意“上海政法机关大力弘扬宪法精神 助力建设更高水平的法治中国平安中国 巡回审判同步网络直播 庭后普法”是否改变办事、出行或公共服务规则；如果你从事本地生活、运营增长，还应关注行业执行细则。",
+          "whatToWatch": "接下来要看“上海政法机关大力弘扬宪法精神 助力建设更高水平的法治中国平安中国 巡回审判同步网络直播 庭后普法”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "直辖市·上海本地公开信息",
+            "url": "https://www.shanghai.gov.cn/nw4411/20261205/556a5f96e8b94f4db938e9f8208d30c2.html",
+            "sourceId": "city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7",
+            "publishedAt": "2026-12-05T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-05T10:25:52.276Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-05T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-tech-xy7nga",
+        "title": "吴冬梅：AI时代最大的挑战不是技术，而是企业组织进化能力",
+        "oneLine": "最新进展：吴冬梅：AI时代最大的挑战不是技术，而是企业组织进化能力。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "industry",
+          "technology",
+          "ai",
+          "product"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch",
+          "aiProduct",
+          "aiTechnology",
+          "productManagement",
+          "operationsGrowth"
+        ],
+        "section": "ai",
+        "body": {
+          "background": "在圆桌环节，戴尔科技集团全球资深副总裁、中国区董事长吴冬梅表示，中国已经从数字经济阶段迈向智能经济阶段，这不仅是技术升级，更是发展模式、产业体系和企业经营逻辑的深刻变革；当下企业面对的关键问题已不再是“AI能做什么”，而是企业是否为此做好了准备。吴冬梅表示，过去一年很多企业部署大模型、建设智能平台、开发AI应用，但拥有AI能力的企业越来越多，真正由AI带来的业务价值仍显不足，原因在于“AI改变的不只是工具，更是组织”。",
+          "keyProgress": "她认为，几十年来企业管理体系都是围绕人建立的，组织架构、流程设计、绩效管理、决策机制本质上都是为了提高员工效率；据吴冬梅介绍，在戴尔全球内部，员工越来越借助AI完成数据分析、开发测试等服务工作。过去几天完成的任务现在几个小时就能完成，过去需要团队协同的任务现在一个人借助AI智能体即可完成。她将此称为“超级员工”，并表示，未来优秀企业之间的差距，可能不再取决于有多少员工，而取决于有多少能够驾驭AI的超级员工。",
+          "whyItMatters": "“吴冬梅：AI时代最大的挑战不是技术，而是企业组织进化能力”能帮助你判断这项能力是否已经进入工程、产品或商业场景，并据此调整技术选型、产品规划、学习重点或职业判断。",
+          "userRelevance": "如果你从事技术研发、教育研究、AI 产品、AI 技术，可以重点判断“吴冬梅：AI时代最大的挑战不是技术，而是企业组织进化能力”是否已经具备产品落地、技术选型或业务合作价值。",
+          "whatToWatch": "接下来要看“吴冬梅：AI时代最大的挑战不是技术，而是企业组织进化能力”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网科技",
+            "url": "https://www.news.cn/enterprise/20261204/e2c29314c5824743859c291b982bcff3/c.html",
+            "sourceId": "xinhua-tech",
+            "publishedAt": "2026-12-04T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-05T10:23:58.024Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.news.cn/enterprise/20261204/e2c29314c5824743859c291b982bcff3/20261204e2c29314c5824743859c291b982bcff3_20261204a49ea4ca34ea4ee89ecf71680e79ed75.png",
+            "sourceUrl": "https://www.news.cn/enterprise/20261204/e2c29314c5824743859c291b982bcff3/c.html"
+          }
+        ],
+        "generatedAt": "2026-12-05T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-tech-1vcz3vd",
+        "title": "“人工智能+”畅通物流微循环",
+        "oneLine": "最新进展：“人工智能+”畅通物流微循环。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "industry",
+          "technology",
+          "ai",
+          "product"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch",
+          "aiProduct",
+          "aiTechnology",
+          "productManagement",
+          "operationsGrowth"
+        ],
+        "section": "ai",
+        "body": {
+          "background": "今年8月，国家发展改革委、交通运输部联合印发《物流网建设实施方案》，明确提出鼓励发展基于设施设备运行数据、货物流转信息数据的物流领域人工智能大模型，促进实现“人工智能+”物流综合调度。引导交通物流企业与生产制造、商贸流通、跨境贸易等企业开展深度合作，推动物流园区、多式联运枢纽和产业园区联动发展，协同推进供应链降本增效。深化交通运输行业高质量数据集建设，开展行业数据集建设“百数争先”创新行动，探索实施典型场景下货车智能驾驶等重大创新工程，加快培育物流领域新质生产力，推动新能源重卡规模化应用。",
+          "keyProgress": "交通运输部运输服务司副司长杨勇介绍，交通部门将继续落实《物流网建设实施方案》等部署要求，确保实现2030年社会物流总费用与GDP比率降至13.1%这一发展目标。实施好新一轮综合货运枢纽补链强链提升行动，完善枢纽节点功能，加快形成内外联通、安全高效的物流网络。力争用5年左右的时间，推动1000个左右主要货运节点提升多式联运功能和发展质效，“一点一策”完善联运设施体系、信息联通体系、标准规则体系和企业服务体系，加快构建现代化多式联运网络，实现多式联运1小时换装率超过90%。同时，要加快培育一批能够签发多式联运单证、承担全程运输责任的骨干多式联运经营人，培育壮大多式联运新市场。",
+          "whyItMatters": "“人工智能+畅通物流微循环”能帮助你判断这项能力是否已经进入工程、产品或商业场景，并据此调整技术选型、产品规划、学习重点或职业判断。",
+          "userRelevance": "如果你从事技术研发、教育研究、AI 产品、AI 技术，可以重点判断“人工智能+畅通物流微循环”是否已经具备产品落地、技术选型或业务合作价值。",
+          "whatToWatch": "接下来要看“人工智能+畅通物流微循环”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网科技",
+            "url": "https://www.news.cn/tech/20261204/361958a6f7fb422bab8690abfb8a391a/c.html",
+            "sourceId": "xinhua-tech",
+            "publishedAt": "2026-12-04T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-05T10:23:58.024Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-05T02:00:00.000Z"
+      },
+      {
+        "id": "draft-cluster-real-jyb-education-3yrvo0",
+        "title": "以首善标准推进首都基础教育高质量发展",
+        "oneLine": "政策变化：《意见》精神，要全面把握教育的政治属性、人民属性、战略属性，主动服务首都“四个中心”功能建设，既办好人民满意的教育，也为文化传承、科技创新和国家现代化建设奠定人的基础。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "admin | 退出 用户中心 0 近日，《关于深入推进基础教育高质量发展的意见》印发实施，对新征程基础教育改革发展作出系统部署。北京将学习贯彻《意见》精神同落实全国基础教育工作会议部署、谋划“十五五”首都教育发展结合起来，全面贯彻党的教育方针，落实立德树人根本任务，坚持以学生成长为中心，以首善标准推动各项部署落地见效。北京人口结构、科技产业和城市治理深刻变化，群众更加重视教育质量、成长通道和公共服务体验，要求教育变革跟上经济社会变化，不能只在教育内部寻找发展坐标。",
+          "keyProgress": "我们推动发展理念从“首都教育”向“首都人教育”深化，把人的成长发展贯穿改革发展各环节，结合首都实际探索新域新质教育，促进教育供给更好适配学生成长和城市发展需要。坚持贯通融合，推动《意见》部署转化为育人实践 北京坚持问题导向，把贯通学生成长过程、融合育人要素、协同多元主体作为重要路径，推动《意见》部署进入学校治理、课程教学和日常生活。推动历史、中华优秀传统文化和思想政治教育一体推进，严格落实道德与法治（思想政治）、语文、历史三科国家统编教材使用要求，用好红色教育基地和社会大课堂等资源，引导学生坚定文化自信。树立全方位健康教育观，落实每天一节体育课、综合体育活动和课间一刻钟等要求，深化“学练赛评”一体化，巩固“双减”成果，统筹作业管理、作息安排、心理关怀、美育浸润和劳动实践，把身心健康贯穿学校治理和学科教学。",
+          "whyItMatters": "“以首善标准推进首都基础教育高质量发展”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“以首善标准推进首都基础教育高质量发展”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“以首善标准推进首都基础教育高质量发展”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261205_2111550361.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-05T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-05T10:24:01.498Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          },
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261205_2111550359.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-05T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-05T10:24:01.498Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          },
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261205_2111550365.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-05T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-05T10:24:01.498Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261205_2111550361.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261205_2111550361.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261205_2111550361.html"
+          }
+        ],
+        "generatedAt": "2026-12-05T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-h6grug",
+        "title": "“均衡发展”延伸到基础教育全学段",
+        "oneLine": "政策变化：《“均衡发展”延伸到基础教育全学段》对深入推进基础教育高质量发展作出全面系统部署。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "admin | 退出 用户中心 0 ■ 目前我国有中小学幼儿园43万所、在校生2.2亿人、教师1577万人，已建成世界上规模最大且有质量的基础教育体系 ■ 2025年底，学前教育毛入园率达92.9%，义务教育巩固率达96.1%，高中阶段毛入学率达92%，残疾儿童义务教育入学率超过97%，教育公共服务逐步覆盖全民、普惠可及 ■ 全国100%区县实现义务教育基本均衡，正向优质均衡迈进 本报北京12月4日讯（记者 欧媚 见习记者 王奕童）中共中央办公厅、国务院办公厅日前印发了《关于深入推进基础教育高质量发展的意见》（以下简称《意见》）。今天，教育部召开新闻发布会，介绍《意见》和贯彻落实全国基础教育工作会议精神有关情况。田祖荫介绍，过去讲均衡发展，主要是指义务教育阶段。",
+          "keyProgress": "教育部副总督学、基础教育司司长田祖荫指出，《意见》把均衡发展的要求，从义务教育延伸到基础教育全学段，以后学前教育、高中教育都要均衡发展，这是立足基础教育发展新阶段提出的新方向。正是在这样的背景下，《意见》明确提出“促进基础教育均衡发展”，这是基础教育高质量发展的新目标、新要求。田祖荫进一步介绍，一是推进学前教育优质普惠发展，实施学前教育优质普惠发展行动计划，健全学前教育保障机制，深入实施学前一年免费教育政策，努力提高公办幼儿园在园占比，统筹实施好托育一体化的工作。二是推进义务教育优质均衡发展，加快义务教育学校标准化建设，完善集团化办学和学区制管理办法及运行机制，提升寄宿制学校办学条件和管理水平，办好必要的乡村小规模学校，持续实施阳光招生和均衡分班。",
+          "whyItMatters": "“均衡发展延伸到基础教育全学段”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“均衡发展延伸到基础教育全学段”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“均衡发展延伸到基础教育全学段”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261205_2111550347.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-05T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-05T10:24:01.498Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/W020261205251434483052.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261205_2111550347.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261205_2111550347.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261205_2111550347.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261205_2111550347.html"
+          }
+        ],
+        "generatedAt": "2026-12-05T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-1pdxv2d",
+        "title": "把支部建在“链”上",
+        "oneLine": "政策变化：一张清单，党的建设与重点任务同步—— 每年年初，该校各院系级单位党组织都要紧扣教育、科技、人才一体推进要求和学校年度重点任务编制《使命任务红皮书》，一年要干成哪几件事、由哪个党支部牵头，都写在一张清单上。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "近日，华北电力大学先进输电研究所实验室内，一组实测数据让连日奋战的师生们难掩激动。一项行动，支部建设与技术前沿同频—— 在张家口国家风光储输示范基地，该校新能源学院风力发电研究中心党支部联合10余家产学研单位党支部开展党建联建，将实景课堂设在风机旁、储能设备区和调控大厅里。近年来，该校深入开展教师党支部“强国行”专项行动。",
+          "keyProgress": "党的二十届五中全会审议通过的《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》强调，推动党建和业务深度融合，持续破解“两张皮”。华北电力大学以“一张清单、一项行动、一个计划”为抓手，推动党建贯通产业链、创新链、人才链。依托专项行动，建成产学研用平台28个，累计推动66个项目成果转化落地。一个计划，高校与企业聚力攻坚同行—— 为汇聚校企基层党建合力，今年10月，全国能源电力领域“强国行”团队联合行动计划在该校启动。",
+          "whyItMatters": "“把支部建在链上”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“把支部建在链上”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“把支部建在链上”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261205_2111550351.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-05T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-05T10:24:01.498Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261205_2111550351.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261205_2111550351.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261205_2111550351.html"
+          }
+        ],
+        "generatedAt": "2026-12-05T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-1sk1wfk",
+        "title": "一所薄弱高职院校的“翻身”",
+        "oneLine": "政策变化：《一所薄弱高职院校的“翻身”》“对于学生反映的诉求，我们要求24小时内处置办结；",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "日前，记者走入邵阳职业技术学院学生宿舍，学生们高兴地说。admin | 退出 用户中心 0 “现在洗澡再也不用长时间排队等候了！之前，有学生向后勤保卫处反馈宿舍热水出水小、水量少，学校党委第一时间专题研究，迅速落实专项资金推进改造工程。",
+          "keyProgress": "完成204门专业核心课程、34项专业技能抽查标准与毕业设计抽查标准的制修订工作，开发云教材63部、AI教材11部；学校还积极探索非遗传承“课程赋能+市场转化”的产业化路径：从最初单点起步的工作室，到开设18门课程全面铺开，再挂牌成立湖南省首家非遗产业学院。邵阳职院党委副书记、校长许洪范深有感触地说：“当党委班子把方向定准了，党员教师把干劲鼓足了，专业建设把地方产业咬紧了，学校一切以学生为中心，一所薄弱校的翻身就是必然。短期内无法落地解决的事项，必须及时反馈、说明方案。",
+          "whyItMatters": "“一所薄弱高职院校的翻身”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“一所薄弱高职院校的翻身”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“一所薄弱高职院校的翻身”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261205_2111550356.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-05T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-05T10:24:01.498Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261205_2111550356.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261205_2111550356.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261205_2111550356.html"
+          }
+        ],
+        "generatedAt": "2026-12-05T02:00:00.000Z"
+      },
+      {
+        "id": "draft-cluster-real-moe-cn-qx72t0",
+        "title": "教育部负责人就《关于深入推进基础教育高质量发展的意见》答记者问",
+        "oneLine": "政策变化：《教育强国建设规划纲要（2024—2035年）》和三年行动计划明确提出，办强办优基础教育，全面构建公平优质的基础教育体系，到2035年基础教育普及水平和质量稳居世界前列。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "近日，中共中央办公厅、国务院办公厅印发《关于深入推进基础教育高质量发展的意见》（以下简称《意见》），教育部负责人就《意见》有关问题回答了记者的提问。一、《意见》出台的背景和重要意义是什么？答：《意见》出台主要有三个方面的背景。",
+          "keyProgress": "基础教育搞得越扎实，教育强国步伐就越稳、后劲就越足”，要求“努力把我国基础教育越办越好”。党的十八大以来，我国基础教育“三段两类”体系更加完善，发生了格局性变化、取得了历史性成就，总体达到世界高收入国家平均水平。当前，基础教育还面临发展不平衡不充分、学龄人口急剧变化等问题和人工智能等新技术快速发展带来的挑战，教育功利化和内卷倾向尚未根本扭转，学生全面发展还存在短板，教师队伍建设有待加强，学校办学条件仍需改善，办学行为不规范问题时有发生。《意见》跳出教育看教育、立足全局看教育、放眼长远看教育，明确到2030年、2035年基础教育分阶段发展目标，回答好三个问题：2035年的基础教育发展成什么样，人民满意的基础教育办成什么样，站到世界舞台中央的中国需要什么样的基础教育。",
+          "whyItMatters": "“教育部负责人就关于深入推进基础教育高质量发展的意见答记者问”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“教育部负责人就关于深入推进基础教育高质量发展的意见答记者问”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“教育部负责人就关于深入推进基础教育高质量发展的意见答记者问”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "教育部",
+            "url": "https://www.moe.gov.cn/jyb_xwfb/s271/202612/t20261204_1460797.html",
+            "sourceId": "moe-cn",
+            "publishedAt": "2026-12-04T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-05T10:24:02.057Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          },
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/meeting/202612/t20261204_2803083.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-04T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-05T10:24:01.148Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.moe.gov.cn/images/scy_jyb_lgo_03.png",
+            "sourceUrl": "https://www.moe.gov.cn/jyb_xwfb/s271/202612/t20261204_1460797.html"
+          },
+          {
+            "url": "https://www.moe.gov.cn/images/red.png",
+            "sourceUrl": "https://www.moe.gov.cn/jyb_xwfb/s271/202612/t20261204_1460797.html"
+          }
+        ],
+        "generatedAt": "2026-12-05T02:00:00.000Z"
+      },
+      {
+        "id": "draft-cluster-real-chrm-mohrss-dxei7c",
+        "title": "全国 人力资源社会保障部关于修改《职称评审管理暂行规定》的决定",
+        "oneLine": "政策变化：（2026年11月12日人力资源社会保障部令第58号公布 自2027年1月1日起施行） 为深入贯彻落实党中央、国务院关于深化人才发展体制机制改革的决策部署，进一步深化职称制度改革，人力资源社会保障部决定对《职称评审管理暂行规定》作如下修改： 一、第十二条增加一款作为第一款：“职称评审委员会组建单位应。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "industry",
+          "hr",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "hrRecruiting",
+          "generalPublic",
+          "teacher"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "第三款修改为：“申报人属于国家公职人员，受到政务处分的，在政务处分期间不得申报参加职称评审。其他人员受到记过以上处分的，在受处分期间不得申报参加职称评审。” 三、将第十七条修改为：“非公有制经济组织的专业技术人才和自由职业者等申报职称评审，合法权益受到同等保护，履行同等义务，其申报审核、公示、推荐等程序可以由所在工作单位或者人事代理机构等履行。",
+          "keyProgress": "具体要求由所在地人力资源社会保障行政部门规定。” 九、增加一条，作为第三十六条：“人力资源社会保障行政部门建立职称评审委员会质量评估机制，按照职称评审管理权限，对职称评审委员会组建单位开展职称评审工作情况实施综合评估，进行分类管理和常态化监管。” 十、增加一条，作为第三十七条：“人力资源社会保障行政部门建立健全职称信用管理制度，加强对职称活动中相关人员的监督管理。” 十一、增加一条，作为第三十八条：“职称评审委员会组建单位在所实施的职称活动范围内，对申报人、评审专家和职称评审工作人员等实施信用管理，按照规定认定失信行为并作出相应处理。",
+          "whyItMatters": "“全国 人力资源社会保障部关于修改职称评审管理暂行规定的决定”可能影响招聘节奏、人才供给、就业服务或用工判断。对 HR、招聘、求职和关注城市人才政策的人更有参考价值。",
+          "userRelevance": "如果你从事 HR、招聘或求职相关工作，可以重点关注“全国 人力资源社会保障部关于修改职称评审管理暂行规定的决定”涉及的岗位要求、人才供给和地方执行安排；其他用户可把它作为就业环境背景了解。",
+          "whatToWatch": "接下来要看“全国 人力资源社会保障部关于修改职称评审管理暂行规定的决定”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国人力资源市场网",
+            "url": "https://chrm.mohrss.gov.cn/announcement/%e4%ba%ba%e5%8a%9b%e8%b5%84%e6%ba%90%e7%a4%be%e4%bc%9a%e4%bf%9d%e9%9a%9c%e9%83%a8%e5%85%b3%e4%ba%8e%e4%bf%ae%e6%94%b9%e3%80%8a%e8%81%8c%e7%a7%b0%e8%af%84%e5%ae%a1%e7%ae%a1%e7%90%86%e6%9a%82%e8%a1%8c/",
+            "sourceId": "chrm-mohrss",
+            "publishedAt": "2026-12-04T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-05T10:24:04.893Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          },
+          {
+            "title": "中国人力资源市场网",
+            "url": "https://chrm.mohrss.gov.cn/announcement/%e4%ba%ba%e5%8a%9b%e8%b5%84%e6%ba%90%e7%a4%be%e4%bc%9a%e4%bf%9d%e9%9a%9c%e9%83%a8%e7%ad%895%e9%83%a8%e9%97%a8%e5%85%b3%e4%ba%8e%e6%8e%a8%e8%bf%9b%e6%8a%80%e5%b7%a5%e6%95%99%e8%82%b2%e9%ab%98%e8%b4%a8/",
+            "sourceId": "chrm-mohrss",
+            "publishedAt": "2026-12-04T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-05T10:24:04.893Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          },
+          {
+            "title": "中国人力资源市场网",
+            "url": "https://chrm.mohrss.gov.cn/announcement/%e4%ba%ba%e5%8a%9b%e8%b5%84%e6%ba%90%e7%a4%be%e4%bc%9a%e4%bf%9d%e9%9a%9c%e9%83%a8%e5%8a%9e%e5%85%ac%e5%8e%85%e5%85%b3%e4%ba%8e%e5%bc%80%e5%b1%952026%e5%b9%b4%e5%85%a8%e5%9b%bd%e4%ba%ba%e5%8a%9b/",
+            "sourceId": "chrm-mohrss",
+            "publishedAt": "2026-12-04T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-05T10:24:04.893Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-05T02:00:00.000Z"
+      },
+      {
+        "id": "draft-cluster-real-eol-education-1nvg0pw",
+        "title": "教育部：推动残疾学生向学前和高中、高等教育两端“应上尽上”",
+        "oneLine": "最新进展：教育部：推动残疾学生向学前和高中、高等教育两端“应上尽上”。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 12月4日，教育部召开新闻发布会，介绍《关于深入推进基础教育高质量发展的意见》和贯彻落实全国基础教育工作会议精神有关情况。教育部副总督学、基础教育司司长田祖荫会上介绍，截至2025年，全国共有特殊教育学校2464所，在校学生92.7万人，比2012年分别增加611所、54.8万人，适龄残疾儿童义务教育入学率达到97%以上，基本建成以义务教育为主体、覆盖大中小学各学段的特殊教育体系，形成以“随班就读为主体、特教学校为骨干、送教上门和远程教育为补充”的办学格局，走出了一条党委领导、政府主导、部门协同、社会支持、具有中国特色的特殊教育发展道路。",
+          "keyProgress": "加快提升孤独症儿童教育水平，探索完善助教陪读的准入和质量保障机制。开设适需专业，推动职业教育与特殊教育深度融合。进一步健全特殊教育经费投入机制，加大政策、资金、项目倾斜力度，持续改善薄弱地区、薄弱学校办学条件，健全资助体系，确保应助尽助。建设用好国家中小学智慧教育平台，加强数字资源建设，丰富应用场景，推动人工智能在特殊教育辅助评估、个性化学习支持、赋能教师专业水平提升发挥积极作用。",
+          "whyItMatters": "“教育部：推动残疾学生向学前和高中、高等教育两端应上尽上”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“教育部：推动残疾学生向学前和高中、高等教育两端应上尽上”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“教育部：推动残疾学生向学前和高中、高等教育两端应上尽上”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/meeting/202612/t20261204_2803230.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-04T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-05T10:24:01.148Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          },
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/meeting/202612/t20261204_2803085.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-04T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-05T10:24:01.148Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/meeting/202612/t20261204_2803230.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/meeting/202612/t20261204_2803230.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/meeting/202612/t20261204_2803230.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/meeting/202612/t20261204_2803230.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/meeting/202612/t20261204_2803230.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-05T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-kghtyd",
+        "title": "教育部：以“时时放心不下”的责任感守牢中小学安全底线",
+        "oneLine": "政策变化：《意见》规定，把中小学安全作为办学治校的底线要求，以“时时放心不下”的责任感统筹发展和安全。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 12月4日，教育部召开新闻发布会，介绍《关于深入推进基础教育高质量发展的意见》和贯彻落实全国基础教育工作会议精神有关情况。广泛开展安全宣传教育，将“1530”形成习惯，即每天放学前1分钟、每周放学前5分钟、节假日放假前30分钟进行安全提醒和教育。持续推广湖南、广西、海南、甘肃等地围绕防溺水、防欺凌和学生心理健康开展“小切口”地方立法的经验，推动校园安全工作在法治轨道上提质增效。",
+          "keyProgress": "教育部基础教育司司长田祖荫在回答记者提问时表示，教育部将坚决贯彻习近平总书记重要指示精神和《意见》规定，把中小学安全作为办学治校的底线要求，以“时时放心不下”的责任感统筹发展和安全。他指出，岁末年初天气转冷，大风、暴雪等极端天气增多，中小学、幼儿园校舍、消防和学生上下学交通等安全风险加大，“出事的概率会增加，工作的压力在增大，必须更加小心、更加用心”。盯住学校书记、校长和安全主任、班主任等关键岗位，把安全工作各项制度要求落实到教育教学各个环节；严格执行《中小学校岗位安全工作指南》，“这个《指南》出了不是给别人看的，是要给我们用的”，确保处处有人盯、事事有人管、时时有人问。",
+          "whyItMatters": "“教育部：以时时放心不下的责任感守牢中小学安全底线”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“教育部：以时时放心不下的责任感守牢中小学安全底线”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“教育部：以时时放心不下的责任感守牢中小学安全底线”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/meeting/202612/t20261204_2803218.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-04T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-05T10:24:01.148Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/meeting/202612/t20261204_2803218.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/meeting/202612/t20261204_2803218.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/meeting/202612/t20261204_2803218.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/meeting/202612/t20261204_2803218.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/meeting/202612/t20261204_2803218.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-05T02:00:00.000Z"
+      }
+    ],
+    "estimatedReadMinutes": 25,
+    "pageCount": 3,
+    "topCardId": "draft-real-xinhua-world-12i9f0p",
+    "generatedAt": "2026-12-05T02:00:00.000Z",
+    "pushSlots": [
+      "08:30",
+      "12:30",
+      "21:30"
+    ],
+    "edition": "morning",
+    "editionLabel": "晨报",
+    "coverageWindow": {
+      "start": "2026-12-04T00:00:00+08:00",
+      "end": "2026-12-05T10:00:00+08:00"
+    },
+    "editionCardIds": [
+      "draft-real-xinhua-world-12i9f0p",
+      "draft-real-xinhua-world-1ip92rl",
+      "draft-real-xinhua-world-1momlb2",
+      "draft-real-xinhua-world-nay07r",
+      "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-1d2sa3m",
+      "draft-real-xinhua-tech-xy7nga",
+      "draft-real-xinhua-tech-1vcz3vd",
+      "draft-cluster-real-jyb-education-3yrvo0",
+      "draft-real-jyb-education-h6grug",
+      "draft-real-jyb-education-1pdxv2d",
+      "draft-real-jyb-education-1sk1wfk",
+      "draft-cluster-real-moe-cn-qx72t0",
+      "draft-cluster-real-chrm-mohrss-dxei7c",
+      "draft-cluster-real-eol-education-1nvg0pw",
+      "draft-real-eol-education-kghtyd"
+    ],
+    "carriedCardIds": []
+  }
+}

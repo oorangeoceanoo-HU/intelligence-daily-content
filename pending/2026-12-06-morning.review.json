@@ -1,46 +1,31 @@
 {
   "version": 1,
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T10:32:05.035Z",
-  "status": "blocked",
+  "generatedAt": "2026-12-06T11:01:25.347Z",
+  "status": "review",
   "reviewMode": "generated",
-  "candidateSha256": "ed5b5dadf12dbf8a1beb2191ba9b0dce008bdb4a7d1916118079507dd51bc9cf",
+  "candidateSha256": "a04d2708e497d0e4d91a2d0f99931bf998dd139a41e2513340dfa2e190547ea2",
   "counts": {
-    "cards": 10,
-    "pages": 2,
-    "rawItems": 144,
-    "freshCandidates": 51,
-    "publishableCards": 6,
-    "reviewableCards": 4,
-    "rejectedCards": 41,
-    "blockers": 1,
-    "warnings": 8
+    "cards": 15,
+    "pages": 3,
+    "rawItems": 163,
+    "freshCandidates": 71,
+    "publishableCards": 11,
+    "reviewableCards": 11,
+    "rejectedCards": 49,
+    "blockers": 0,
+    "warnings": 13
   },
   "findings": [
     {
       "level": "warning",
-      "code": "compact-issue",
-      "message": "当天只有 10 条合格内容，将按原有日报结构发布精简版；系统不会用旧闻或其他行业内容凑数。"
-    },
-    {
-      "level": "warning",
       "code": "translation-failures",
-      "message": "有 134 条英文或多语言候选没有完成中文化，当前翻译通道为 openai-compatible；这些候选已从最终日报排除。"
-    },
-    {
-      "level": "blocker",
-      "code": "source-concentration",
-      "message": "xinhua-world 占 8/10 条，单一来源超过一半，不能视为覆盖充分。"
+      "message": "有 133 条英文或多语言候选没有完成中文化，当前翻译通道为 openai-compatible；这些候选已从最终日报排除。"
     },
     {
       "level": "warning",
       "code": "source-fetch-failures",
-      "message": "有 8 个来源抓取失败，需要确认是否影响当天覆盖面。"
-    },
-    {
-      "level": "warning",
-      "code": "current-coverage-local",
-      "message": "居住城市与家乡城市：上海、杭州、长春、深圳、伦敦、宿州、汕尾、三门峡、广州、东莞、成都在本时段没有新的可用条目：已监测 1 个可访问来源，但当前只命中 0 个。公共共享日报会监测示例城市，但城市无新增不能阻止其他核心内容出版；发现线索仍需官方或主流来源确认。"
+      "message": "有 6 个来源抓取失败，需要确认是否影响当天覆盖面。"
     },
     {
       "level": "warning",
@@ -69,6 +54,55 @@
       "message": "原文信息量有限，需要确认是否足以支持卡片结论。",
       "cardId": "draft-real-xinhua-world-1wdpi3l",
       "cardTitle": "巴基斯坦矿区遭恐袭已致5死 20余名人质待营救"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文篇幅较短且不是官方或主流来源，需要发布前复核。",
+      "cardId": "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-1nbihpy",
+      "cardTitle": "高等教育国际论坛年会开幕 共议新科技革命时代大学人才培养 2026-12-06 今日上海"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "一句话导读偏短，可能没有讲清楚核心事实。",
+      "cardId": "draft-real-jyb-education-yumta4",
+      "cardTitle": "为幼儿自主探索创造空间"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "一句话导读偏短，可能没有讲清楚核心事实。",
+      "cardId": "draft-real-jyb-education-1lg5xs0",
+      "cardTitle": "适度等待：看见孩子的生长力量"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "一句话导读偏短，可能没有讲清楚核心事实。",
+      "cardId": "draft-real-jyb-education-19k14t6",
+      "cardTitle": "班主任须向秩序要时间"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "一句话导读偏短，可能没有讲清楚核心事实。",
+      "cardId": "draft-real-jyb-education-3fhdhv",
+      "cardTitle": "学校管理要为时间立框架"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "一句话导读偏短，可能没有讲清楚核心事实。",
+      "cardId": "draft-real-jyb-education-1rdovvu",
+      "cardTitle": "夺回时间管理的主动权"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "一句话导读偏短，可能没有讲清楚核心事实。",
+      "cardId": "draft-real-jyb-education-4j6k7e",
+      "cardTitle": "“山城红”浸润学子心"
     }
   ]
 }

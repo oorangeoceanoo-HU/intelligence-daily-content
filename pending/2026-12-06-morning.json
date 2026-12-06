@@ -42,7 +42,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-06T10:04:42.465Z",
+            "fetchedAt": "2026-12-06T10:35:12.991Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -88,7 +88,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-06T10:04:42.465Z",
+            "fetchedAt": "2026-12-06T10:35:12.991Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -132,7 +132,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-06T10:04:42.465Z",
+            "fetchedAt": "2026-12-06T10:35:12.991Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -181,7 +181,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-06T10:04:42.465Z",
+            "fetchedAt": "2026-12-06T10:35:12.991Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -226,7 +226,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-06T10:04:41.230Z",
+            "fetchedAt": "2026-12-06T10:35:11.004Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -270,7 +270,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-06T10:04:41.230Z",
+            "fetchedAt": "2026-12-06T10:35:11.004Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -314,7 +314,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-06T10:04:42.465Z",
+            "fetchedAt": "2026-12-06T10:35:12.991Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -358,7 +358,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-06T10:04:42.465Z",
+            "fetchedAt": "2026-12-06T10:35:12.991Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -367,96 +367,395 @@
         "generatedAt": "2026-12-06T02:00:00.000Z"
       },
       {
-        "id": "draft-real-xinhua-world-6jhzn3",
-        "title": "尼日利亚中部暴力冲突已致超60人死亡",
-        "oneLine": "政策变化：尼日利亚媒体和民间组织5日说，该国中部高原州日前发生的暴力冲突已造成至少60人死亡，数百间房屋被毁。",
+        "id": "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-1nbihpy",
+        "title": "高等教育国际论坛年会开幕 共议新科技革命时代大学人才培养 2026-12-06 今日上海",
+        "oneLine": "政策变化：昨天，由中国高等教育学会和同济大学联合主办的2026高等教育国际论坛年会在同济大学开幕。",
         "importance": "B",
-        "credibility": "主流媒体",
+        "credibility": "待确认",
         "tags": [
           "B",
-          "mustKnow",
           "industry",
-          "world",
-          "policy"
+          "local",
+          "policy",
+          "china"
         ],
         "industries": [
+          "localLife",
           "generalPublic",
-          "financeInvestment",
-          "operationsGrowth",
-          "contentCreator"
+          "operationsGrowth"
         ],
-        "section": "front",
+        "section": "local",
         "body": {
-          "background": "尼日利亚《先锋报》报道称，日前在高原州发生的冲突事件已造成62人死亡，包括4名安全人员。截至5日，州政府和警方尚未公布伤亡人数。仍有数名居民失踪，数千人被迫流离失所。",
-          "keyProgress": "高原州一个贝罗姆族青年组织先前发表声明说，此次冲突始于3日夜间，持续至4日，波及该州多个社区，造成数百间房屋被毁。",
-          "whyItMatters": "“尼日利亚中部暴力冲突已致超60人死亡”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
-          "userRelevance": "即使你不在事发地区，“尼日利亚中部暴力冲突已致超60人死亡”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
-          "whatToWatch": "接下来要看“尼日利亚中部暴力冲突已致超60人死亡”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+          "background": "中国高等教育学会与世界银行共同发布合作研究报告《从政策到行动：人工智能时代中国高等教育高质量发展的政策路径与高校实践》，并交换新一轮合作文书。论坛以&ldquo;新科技革命时代的大学人才培养：机遇与挑战&rdquo;为主题，来自全球五大洲36个国家（地区）的20余个国际组织和政府机构代表、近500位中外大学校长和专家学者参会。活动现场，西安交通大学原校长、人机混合增强智能全国重点实验室主任、中国工程院院士郑南宁发表《AI时代的教育，变革与本质的守护》主旨报告。",
+          "keyProgress": "郑南宁认为，要坚持变革中守护教育本质，守住基本功、创造力、同理心与价值观。教育部副部长任友群通过视频方式致辞。中国高等教育学会会长林蕙青，上海市副市长贺青等出席开幕式并致辞。美国教育委员会主席泰德&middot;米切尔视频致辞。",
+          "whyItMatters": "“高等教育国际论坛年会开幕 共议新科技革命时代大学人才培养 2026-12-06 今日上海”可能改变个人办事、出行、公共服务或行业规则。提前确认适用范围和生效时间，可以减少信息滞后带来的判断偏差。",
+          "userRelevance": "作为中国居民，你需要留意“高等教育国际论坛年会开幕 共议新科技革命时代大学人才培养 2026-12-06 今日上海”是否改变办事、出行或公共服务规则；如果你从事本地生活、运营增长，还应关注行业执行细则。",
+          "whatToWatch": "接下来要看“高等教育国际论坛年会开幕 共议新科技革命时代大学人才培养 2026-12-06 今日上海”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
         },
         "sourceLinks": [
           {
-            "title": "新华网国际",
-            "url": "https://www.news.cn/world/20261205/4d5664873070468297fbe6c6df767f94/c.html",
-            "sourceId": "xinhua-world",
-            "publishedAt": "2026-12-05T00:00:00+08:00",
+            "title": "直辖市·上海本地公开信息",
+            "url": "https://www.shanghai.gov.cn/nw4411/20261206/478fe74daa1c4fb99bb828490a40aa9b.html",
+            "sourceId": "city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7",
+            "publishedAt": "2026-12-06T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-06T10:04:42.465Z",
+            "fetchedAt": "2026-12-06T10:37:28.082Z",
             "sourceMethod": "web",
-            "verificationStatus": "confirmed"
+            "verificationStatus": "pending"
           }
         ],
         "images": [],
         "generatedAt": "2026-12-06T02:00:00.000Z"
       },
       {
-        "id": "draft-real-xinhua-world-1wdpi3l",
-        "title": "巴基斯坦矿区遭恐袭已致5死 20余名人质待营救",
-        "oneLine": "政策变化：巴基斯坦俾路支省首席部长萨尔夫拉兹·布格蒂5日发表声明说，该省贾盖地区一处采矿项目营地发生的恐怖袭击事件及随后的交火已造成5人死亡、14人受伤。",
+        "id": "draft-real-jyb-education-9ycwck",
+        "title": "浙江永嘉：“小锅菜”暖了托班幼儿的胃",
+        "oneLine": "政策变化：记者了解到，永嘉县幼儿园对托班膳食实行小锅现做，师傅在制作时会结合托班幼儿咀嚼吞咽能力，明确加工标准。",
         "importance": "B",
-        "credibility": "主流媒体",
+        "credibility": "待确认",
         "tags": [
           "B",
-          "mustKnow",
           "industry",
-          "world",
-          "policy"
+          "education",
+          "policy",
+          "china"
         ],
         "industries": [
-          "generalPublic",
-          "financeInvestment",
-          "operationsGrowth",
-          "contentCreator"
+          "teacher",
+          "educationResearch",
+          "generalPublic"
         ],
-        "section": "front",
+        "section": "industry",
         "body": {
-          "background": "截至目前，安全部队已成功解救包括外国人在内的950余人，并已清查营地大部分区域。在恐怖袭击及随后交火中，1名安全人员殉职、4名安全人员受伤，另有4名平民死亡、10名平民受伤。声明强调，巴安全部队正继续展开行动，以解救其余包括外国人在内的20余名人质。",
-          "keyProgress": "声明说，巴安全部队正在清剿该处营地的恐怖分子。目前，这些人质被恐怖分子扣押在营地某个区域，确保人质安全仍是巴方当前首要任务。",
-          "whyItMatters": "“巴基斯坦矿区遭恐袭已致5死 20余名人质待营救”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
-          "userRelevance": "即使你不在事发地区，“巴基斯坦矿区遭恐袭已致5死 20余名人质待营救”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
-          "whatToWatch": "接下来要看“巴基斯坦矿区遭恐袭已致5死 20余名人质待营救”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+          "background": "admin | 退出 用户中心 0 本报讯（通讯员 金澜 记者 蒋亦丰）近日，记者在浙江省温州市永嘉县机关幼儿园发现，同样是南瓜做的点心，小、中、大班幼儿吃的是南瓜饼，托班幼儿吃的则是南瓜馒头。园长侯雪珍解释：“南瓜饼含三分之一糯米，不太适合托班幼儿，而这款特制的馒头，比常规的更加松软，口感偏清淡，更适合他们。” 这道专属于托班幼儿的南瓜馒头，源于永嘉县正在推广的“小锅菜”托育个性化膳食服务改革。",
+          "keyProgress": "他们年纪小，消化系统发育尚不完善，幼儿园现有伙食无法满足其需求。随着托幼一体化政策推进，越来越多的2—3岁幼儿走进幼儿园。今年9月，永嘉县出台托育膳食安全管理办法，以乡土膳食为载体，力求把卫健部门的专业营养意见转化为“幼儿吃得下、园所做得出、乡土拿得出”的日常餐食。教育和卫健两部门联手，首批完成不少于40种永嘉乡土食材营养成分检测与幼儿适宜性评估，形成了托班本土食材资源库清单。",
+          "whyItMatters": "“浙江永嘉：小锅菜暖了托班幼儿的胃”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“浙江永嘉：小锅菜暖了托班幼儿的胃”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“浙江永嘉：小锅菜暖了托班幼儿的胃”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
         },
         "sourceLinks": [
           {
-            "title": "新华网国际",
-            "url": "https://www.news.cn/world/20261205/b7d3f10b641247a7b039dde537811563/c.html",
-            "sourceId": "xinhua-world",
-            "publishedAt": "2026-12-05T00:00:00+08:00",
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550399.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-06T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-06T10:04:42.465Z",
+            "fetchedAt": "2026-12-06T10:35:20.598Z",
             "sourceMethod": "web",
-            "verificationStatus": "confirmed"
+            "verificationStatus": "pending"
           }
         ],
-        "images": [],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550399.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550399.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550399.html"
+          }
+        ],
+        "generatedAt": "2026-12-06T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-wggrip",
+        "title": "不识字的祖辈也能陪孩子阅读",
+        "oneLine": "政策变化：admin | 退出 用户中心 0 《全民阅读促进条例》正式施行后，家庭亲子阅读从倡导走向法治保障，监护人和幼儿园的责任被进一步明确。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "最初，我们按常规亲子共读设计活动，借阅和陪伴都默认家长能陪读，但在推进中发现，祖辈照料、祖辈不识字的家庭难以承受这套要求。这一转变能够发生，前提是孩子在园内已经“会讲”。但在江西省婺源县第六幼儿园，一些孩子由祖辈照料，部分祖辈不识字，传统“家长读、孩子听”的共读模式遇到了现实阻碍。",
+          "keyProgress": "如果幼儿园只提供书、只提要求，阅读就很难真正落实到这些家庭里。对不识字的祖辈，由值班教师协助登记，无须填表，参与成本降到最低。园所没有把“朗读”作为共读的前提，而是重新定义共读标准：不要求祖辈读文字，只需陪孩子翻看画面，静静倾听孩子讲述看到的故事。栏目开办初期，教师主动邀约家长录制投稿，曾一度被拒绝。",
+          "whyItMatters": "“不识字的祖辈也能陪孩子阅读”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“不识字的祖辈也能陪孩子阅读”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“不识字的祖辈也能陪孩子阅读”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550404.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-06T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-06T10:35:20.598Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550404.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550404.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550404.html"
+          }
+        ],
+        "generatedAt": "2026-12-06T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-1kczsmd",
+        "title": "教师做研究要抓碎片时间",
+        "oneLine": "政策变化：admin | 退出 用户中心 0 ■建设高素质专业化教师队伍 本期关注：时间管理 很多一线教师反映自己缺乏课题研究的时间与理论基础，具体表现为：没有整块时间做课题，研究容易和日常教学脱节，变成“前期搁置、临近结题集中补材料”的突击式整理。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "我鼓励青年教师积极参与微写作活动，通过公众号、朋友圈等形式发布课堂反思、生活故事、热点评论等随笔，用自身行动践行微写作训练；开展师生同题共写、微写微评等活动，加大课题研究的力度；其实，教师做研究是为了优化日常教学、提高育人效率。",
+          "keyProgress": "我从2018年起，就把小课题微研究作为抓手培养青年教师，将研究落在课堂。引导教师在课堂教学中进行微写作训练：发现训练点、课堂实践微写作、把学生习作整理成文。青年教师有了可操作的教学脚手架，融入自己的想法与经验，在不断实践与反思中迅速成长。将课题研究与成果展示相结合，每学期末收集整理青年教师的课例，编写为可推广使用的课例集。",
+          "whyItMatters": "“教师做研究要抓碎片时间”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“教师做研究要抓碎片时间”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“教师做研究要抓碎片时间”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550406.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-06T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-06T10:35:20.598Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/W020261206251463759377.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550406.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550406.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550406.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550406.html"
+          }
+        ],
+        "generatedAt": "2026-12-06T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-ptuf2b",
+        "title": "当传统游戏与社会情感教育相遇",
+        "oneLine": "政策变化：admin | 退出 用户中心 0 社会情感能力是幼儿终身学习的基础，关乎其未来的人际交往、情绪管理和人格健全。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "一方面开展显性环境创设：在户外场地划分出传统游戏文化区，设置投壶礼仪亭、滚铁环协力道等，通过实物、图示和儿歌呈现游戏规则与社会情感目标；在一些幼儿园，传统游戏的开展往往停留在简单的规则模仿层面，缺乏递进式的社会情感目标设计，游戏体验流于表面。园所教研组在教师遇到困难时及时组织适应性调整研讨，每月开展传统游戏优化工作坊活动，组织教师基于案例讨论改进方案、解决困惑。",
+          "keyProgress": "要充分释放传统游戏的社会情感教育潜能，需构建显性引导和隐性支持并行的游戏生态，通过精心创设游戏环境、动态调整游戏互动，辅以教师适时引导，帮助幼儿在游戏中发展社会情感能力。投放游戏材料百宝箱，提供陀螺、翻花绳等可自由组合的传统玩具，并附情感引导卡，教师可以提问：“如果同伴输了，我们可以说什么、做什么？同时，教师对幼儿游戏进行记录，放进幼儿成长档案，归入社会情感发展这一项。设计“百变影子”游戏，帮幼儿认识身体表达，建立自我认同。",
+          "whyItMatters": "“当传统游戏与社会情感教育相遇”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“当传统游戏与社会情感教育相遇”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“当传统游戏与社会情感教育相遇”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550401.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-06T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-06T10:35:20.598Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550401.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550401.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550401.html"
+          }
+        ],
+        "generatedAt": "2026-12-06T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-nudw5f",
+        "title": "教师的时间应花在哪里",
+        "oneLine": "政策变化：admin | 退出 用户中心 0 ■建设高素质专业化教师队伍 本期关注：时间管理 在一线，常听到教师感慨“太忙”，但忙不等于有效。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "对学生认知特点、情感需求、家庭背景的每一次深入了解，都会沉淀为因材施教的底气。有的教师终日忙碌，专业却始终在原地打转；有的教师从容不迫，育人水平却年年精进。",
+          "keyProgress": "二者的分野，往往在于时间投向了哪里、如何投放，这是教师专业发展的必答题。在此基础上，教师可以有意识地把观察转化为研究，记录学生的典型表现与自己的思考。当零散的了解汇成系统的认识，教师对学生的把握便从经验直觉走向专业判断，教育便有了温度与精度。教师专业素养的高度取决于专业积淀的厚度，而积淀主要来自阅读与反思。",
+          "whyItMatters": "“教师的时间应花在哪里”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“教师的时间应花在哪里”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“教师的时间应花在哪里”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550409.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-06T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-06T10:35:20.598Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/W020261206251484125367.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550409.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550409.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550409.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550409.html"
+          }
+        ],
+        "generatedAt": "2026-12-06T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-yumta4",
+        "title": "为幼儿自主探索创造空间",
+        "oneLine": "最新进展：为幼儿自主探索创造空间。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "“以往的幼儿游戏多由教师主导，时空边界分明，玩法也受局限。比如，南山区阳光育才幼儿园开展混龄区域互访游戏，创设25个游戏场，并配备游戏导师。阳光育才幼儿园每次开展混龄游戏后，都会组织教师复盘，共性问题由教师集体研讨解决，个性化问题则由教师回到现场观察，寻找更适宜的解决方式。",
+          "keyProgress": "全区通过教研支持、评价引领，引导教师关注幼儿的兴趣与需求，让幼儿在自主探索、动手实践中收获快乐、发展能力。在教师钟文颖的帮助下，他们装上小风扇，还将电线反接、改变风向。南山区从游戏资源、教师支持和评价引领等方面着手，引导幼儿园丰富游戏材料和活动资源。南山区还注重提升幼儿园教师的专业能力，引导教师从游戏的主导者转变为幼儿自主探索的支持者。",
+          "whyItMatters": "“为幼儿自主探索创造空间”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“为幼儿自主探索创造空间”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“为幼儿自主探索创造空间”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550396.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-06T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-06T10:35:20.598Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550396.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550396.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261206_2111550396.html"
+          }
+        ],
         "generatedAt": "2026-12-06T02:00:00.000Z"
       }
     ],
-    "estimatedReadMinutes": 14,
-    "pageCount": 2,
+    "estimatedReadMinutes": 21,
+    "pageCount": 3,
     "topCardId": "draft-real-xinhua-world-11oalxs",
     "generatedAt": "2026-12-06T02:00:00.000Z",
     "pushSlots": [
@@ -479,8 +778,13 @@
       "draft-real-mem-cn-14jcn9b",
       "draft-real-xinhua-world-1kw53z0",
       "draft-real-xinhua-world-jp3674",
-      "draft-real-xinhua-world-6jhzn3",
-      "draft-real-xinhua-world-1wdpi3l"
+      "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-1nbihpy",
+      "draft-real-jyb-education-9ycwck",
+      "draft-real-jyb-education-wggrip",
+      "draft-real-jyb-education-1kczsmd",
+      "draft-real-jyb-education-ptuf2b",
+      "draft-real-jyb-education-nudw5f",
+      "draft-real-jyb-education-yumta4"
     ],
     "carriedCardIds": []
   }

@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T10:32:05.035Z",
+  "status": "blocked",
+  "reviewMode": "generated",
+  "candidateSha256": "ed5b5dadf12dbf8a1beb2191ba9b0dce008bdb4a7d1916118079507dd51bc9cf",
+  "counts": {
+    "cards": 10,
+    "pages": 2,
+    "rawItems": 144,
+    "freshCandidates": 51,
+    "publishableCards": 6,
+    "reviewableCards": 4,
+    "rejectedCards": 41,
+    "blockers": 1,
+    "warnings": 8
+  },
+  "findings": [
+    {
+      "level": "warning",
+      "code": "compact-issue",
+      "message": "当天只有 10 条合格内容，将按原有日报结构发布精简版；系统不会用旧闻或其他行业内容凑数。"
+    },
+    {
+      "level": "warning",
+      "code": "translation-failures",
+      "message": "有 134 条英文或多语言候选没有完成中文化，当前翻译通道为 openai-compatible；这些候选已从最终日报排除。"
+    },
+    {
+      "level": "blocker",
+      "code": "source-concentration",
+      "message": "xinhua-world 占 8/10 条，单一来源超过一半，不能视为覆盖充分。"
+    },
+    {
+      "level": "warning",
+      "code": "source-fetch-failures",
+      "message": "有 8 个来源抓取失败，需要确认是否影响当天覆盖面。"
+    },
+    {
+      "level": "warning",
+      "code": "current-coverage-local",
+      "message": "居住城市与家乡城市：上海、杭州、长春、深圳、伦敦、宿州、汕尾、三门峡、广州、东莞、成都在本时段没有新的可用条目：已监测 1 个可访问来源，但当前只命中 0 个。公共共享日报会监测示例城市，但城市无新增不能阻止其他核心内容出版；发现线索仍需官方或主流来源确认。"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文信息量有限，需要确认是否足以支持卡片结论。",
+      "cardId": "draft-real-xinhua-world-1o0rshs",
+      "cardTitle": "伊朗称5艘油轮在霍尔木兹海峡东部海域爆炸起火"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文信息量有限，需要确认是否足以支持卡片结论。",
+      "cardId": "draft-real-xinhua-world-11oalxs",
+      "cardTitle": "美军一架F-16战机在霍尔木兹海峡附近坠毁"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文信息量有限，需要确认是否足以支持卡片结论。",
+      "cardId": "draft-real-xinhua-world-6jhzn3",
+      "cardTitle": "尼日利亚中部暴力冲突已致超60人死亡"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文信息量有限，需要确认是否足以支持卡片结论。",
+      "cardId": "draft-real-xinhua-world-1wdpi3l",
+      "cardTitle": "巴基斯坦矿区遭恐袭已致5死 20余名人质待营救"
+    }
+  ]
+}

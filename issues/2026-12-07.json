@@ -1,0 +1,868 @@
+{
+  "schemaVersion": 2,
+  "publishedAt": "2026-12-07T02:00:00.000Z",
+  "issue": {
+    "id": "daily-public-2026-12-07",
+    "date": "2026-12-07",
+    "userId": "public",
+    "cards": [
+      {
+        "id": "draft-real-xinhua-world-1oare6r",
+        "title": "伊朗称5艘油轮在霍尔木兹海峡东部海域爆炸起火",
+        "oneLine": "风险提醒：伊朗伊斯兰革命卫队海军5日发表声明说，5艘“违规”油轮当天傍晚在霍尔木兹海峡东部海域发生爆炸并起火。",
+        "importance": "S",
+        "credibility": "主流媒体",
+        "tags": [
+          "S",
+          "mustKnow",
+          "risk",
+          "industry",
+          "world",
+          "policy",
+          "disaster"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "risk",
+        "body": {
+          "background": "声明说，这些油轮关闭定位系统，试图夜间经霍尔木兹海峡南部未经授权的航线秘密运出原油，在该海峡东部海域以船对船方式向超级油轮转运原油时发生爆炸并起火。声明警告说，关闭定位系统、选择未经授权的航线以及秘密转运货物等行为无法保证船只安全通行。无视航行警告和安全规定可能使船东资产、石油货物及船员生命面临严重风险。",
+          "keyProgress": "伊朗称5艘油轮在霍尔木兹海峡东部海域爆炸起火。伊朗称5艘油轮在霍尔木兹海峡东部海域爆炸起火",
+          "whyItMatters": "“霍尔木兹海峡局势”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
+          "userRelevance": "对于“霍尔木兹海峡局势”，如果你近期计划前往事发地区或与当地有工作、家人联系，需要留意后续预警；没有直接联系时，可把它作为区域风险背景了解。",
+          "whatToWatch": "接下来要看“霍尔木兹海峡局势”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261206/20cc77de14694892b72c779e7bdf1ed5/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-06T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-07T11:11:56.250Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-07T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-1xw4874",
+        "title": "艾森科特宣布成功组建以色列政府并将提交议会批准",
+        "oneLine": "政策变化：以色列总统发言人6日晚发布消息，获以总统授权组阁的正直党领导人艾森科特当晚正式通知以总统赫尔佐格，他已成功组建政府，并将提交议会批准。",
+        "importance": "A",
+        "credibility": "主流媒体",
+        "tags": [
+          "A",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "以色列媒体此前报道，艾森科特可能于6日宣布组建由阿拉伯裔政党提供外部支持的少数派政府，并在议会举行信任投票前继续与有关政党展开谈判，争取扩大执政联盟。艾森科特在社交媒体平台发文说：“我做到了。” 12月6日，以色列总统赫尔佐格在耶路撒冷接听正直党领导人艾森科特的电话。",
+          "keyProgress": "新华社发（以色列政府新闻办公室供图） 赫尔佐格回应说，希望艾森科特继续努力，以赢得公众信任，“我们必须避免再次举行选举，防止人民分裂”。根据以色列政府基本法，获授权组阁者向总统报告完成组阁任务后，议长须向议会全体会议通报有关情况，议会须在通报后7天内就新政府举行信任投票。如果获得通过，新政府将正式就职并开始其任期。报道称，目前两个阿拉伯裔政党均准备在必要情况下支持艾森科特领导的新政府。",
+          "whyItMatters": "“艾森科特宣布成功组建以色列政府并将提交议会批准”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在以色列，“艾森科特宣布成功组建以色列政府并将提交议会批准”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“艾森科特宣布成功组建以色列政府并将提交议会批准”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261207/9207289fe3ec4a89a136250eebb9e74c/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-07T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-07T11:11:56.250Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.news.cn/world/20261207/9207289fe3ec4a89a136250eebb9e74c/9oRSwRXVkCv6MxHc.jpeg",
+            "sourceUrl": "https://www.news.cn/world/20261207/9207289fe3ec4a89a136250eebb9e74c/c.html"
+          }
+        ],
+        "generatedAt": "2026-12-07T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-1xn1jom",
+        "title": "外交部：菲方应立即停止挑衅滋扰、恶意炒作",
+        "oneLine": "最新进展：外交部：菲方应立即停止挑衅滋扰、恶意炒作。",
+        "importance": "A",
+        "credibility": "主流媒体",
+        "tags": [
+          "A",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "菲律宾海警船不顾中方多次警告，蓄意抵近中方船只，严重威胁作业安全。中国海警船依法采取必要措施，正当合法、专业规范，菲方应当立即停止挑衅滋扰、停止恶意炒作。中方将继续坚定捍卫自身领土主权和海洋权益，坚定维护南海和平稳定。",
+          "keyProgress": "外交部：菲方应立即停止挑衅滋扰、恶意炒作。外交部：菲方应立即停止挑衅滋扰、恶意炒作",
+          "whyItMatters": "“外交部：菲方应立即停止挑衅滋扰、恶意炒作”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在事发地区，“外交部：菲方应立即停止挑衅滋扰、恶意炒作”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“外交部：菲方应立即停止挑衅滋扰、恶意炒作”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261207/1a46766c8d84460f8a83ff17be7d535f/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-07T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-07T11:11:56.250Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-07T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-1erl8jv",
+        "title": "一中国公民在纽约遇袭身亡 外交部：希望此案得到依法公正处理",
+        "oneLine": "政策变化：中国驻纽约总领馆密切关注此案，已向美方提出交涉，将根据家属的需要依法提供必要协助。",
+        "importance": "A",
+        "credibility": "主流媒体",
+        "tags": [
+          "A",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "一名中国公民日前在纽约遇袭身亡，外交部发言人毛宁7日在例行记者会上答问时说，我们注意到有关报道，对受害人表示沉痛哀悼，对他的家人表示慰问，希望此案得到依法公正处理，肇事者受到严惩。中国政府希望美方重视此案反映的问题，采取切实有效措施，防止歧视性的暴力行为，为中国公民在美生活提供安全友善的环境。",
+          "keyProgress": "一中国公民在纽约遇袭身亡 外交部：希望此案得到依法公正处理。一中国公民在纽约遇袭身亡 外交部：希望此案得到依法公正处理",
+          "whyItMatters": "“一中国公民在纽约遇袭身亡 外交部：希望此案得到依法公正处理”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在中国，“一中国公民在纽约遇袭身亡 外交部：希望此案得到依法公正处理”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“一中国公民在纽约遇袭身亡 外交部：希望此案得到依法公正处理”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261207/ccac473595334421b63f9a1c922438e5/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-07T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-07T11:11:56.250Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-07T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-mem-cn-3mt0f1",
+        "title": "国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈",
+        "oneLine": "风险提醒：近日，根据《国务院安委会安全生产约谈实施办法 (试行)》相关规定，国务院安委会办公室对近期发生重大火灾事故的福建省泉州市、山西省太原市人民政府主要负责人进行约谈。",
+        "importance": "A",
+        "credibility": "官方来源",
+        "tags": [
+          "A",
+          "mustKnow",
+          "risk",
+          "industry",
+          "disaster",
+          "publicSafety",
+          "china"
+        ],
+        "industries": [
+          "generalPublic",
+          "localLife",
+          "operationsGrowth"
+        ],
+        "section": "risk",
+        "body": {
+          "background": "约谈指出，今年以来，全国安全生产形势总体稳定，但福建泉州、山西太原两地先后发生重大火灾事故，造成重大人员伤亡，火灾防控形势严峻复杂。约谈要求，两地要提高政治站位、树牢安全发展理念，坚持统筹发展和安全，狠抓各项措施落实，压实安全责任，坚决防范遏制重特大事故发生。要聚焦重点关键环节，强化精准防控，用好“一件事”全链条治理经验，全面开展动火作业、多业态混合经营场所、劳动密集型企业等重点领域排查整治，持续深化畅通“生命通道”和拆窗破网专项行动。",
+          "keyProgress": "要严格落实 “党政同责、一岗双责、齐抓共管、失职追责”和“三管三必须”要求，厘清部门监管职责，形成权责清晰、协同联动的监管格局。要坚持眼睛向下，做强基层一线，完善治理机制，补齐工作短板，着力构建县乡一体、群防群治的基层消防治理体系。年底前后，务必时刻绷紧安全生产这根弦，全力以赴查风险、除隐患、防事故，切实维护人民群众生命财产安全和社会稳定。应急管理部、住房城乡建设部、国家消防救援局等有关部门参加约谈。",
+          "whyItMatters": "“国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
+          "userRelevance": "对于“国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈”，如果你居住、出行或有家人在山西、福建，应及时查看当地预警和交通变化；不在相关地区时，通常无需改变日常安排。",
+          "whatToWatch": "接下来要看“国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
+        },
+        "sourceLinks": [
+          {
+            "title": "应急管理部",
+            "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261206_741754.shtml",
+            "sourceId": "mem-cn",
+            "publishedAt": "2026-12-06T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-07T11:11:54.512Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-07T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-mem-cn-14jcn9b",
+        "title": "国家防灾减灾救灾委员会办公室 应急管理部发布2026年12月全国自然灾害风险形势",
+        "oneLine": "风险提醒：近日，国家防灾减灾救灾委员会办公室、应急管理部会同自然资源部、水利部、农业农村部、中国气象局、国家能源局、国家林草局等部门召开会商会，对 2026年12月全国自然灾害风险形势进行会商研判。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "risk",
+          "industry",
+          "disaster",
+          "publicSafety",
+          "china"
+        ],
+        "industries": [
+          "generalPublic",
+          "localLife",
+          "operationsGrowth"
+        ],
+        "section": "risk",
+        "body": {
+          "background": "预计 12月份，东北地区中部和南部、华北、西北地区东部和北部、内蒙古中部和西部、新疆大部、西藏西北部降水较常年同期偏多，冷空气活动频繁，发生阶段性雪灾风险高。华东、华中、华南、西南地区东部降水偏多，华中南部、西南地区东南部发生阶段性低温雨雪冰冻风险高。预计 12月份，山西西部、浙江西部、安徽南部、福建东北部、江西东北部、湖南中部、广西中部和西部、重庆西南部和北部、四川东南部、云南东北部、陕西东北部、甘肃中部、青海东北部等局部地区发生地质灾害的风险较高。",
+          "keyProgress": "综合分析认为， 12月份，东北、华北、西北、西藏等地部分地区雪灾风险高，华中、西南等地部分地区低温雨雪冰冻灾害风险高；华北、华东、中南、西南、西北等部分地区地质灾害风险较高；具体如下： 一是低温雨雪冰冻和雪灾风险。此外， 12月份冷空气频次略偏多、冷暖起伏大，北方强降温降雪风险突出，北京、天津、河北、山西、山东、辽宁、吉林、黑龙江、内蒙古、新疆、浙江、安徽、江西、湖北、湖南、重庆、贵州等地电网需做好输电线路防冰、除冰和能源保供等相关措施。",
+          "whyItMatters": "“国家防灾减灾救灾委员会办公室 应急管理部发布2026年12月全国自然灾害风险形势”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
+          "userRelevance": "对于“国家防灾减灾救灾委员会办公室 应急管理部发布2026年12月全国自然灾害风险形势”，如果你所在地区出现同类预警，应优先确认当地通知、交通变化和避险要求；其他地区通常无需因此改变日常安排。",
+          "whatToWatch": "接下来要看“国家防灾减灾救灾委员会办公室 应急管理部发布2026年12月全国自然灾害风险形势”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
+        },
+        "sourceLinks": [
+          {
+            "title": "应急管理部",
+            "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261206_741753.shtml",
+            "sourceId": "mem-cn",
+            "publishedAt": "2026-12-06T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-07T11:11:54.512Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-07T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-tech-1v2b5g5",
+        "title": "在密码安全的岔路口，别让AI“误入歧途”",
+        "oneLine": "趋势信号：最近，关于AI在密码学上取得突破的传闻，导致高度依赖密码安全的比特币、以太坊等加密货币大跌，不少持有者开始调仓抛售。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "industry",
+          "technology",
+          "ai",
+          "product"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch",
+          "aiProduct",
+          "aiTechnology",
+          "productManagement",
+          "operationsGrowth"
+        ],
+        "section": "ai",
+        "body": {
+          "background": "人类很难承受AI“误入歧途”、破坏全球密码安全的代价，必须引导AI找准路、走对路，做密码安全的赋能者和守护者。仅从技术逻辑上讲，这似乎并不难实现，AI发现的密码算法漏洞，既可被用于开发攻破加密系统的工具，也可被用来“因病施治”，通过补漏洞甚至换算法等方式，提升加密系统的安全性。以太坊区块链平台的联合创始人兼首席科学家维塔利克·布特林在社交平台上写道，只要不是“太危险、不能公开”，不靠含糊其词的暗示来发布，而是直接以规范的开放科学方式公布结果，“情况会好很多”。",
+          "keyProgress": "最近，AI带来的冲击把国际密码学界搅得“天翻地覆”。两三个月前，数学家们才刚开始抨击AI对数学界的损害。仅仅几十天后，AI已经可以辅助解决黎曼猜想等数学史上顶级难题，并且它的数学能力，几乎第一时间就被用到了对密码算法的攻击上，似乎效果“非常显著”。我们已经不必再讨论，从解数学题到破译密码，这条发展路线是在美国AI企业的计划之内，还是“无心插柳柳成荫”。",
+          "whyItMatters": "“在密码安全的岔路口，别让AI误入歧途”能帮助你判断这项能力是否已经进入工程、产品或商业场景，并据此调整技术选型、产品规划、学习重点或职业判断。",
+          "userRelevance": "如果你从事技术研发、教育研究、AI 产品、AI 技术，可以重点判断“在密码安全的岔路口，别让AI误入歧途”是否已经具备产品落地、技术选型或业务合作价值。",
+          "whatToWatch": "接下来要看“在密码安全的岔路口，别让AI误入歧途”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网科技",
+            "url": "https://www.news.cn/tech/20261207/e46cd01b718645b19a43b36f2df997da/c.html",
+            "sourceId": "xinhua-tech",
+            "publishedAt": "2026-12-07T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-07T11:11:56.453Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-07T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-tech-1o7awj4",
+        "title": "自然资源领域AI应用加快落地 多维协同培育数智化生态",
+        "oneLine": "趋势信号：《意见》）出台，自然资源领域的人工智能（AI）应用正在从单点探索向平台化、场景化推进，AI技术加速嵌入国土空间规划、地质找矿、海洋治理、林草监测等核心业务。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "industry",
+          "technology",
+          "ai",
+          "product"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch",
+          "aiProduct",
+          "aiTechnology",
+          "productManagement",
+          "operationsGrowth"
+        ],
+        "section": "ai",
+        "body": {
+          "background": "日前，记者从自然资源部新闻发布会上获悉，多地正在加快人工智能在自然资源领域的建设布局。此外，在《意见》坚持开门搞创新、促产业的背景下，企业的参与路径和数智化生态培育也有更清晰的指引。作为数字中国建设和国土空间治理能力现代化的核心支撑，时空地理信息的重要性不言而喻。",
+          "keyProgress": "但由于自然资源领域专业性强、业务场景复杂，不同领域之间差异较大，通用模型或者单项技术研发难以解决行业实际问题。” 聚焦“人工智能+城市治理”，上海市重点围绕自主大模型研发、政务智能体落地应用和空间智能创新实验三个方向，稳步推进人工智能赋能国土空间规划与治理工作。在人工智能赋能找矿突破与地质安全方面，四川围绕地质矿产勘查开发、地质灾害防治等方面持续攻关，形成智能找矿平台、矿山大模型和地震诱发地质灾害近实时预测模型等成果。其中，通过开发矿山大模型，当地推动矿产开发从“单点应用”迈向“全链智能”。",
+          "whyItMatters": "“自然资源领域AI应用加快落地 多维协同培育数智化生态”能帮助你判断这项能力是否已经进入工程、产品或商业场景，并据此调整技术选型、产品规划、学习重点或职业判断。",
+          "userRelevance": "如果你从事技术研发、教育研究、AI 产品、AI 技术，可以重点判断“自然资源领域AI应用加快落地 多维协同培育数智化生态”是否已经具备产品落地、技术选型或业务合作价值。",
+          "whatToWatch": "接下来要看“自然资源领域AI应用加快落地 多维协同培育数智化生态”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网科技",
+            "url": "https://www.news.cn/tech/20261207/b56b5ce32c6d46cc819b35fced3e4c35/c.html",
+            "sourceId": "xinhua-tech",
+            "publishedAt": "2026-12-07T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-07T11:11:56.453Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-07T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-tech-24l79",
+        "title": "我国科研人员发布目前精度最高的“地球重力图”",
+        "oneLine": "趋势信号：记者12月6日从中国测绘科学研究院获悉，我国科研人员成功构建11000阶地球重力场模型，在目前同类模型中精度最高，空间分辨率约1.85公里，局部精度较此前国际最高水平最多提升约37%。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "industry",
+          "technology"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "新华网科技用于补充科研突破、工程制造和科技产业的中文主流媒体信息。",
+          "keyProgress": "我国科研人员发布目前精度最高的“地球重力图”。我国科研人员发布目前精度最高的“地球重力图”",
+          "whyItMatters": "“我国科研人员发布目前精度最高的地球重力图”能帮助你判断这项能力是否已经进入工程、产品或商业场景，并据此调整技术选型、产品规划、学习重点或职业判断。",
+          "userRelevance": "如果你从事技术研发、教育研究，可以重点判断“我国科研人员发布目前精度最高的地球重力图”是否已经具备产品落地、技术选型或业务合作价值。",
+          "whatToWatch": "接下来要看“我国科研人员发布目前精度最高的地球重力图”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网科技",
+            "url": "https://www.news.cn/tech/20261207/c9414be844484ebb954fa180aa97a3fb/c.html",
+            "sourceId": "xinhua-tech",
+            "publishedAt": "2026-12-07T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-07T11:11:56.453Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-07T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-cas-science-news-1c66w44",
+        "title": "合肥研究院党委理论学习中心组开展弘扬科学家精神专题学习",
+        "oneLine": "趋势信号：12月2日，中国科学院合肥物质科学研究院党委理论学习中心组开展专题学习，围绕大力弘扬科学家精神主题，学习相关文件精神并结合科研实际研讨。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "industry",
+          "technology",
+          "education"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "会上，党委委员邓九安传达学习相关文件精神，介绍合肥研究院弘扬科学家精神的工作考虑。他表示，弘扬科学家精神是抢占科技制高点、履行国家战略科技力量职责使命的重要精神支撑，要传承弘扬“两弹一星”精神和科学家精神，引导干部职工在科技强国建设中作表率、当先锋。党委理论学习中心组成员结合分管领域交流研讨。",
+          "keyProgress": "要加大新时代科学家先进事迹挖掘力度，推动弘扬科学家精神常态化长效化。党委书记周传忠在总结时提出，要挖掘老一辈科学家科技报国的精神，凝练新时期科学岛人投身科技强国建设的先进事迹，健全科学家精神宣讲机制，唱响科技报国主旋律。会议要求，各科研单元、各党支部要及时传达学习精神，把弘扬科学家精神要求传达到科研一线；与会同志认为，弘扬科学家精神要与学风作风建设紧密结合，深入挖掘老一辈科学家精神的内涵，让青年科研人员产生共鸣；",
+          "whyItMatters": "“合肥研究院党委理论学习中心组开展弘扬科学家精神专题学习”提供了一个具体的研究进展信号。它是否重要，要看实验指标、可复现性、开源材料和真实应用，而不能只看论文标题。",
+          "userRelevance": "如果你从事科研、工程或正在攻读相关学位，可以重点查看“合肥研究院党委理论学习中心组开展弘扬科学家精神专题学习”的实验条件、指标和可复现性；其他用户可把它作为技术趋势背景了解。",
+          "whatToWatch": "接下来要看“合肥研究院党委理论学习中心组开展弘扬科学家精神专题学习”是否公开论文全文、代码或完整实验条件，以及是否得到独立复现和实际应用。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国科学院科研动态",
+            "url": "https://www.cas.cn/djcx/gz/202612/t20261207_5125748.shtml",
+            "sourceId": "cas-science-news",
+            "publishedAt": "2026-12-07T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-07T11:11:54.479Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-07T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-cas-science-news-2hql8i",
+        "title": "研究提出融合光电探测新策略",
+        "oneLine": "最新进展：研究提出融合光电探测新策略。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "industry",
+          "technology",
+          "education"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "近日，中国科学院上海技术物理研究所提出了基于多结竞争机制的位置—波长融合光电探测新策略，无需滤光片或复杂阵列，即可在器件前端完成位置—波长融合编码。针对传统光电探测器难以直接解耦位置与波长信息的瓶颈，研究团队构建了背栅WSe 2 /MoTe 2 范德华异质结器件。该器件将两个金属—半导体肖特基结与中心异质结集成于同一沟道，形成三个竞争性参与载流子分离与收集的结区。",
+          "keyProgress": "同时，背栅电压可重塑三结势垒与电场分布，动态调控光生载流子的分离与收集路径，从而在单一器件内实现位置—波长信息的融合感知。研究进一步阐明了多结竞争机制在光生载流子分离与信息编码中的作用。研究结果表明，器件具有明显可区分的位置—波长响应。利用全连接神经网络对三个位置和三个波长组成的九类组合进行分类，仅用三个栅压采样点即可达到87.91%的准确率。",
+          "whyItMatters": "“研究提出融合光电探测新策略”提供了一个具体的研究进展信号。它是否重要，要看实验指标、可复现性、开源材料和真实应用，而不能只看论文标题。",
+          "userRelevance": "如果你从事科研、工程或正在攻读相关学位，可以重点查看“研究提出融合光电探测新策略”的实验条件、指标和可复现性；其他用户可把它作为技术趋势背景了解。",
+          "whatToWatch": "接下来要看“研究提出融合光电探测新策略”是否公开论文全文、代码或完整实验条件，以及是否得到独立复现和实际应用。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国科学院科研动态",
+            "url": "https://www.cas.cn/syky/202612/t20261207_5125767.shtml",
+            "sourceId": "cas-science-news",
+            "publishedAt": "2026-12-07T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-07T11:11:54.479Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.cas.cn/syky/202612/W020261207354967441874.jpg",
+            "sourceUrl": "https://www.cas.cn/syky/202612/t20261207_5125767.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-07T02:00:00.000Z"
+      },
+      {
+        "id": "draft-cluster-real-moe-cn-1y15p1a",
+        "title": "教育部部署做好2027届全国普通高校毕业生就业工作",
+        "oneLine": "政策变化：日前，教育部印发《关于做好2027届全国普通高校毕业生就业工作的通知》（以下简称《通知》），部署各地各高校深入贯彻落实党中央、国务院决策部署要求，坚持扩容量与提质量并重，一体推进拓渠道、优服务、强帮困、促适配等重点任务，全力做好2027届高校毕业生就业工作。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "推动重点区域引才聚才，持续开展“百校学子地方行”活动，推广一批重点城市引才留才新模式。办好品牌招聘项目，打造一批区域性、行业性就业市场，深入开展“国聘行动”“优企进校 招才引智”“才聚文旅 职引未来”“数贸汇英才”“百城千校万企”等系列招聘活动。完善数智化就业服务，优化升级就业服务平台，开展人工智能对不同行业及学科专业的毕业生就业影响评估。",
+          "keyProgress": "支持引导城乡基层就业，组织实施好“特岗计划”“西部计划”“三支一扶”、大学生乡村医生专项计划等基层服务项目，强化基层岗位开发归集。优化校园招聘服务，深入推进就业公共服务进校园，鼓励举办“小而精、专而优”的院系专场招聘。维护毕业生就业权益，严格落实校园招聘“三严禁”要求，加强高校毕业生求职安全教育。深化实施“双千”计划，加大人工智能“微专业”和职业能力培训课程布点。",
+          "whyItMatters": "“教育部部署做好2027届全国普通高校毕业生就业工作”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“教育部部署做好2027届全国普通高校毕业生就业工作”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“教育部部署做好2027届全国普通高校毕业生就业工作”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "教育部",
+            "url": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202612/t20261207_1461215.html",
+            "sourceId": "moe-cn",
+            "publishedAt": "2026-12-07T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-07T11:12:03.093Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          },
+          {
+            "title": "教育部",
+            "url": "http://www.moe.gov.cn/srcsite/A15/s3265/202612/t20261207_1461218.html",
+            "sourceId": "moe-cn",
+            "publishedAt": "2026-12-07T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-07T11:12:03.093Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          },
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/yaowen/202612/t20261207_2803817.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-07T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-07T11:12:01.408Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.moe.gov.cn/images/scy_jyb_lgo_03.png",
+            "sourceUrl": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202612/t20261207_1461215.html"
+          },
+          {
+            "url": "http://www.moe.gov.cn/images/red.png",
+            "sourceUrl": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202612/t20261207_1461215.html"
+          }
+        ],
+        "generatedAt": "2026-12-07T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-1st3xhc",
+        "title": "教育部智慧农业领域“101计划”建设研讨会在华中农业大学举行",
+        "oneLine": "政策变化：合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 12月4日，教育部智慧农业领域“101计划”建设研讨会在湖北洪山实验室A111会议室举行。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "会上举行了智慧农学学科教育大模型发布仪式，陈焕春院士、余攀、青平、金双侠等上台共同见证模型发布。他表示，未来将进一步在推进数智化教学资源建设、加强实践教学创新、深化教育教学综合改革上下功夫，并开展常态化教育教学研讨，助力构建适配智慧农业发展需求的新农科育人体系，推动人工智能引领拔尖创新人才自主培养。要聚力开展农业智能机械装备研发攻关，夯实智慧农业硬件底座，赋能农业生产提质增效。",
+          "keyProgress": "该模型紧密围绕“101计划”核心课程建设，依托学科知识体系，汇集6423项教学资源、1837个知识点、1025条专业问答，开发学科对话、学习探究、问题探索三大交互模式和十余个学科特色智能体，为智慧农业教学提供坚实的数字化支撑。青平表示，学校将进一步发挥牵头单位作用，认真落实教育部部署和省教育厅安排，在“大先生”“大专家”们的指导下，团结凝聚成员单位，坚持“全国一盘棋”，纵深推进课程、教材、师资、实践项目共建共享，特别是优化完善智慧农业垂直大模型建设，稳步有序开发学科专用智能体，持续推动智慧农业领域“101计划”建设往深里走、往新里走、往实里走。立足植物科学、动物科学、微生物学、资源与环境、食品科学等多学科场景，促进交叉资源融通，推动教材建设，开发适配教学应用的人工智能工具平台。与会专家学者围绕智慧农业领域“101计划”核心课程体系完善、教材建设质量提升、师资团队协同、实践项目落地以及智慧农学学科教育大模型应用等方面，结合各自的研究和实践进行了交流研讨。",
+          "whyItMatters": "“教育部智慧农业领域101计划建设研讨会在华中农业大学举行”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“教育部智慧农业领域101计划建设研讨会在华中农业大学举行”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“教育部智慧农业领域101计划建设研讨会在华中农业大学举行”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/dongtai/202612/t20261207_2804116.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-07T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-07T11:12:01.408Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/dongtai/202612/t20261207_2804116.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/dongtai/202612/t20261207_2804116.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/dongtai/202612/t20261207_2804116.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/dongtai/202612/t20261207_2804116.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/dongtai/202612/t20261207_2804116.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-07T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-2l88rj",
+        "title": "多家平台出手！这4类内容正在“围猎”孩子，家长请对照自查",
+        "oneLine": "最新进展：多家平台出手！这4类内容正在“围猎”孩子，家长请对照自查。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 近日，抖音黑板报发布公告，近一个月内处置涉未成年人不良内容3.5万条、违规账号1770个，点名三类情形：传授身体伤害经验、教做危险玩具、美化危险驾驶。这三类都是孩子们每天看得见、摸得着的东西。微信、小红书、快手也陆续披露治理进展。",
+          "keyProgress": "这些公告不是孤立的，都源于今年7月中央网信办部署启动的“清朗·未成年人网络保护”专项行动。全国教育辟谣平台对照各平台公告，将其中的风险表现大致归纳为四类： 第一类 熟悉的动画片被AI“魔改” 微信治理“AI魔改”时明确提出，有账号对经典影视剧、动画片做颠覆性篡改、低俗化改编；小红书近期处置的，也是用AI批量炮制的“毒动画”。第四类 把伤害包装成“本事” 抖音公告明确，有账号展示“人皮扣”“分舌”“打孔”等身体伤害行为，配操作教程；",
+          "whyItMatters": "“多家平台出手！这4类内容正在围猎孩子，家长请对照自查”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“多家平台出手！这4类内容正在围猎孩子，家长请对照自查”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“多家平台出手！这4类内容正在围猎孩子，家长请对照自查”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/yaowen/202612/t20261207_2804085.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-07T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-07T11:12:01.408Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261207_2804085.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261207_2804085.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261207_2804085.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261207_2804085.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261207_2804085.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-07T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-1s3ss3a",
+        "title": "第十三届产教融合发展战略国际论坛举办",
+        "oneLine": "政策变化：合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 近日，第十三届产教融合发展战略国际论坛在湖北武汉举办。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "本届论坛围绕“强化科技和人才支撑 服务现代化产业体系——高等学校在分类改革新征程中的使命与担当”主题，聚焦“分类推进高校改革创新实践”“产教科融合赋能区域经济高质量发展”“数智赋能与人工智能时代人才培养”“制度型开放与高水平国际合作新生态”四个核心议题开展深入交流。论坛还举办了构建高校分类发展新格局主题成果展、校企供需对接活动，组织实地调研，发布全新升级的中国教育智库网，并举行多个领域项目签约。教育部党组成员、副部长杜江峰出席开幕式并讲话。",
+          "keyProgress": "要坚持以产定教、以产促教，推动人才培养同产业需求同频共振，促进产业链、创新链无缝对接，加快学科专业智能化改造，主动应对人工智能带来的深刻变革。杜江峰指出，高校作为科技第一生产力、人才第一资源、创新第一动力的重要结合点，要找准定位、发挥优势，努力培养世界一流人才和大批高素质建设者。要深刻领会优化高等教育布局、分类推进高校改革的重大意义，研究型高校要支撑国家重大战略需求，应用型高校要服务区域经济社会发展，技能型高校要紧密对接生产实践一线。要在高水平开放合作中拓展融合空间，欢迎各国高校、企业和研究机构同中国高校共建平台、联合研究，共享产教融合的经验和成果。",
+          "whyItMatters": "“第十三届产教融合发展战略国际论坛举办”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“第十三届产教融合发展战略国际论坛举办”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“第十三届产教融合发展战略国际论坛举办”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/yaowen/202612/t20261207_2803967.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-07T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-07T11:12:01.408Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261207_2803967.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261207_2803967.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261207_2803967.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261207_2803967.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261207_2803967.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-07T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-1ylueu8",
+        "title": "2026丘成桐中学科学奖获奖名单发布！",
+        "oneLine": "政策变化：合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 12月7日，2026年丘成桐中学科学奖颁奖典礼在清华大学举行。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "备受瞩目的 跨学科最高荣誉科学金奖由南京外国语学校高渃一、朱瑞霖、陆欣妍斩获，该团队同时摘得物理金奖 。现场颁发75项大奖，涵盖数学、物理、化学、生物、计算机、经济金融建模六大学科领域以及面向女子中学生的“诺特数学奖”。其余各学科金奖分别由MIT PRIMES项目Brian Sun、Seabert Mao，清华大学附属中学张梦寅，华东师范大学第二附属中学闵行紫竹分校李玥呈，北京京西国际学校Ava Ruike Zhou，中国人民大学附属中学杨子熠摘得。",
+          "keyProgress": "重庆市南开中学高弋涵获诺特数学奖金奖。如转载稿涉及版权等问题，请作者在两周内速来电或来函联系。",
+          "whyItMatters": "“2026丘成桐中学科学奖获奖名单发布”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“2026丘成桐中学科学奖获奖名单发布”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“2026丘成桐中学科学奖获奖名单发布”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://chuzhong.eol.cn/news/202612/t20261207_2803920.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-07T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-07T11:12:01.408Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://chuzhong.eol.cn/news/202612/t20261207_2803920.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://chuzhong.eol.cn/news/202612/t20261207_2803920.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://chuzhong.eol.cn/news/202612/t20261207_2803920.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://chuzhong.eol.cn/news/202612/t20261207_2803920.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://chuzhong.eol.cn/news/202612/t20261207_2803920.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-07T02:00:00.000Z"
+      }
+    ],
+    "estimatedReadMinutes": 24,
+    "pageCount": 3,
+    "topCardId": "draft-real-xinhua-world-1oare6r",
+    "generatedAt": "2026-12-07T02:00:00.000Z",
+    "pushSlots": [
+      "08:30",
+      "12:30",
+      "21:30"
+    ],
+    "edition": "morning",
+    "editionLabel": "晨报",
+    "coverageWindow": {
+      "start": "2026-12-06T00:00:00+08:00",
+      "end": "2026-12-07T10:00:00+08:00"
+    },
+    "editionCardIds": [
+      "draft-real-xinhua-world-1oare6r",
+      "draft-real-xinhua-world-1xw4874",
+      "draft-real-xinhua-world-1xn1jom",
+      "draft-real-xinhua-world-1erl8jv",
+      "draft-real-mem-cn-3mt0f1",
+      "draft-real-mem-cn-14jcn9b",
+      "draft-real-xinhua-tech-1v2b5g5",
+      "draft-real-xinhua-tech-1o7awj4",
+      "draft-real-xinhua-tech-24l79",
+      "draft-real-cas-science-news-1c66w44",
+      "draft-real-cas-science-news-2hql8i",
+      "draft-cluster-real-moe-cn-1y15p1a",
+      "draft-real-eol-education-1st3xhc",
+      "draft-real-eol-education-2l88rj",
+      "draft-real-eol-education-1s3ss3a",
+      "draft-real-eol-education-1ylueu8"
+    ],
+    "carriedCardIds": []
+  }
+}

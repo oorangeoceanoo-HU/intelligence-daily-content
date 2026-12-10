@@ -1,0 +1,523 @@
+{
+  "schemaVersion": 2,
+  "publishedAt": "2026-12-11T02:00:00.000Z",
+  "issue": {
+    "id": "daily-public-2026-12-11",
+    "date": "2026-12-11",
+    "userId": "public",
+    "cards": [
+      {
+        "id": "draft-real-xinhua-world-1oiqmzy",
+        "title": "鲁比奥：俄乌冲突难以速决 泽连斯基对美“忘恩负义”",
+        "oneLine": "政策变化：美国国务卿鲁比奥9日表示，俄乌冲突不会很快结束，但最终需要通过谈判来解决。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "鲁比奥当天在美国务院举行的新闻发布会上说，这场已持续近5年的冲突目前远未到即将解决的关头，“不会在未来两三周内结束”。在问及泽连斯基8日接受美国《政治报》网站采访时称美国总统特朗普不希望乌克兰赢得战争时，鲁比奥称泽连斯基这番言论“忘恩负义”，并称“美国向乌克兰提供的援助比世界上任何国家都多……泽连斯基总统对美国唯一应该表达的就是赞赏和感激之情”。特朗普7日敦促国会尽快通过新的拨款法案，称若政府再次“停摆”，将撤回部署在全球各地的美军并停止对包括乌克兰在内的对外援助。",
+          "keyProgress": "他批评乌克兰总统泽连斯基在美国援乌问题上“忘恩负义”。但这场冲突终将结束，而且最终必然是通过谈判来终结，“即便尚未取得预期结果，也不意味着就该停止尝试”。他还说，局势何时变化永远无法预知，“我们既要做好应对最坏情况的准备，也要为实现最好的结果而努力”。泽连斯基8日表示，美国并非首次威胁切断对乌援助，美国施压对象应是俄罗斯，而非乌克兰。",
+          "whyItMatters": "“鲁比奥：俄乌冲突难以速决 泽连斯基对美忘恩负义”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在事发地区，“鲁比奥：俄乌冲突难以速决 泽连斯基对美忘恩负义”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“鲁比奥：俄乌冲突难以速决 泽连斯基对美忘恩负义”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261210/17769faa841d4df98cc7f8e383e2bc04/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-10T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-10T16:35:56.185Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-11T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-1us8u64",
+        "title": "也门胡塞武装称沙特过去24小时袭击致16死95伤",
+        "oneLine": "政策变化：视台9日援引胡塞武装卫生部门的声明报道，过去24小时内，沙特阿拉伯对也门3个省份发动的“侵略行动”造成16人死亡、95人受伤。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "胡塞武装当天早些时候宣布，该组织在沙特境内实施了5次军事行动，袭击目标包括利雅得地标性建筑王国中心大厦、吉达港及多处能源设施。这是12月9日在也门首都萨那拍摄的一栋遭空袭损毁的房屋。视台发表的声明，过去24小时内，沙特对也门多地共发动68次袭击。",
+          "keyProgress": "12月9日，在也门首都萨那，人们聚集在遭空袭损毁的电力设施附近。",
+          "whyItMatters": "“也门胡塞武装称沙特过去24小时袭击致16死95伤”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在沙特、也门，“也门胡塞武装称沙特过去24小时袭击致16死95伤”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“也门胡塞武装称沙特过去24小时袭击致16死95伤”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261210/0673a15359884d5185f06bfee9c38fc1/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-10T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-10T16:35:56.185Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.news.cn/world/20261210/0673a15359884d5185f06bfee9c38fc1/V9wBe2uAI9xg2Yzq.jpeg",
+            "sourceUrl": "https://www.news.cn/world/20261210/0673a15359884d5185f06bfee9c38fc1/c.html"
+          },
+          {
+            "url": "https://www.news.cn/world/20261210/0673a15359884d5185f06bfee9c38fc1/iGkyXzWMAEinaUsk.jpg",
+            "sourceUrl": "https://www.news.cn/world/20261210/0673a15359884d5185f06bfee9c38fc1/c.html"
+          }
+        ],
+        "generatedAt": "2026-12-11T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-iqfdzf",
+        "title": "外交部：对日方有关动向必须高度警惕、坚决遏制",
+        "oneLine": "政策变化：外交部发言人毛宁10日在例行记者会上答问时说，日方提出所谓“拒止能力”，将防御范围无限扩大，以防御为名，提升进攻能力，降低战争门槛，目的是摆脱战后体制束缚，推动军力朝着进攻性、实战性、扩张性的方向发展，对有关动向必须高度警惕、坚决遏制。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "新华网国际用于补充中文主流媒体对国际局势、外交、战争冲突、能源和重大公共事件的报道。",
+          "keyProgress": "外交部：对日方有关动向必须高度警惕、坚决遏制。外交部：对日方有关动向必须高度警惕、坚决遏制",
+          "whyItMatters": "“外交部：对日方有关动向必须高度警惕、坚决遏制”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在事发地区，“外交部：对日方有关动向必须高度警惕、坚决遏制”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“外交部：对日方有关动向必须高度警惕、坚决遏制”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261210/62f4a04c40ae47a59ae860a9898a7891/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-10T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-10T16:35:56.185Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-11T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-1jgiqkn",
+        "title": "美国众议院通过政府临时拨款法案",
+        "oneLine": "政策变化：美国国会众议院9日以344票赞成、74票反对的表决结果通过一项政府临时拨款法案，以避免联邦政府从12日开始陷入部分停摆。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "该法案将为大部分政府支出提供资金直至明年3月19日，同时为立法机构、军事建设和退伍军人事务提供资金至明年9月底。不过，国会两院在政府拨款安排上有分歧。参议院正在酝酿推出一项内容更全面的综合性法案，众议院版本的临时拨款法案能否在参议院及时通过仍存在不确定性。",
+          "keyProgress": "根据参议院8月通过的一项联邦政府临时拨款法案，联邦政府在当前资金支持水平下将运转至12月11日。",
+          "whyItMatters": "“美国众议院通过政府临时拨款法案”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在美国，“美国众议院通过政府临时拨款法案”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“美国众议院通过政府临时拨款法案”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261210/fbf1c6fd775e4a32be0b771c2c39d6b6/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-10T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-10T16:35:56.185Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-11T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-cas-science-news-1saua56",
+        "title": "科学家发现脂质介导的免疫杀伤新通路",
+        "oneLine": "趋势信号：近日，中国科学院分子细胞科学卓越创新中心与上海有机化学研究所合作揭示，磷脂酰乙醇胺（PE）是一类新型免疫杀伤因子，对肿瘤细胞和感染细胞具有广谱的杀伤能力。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "industry",
+          "technology",
+          "education"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "T细胞是机体抵御肿瘤与感染的主要力量，CD8 + T细胞主要负责免疫杀伤。已知的CD8 + T细胞杀伤通路均是通过蛋白分子介导。研究发现，在经典蛋白质杀伤因子缺失的条件下，CD8 + T细胞仍保留部分杀伤功能。",
+          "keyProgress": "在小鼠模型中，ETA预处理方案可以提升CAR-T和TCR-T细胞疗法的抗肿瘤效果。脂质组学分析与功能实验显示，活化的CD8 + T细胞能够分泌具有杀伤活性的PE脂质。这类脂质对多种肿瘤细胞及病毒感染细胞均表现出杀伤作用。自然杀伤细胞也具有分泌PE脂质的能力，提示这一机制可能是杀伤性免疫细胞共有的作用方式。",
+          "whyItMatters": "“科学家发现脂质介导的免疫杀伤新通路”提供了一个具体的研究进展信号。它是否重要，要看实验指标、可复现性、开源材料和真实应用，而不能只看论文标题。",
+          "userRelevance": "如果你从事科研、工程或正在攻读相关学位，可以重点查看“科学家发现脂质介导的免疫杀伤新通路”的实验条件、指标和可复现性；其他用户可把它作为技术趋势背景了解。",
+          "whatToWatch": "接下来要看“科学家发现脂质介导的免疫杀伤新通路”是否公开论文全文、代码或完整实验条件，以及是否得到独立复现和实际应用。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国科学院科研动态",
+            "url": "https://www.cas.cn/syky/202612/t20261210_5126094.shtml",
+            "sourceId": "cas-science-news",
+            "publishedAt": "2026-12-10T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-10T16:35:55.781Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.cas.cn/syky/202612/W020261210375037527943.png",
+            "sourceUrl": "https://www.cas.cn/syky/202612/t20261210_5126094.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-11T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-cas-science-news-vxla4o",
+        "title": "研究显示大模型能自发形成“情绪地图”",
+        "oneLine": "最新进展：研究显示大模型能自发形成“情绪地图”。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "industry",
+          "technology",
+          "education"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "近日，中国科学院自动化研究所等发现，多模态大语言模型无需任何情绪标签作监督，仅凭大规模相似性判断，就能自发形成一张“情绪地图”。实验中每轮呈现三段视频（或其文字描述），要求大模型选出引发情绪感受与另外两段差异最大的视频。这张地图既保留了人类熟悉的情绪类别，也呈现出情感强度的连续渐变，并与人脑观看同一批视频时的激活模式相似。",
+          "keyProgress": "以往研究多让大模型直接给视频打情绪标签或情感评分，容易使结果只局限在训练模型时出现过的标签。为探究大模型内在情绪表征规律，研究团队选取2180段可唤起不同情绪的短视频，让视觉语言多模态大模型观看视频，让纯语言大模型阅读视频对应的文字描述。通过收集的超过1200万次这样的相似性判断，团队分别提取得到两类模型的30维情绪表征。此外，研究还招募人类志愿者完成同类任务，采集了约3万次有效判断数据，并与17个大模型的行为选择数据进行横向比较。",
+          "whyItMatters": "“研究显示大模型能自发形成情绪地图”提供了一个具体的研究进展信号。它是否重要，要看实验指标、可复现性、开源材料和真实应用，而不能只看论文标题。",
+          "userRelevance": "如果你从事科研、工程或正在攻读相关学位，可以重点查看“研究显示大模型能自发形成情绪地图”的实验条件、指标和可复现性；其他用户可把它作为技术趋势背景了解。",
+          "whatToWatch": "接下来要看“研究显示大模型能自发形成情绪地图”是否公开论文全文、代码或完整实验条件，以及是否得到独立复现和实际应用。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国科学院科研动态",
+            "url": "https://www.cas.cn/syky/202612/t20261210_5126079.shtml",
+            "sourceId": "cas-science-news",
+            "publishedAt": "2026-12-10T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-10T16:35:55.781Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.cas.cn/syky/202612/W020261210518467233209.jpg",
+            "sourceUrl": "https://www.cas.cn/syky/202612/t20261210_5126079.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-11T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-moe-cn-17fdwhw",
+        "title": "教育部党组书记、部长怀进鹏接受《人民日报》采访：以高质量党建引领教育事业高质量发展",
+        "oneLine": "最新进展：教育部党组书记、部长怀进鹏接受《人民日报》采访：以高质量党建引领教育事业高质量发展。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "完善学校党的领导制度体系，修订《中国共产党普通高等学校基层组织工作条例》，印发《关于建立中小学校党组织领导的校长负责制的意见（试行）》，出台加强高校党的政治建设的若干措施，高校党委领导下的校长负责制运行效能持续提升。深入开展党的二十大和二十届历次全会精神宣讲和培训，有序推进高校党员基本培训全覆盖。接续开展新时代高校党建示范创建和质量创优工作，创建培育示范高校47个、标杆院系487个、样板党支部4510个。",
+          "keyProgress": "从人民属性看，全面加强学校党建工作是站稳人民立场、办好人民满意的教育的本质要求。答：党的十八大以来，以习近平同志为核心的党中央从党和国家事业全局出发，推动成立中央和地方教育工作领导小组，召开全国教育大会、全国高校思想政治工作会议、全国高校党的建设工作会议等重要会议，系统部署推进学校党建工作，为教育改革发展提供坚强保障。高质量实施新时代立德树人工程，一体推进党的创新理论主课堂、实践育人大课堂、网络育人新课堂建设，全员全过程全方位全领域育人体系基本形成。坚持思政课建设和党的创新理论武装同步推进、思政课程和课程思政同向同行，新时代高校思政课课程方案实施稳妥有序推进，全面开设“习近平新时代中国特色社会主义思想概论”课，每年覆盖1000余万名大学生。",
+          "whyItMatters": "“教育部党组书记、部长怀进鹏接受人民日报采访：以高质量党建引领教育事业高质量发展”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“教育部党组书记、部长怀进鹏接受人民日报采访：以高质量党建引领教育事业高质量发展”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“教育部党组书记、部长怀进鹏接受人民日报采访：以高质量党建引领教育事业高质量发展”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "教育部",
+            "url": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202612/t20261210_1461853.html",
+            "sourceId": "moe-cn",
+            "publishedAt": "2026-12-10T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-10T16:36:05.531Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.moe.gov.cn/images/scy_jyb_lgo_03.png",
+            "sourceUrl": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202612/t20261210_1461853.html"
+          },
+          {
+            "url": "http://www.moe.gov.cn/images/red.png",
+            "sourceUrl": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202612/t20261210_1461853.html"
+          }
+        ],
+        "generatedAt": "2026-12-11T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-federal-reserve-rss-sltf6i",
+        "title": "美联储发布联邦公开市场委员会（FOMC）声明",
+        "oneLine": "最新进展：美联储发布联邦公开市场委员会（FOMC）声明。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "industry",
+          "finance"
+        ],
+        "industries": [
+          "financeInvestment"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "保持联系 - 美联储 Facebook 页面 - 美联储 Instagram 页面 - 美联储 YouTube 页面 - 美联储 Flickr 页面 - 美联储 LinkedIn 页面 - 美联储 Threads 页面 - 美联储 X 页面 - 美联储 Bluesky 页面 订阅 RSS | 订阅电子邮件 近期发布 出版物 美联储是美国中央银行，为国家提供安全、灵活且稳定的货币与金融体系。关于美联储 - 美联储系统结构 - 美联储简介 - 理事委员会成员 - 咨询委员会 - 联邦储备银行 - 联邦储备银行及分行董事 - 《联邦储备法》 - 理事会会议 - 法定假日 - K.8 道德与价值观 - 信息请求（FOIA） - 经济教育 - 美联储财务报表 - 金融创新 新闻与活动 - 新闻稿 - 演讲与证词 - 图片。",
+          "keyProgress": "安全的 .gov 网站使用 HTTPS 协议，地址栏中的锁形图标（🔒）或 https:// 表示您已安全连接到该 .gov 网站。请仅在官方、安全的网站上分享敏感信息。",
+          "whyItMatters": "“美联储发布联邦公开市场委员会声明”能帮助你补齐对这项外部变化的基本认识，并判断它是否会继续影响生活、工作或近期决策。",
+          "userRelevance": "如果你从事金融投资，“美联储发布联邦公开市场委员会声明”可用于观察需求和成本变化，并辅助定价、选品、投放或经营节奏判断。",
+          "whatToWatch": "接下来要看“美联储发布联邦公开市场委员会声明”是否出现更细的城市、行业、平台或企业数据，以及这一变化能否连续保持。"
+        },
+        "sourceLinks": [
+          {
+            "title": "美联储新闻 RSS",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+            "sourceId": "federal-reserve-rss",
+            "publishedAt": "2026-12-09T19:00:00.000Z",
+            "language": "zh",
+            "originalLanguage": "en",
+            "translationStatus": "translated",
+            "fetchedAt": "2026-12-10T16:36:15.706Z",
+            "sourceMethod": "rss",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.federalreserve.gov/images/USAGov%402x.png",
+            "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+          },
+          {
+            "url": "https://www.federalreserve.gov/images/OpenGov%402x.png",
+            "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+          }
+        ],
+        "generatedAt": "2026-12-11T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-aftv4w",
+        "title": "绿色智能消费成大众新需求 上海跨年迎新消费季各类惠民举措同步发力 进一步释放消费潜力 2026-12-10 今日上海",
+        "oneLine": "最新进展：绿色智能消费成大众新需求 上海跨年迎新消费季各类惠民举措同步发力 进一步释放消费潜力 2026-12-10 今日上海。",
+        "importance": "C",
+        "credibility": "待确认",
+        "tags": [
+          "C",
+          "industry",
+          "local",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "localLife",
+          "generalPublic",
+          "operationsGrowth"
+        ],
+        "section": "local",
+        "body": {
+          "background": "上海苏宁易购透露，自上月起门店客流同比翻倍，销售额同比上涨31%，其中可以享受&ldquo;国补&rdquo;&ldquo;市补&rdquo;的订单占比超八成。均价约8000元的吸油烟机、4000元上下的智能灶具最受欢迎，这类机型销量占到门店八成以上。上海苏宁易购的数据显示，今年9月以来各大手机品牌集中发布年度旗舰新品，华为、苹果、OPPO等新机轮番登场，带动手机品类销售额同比增幅突破40%，iPhone18 Pro、华为Mate X8、小米18 Pro等机型成为门店爆款。",
+          "keyProgress": "记者 吴卫群 见习记者 杨爱博 进入12月，2026年国家家电以旧换新、数码和智能产品购新补贴（简称&ldquo;国补&rdquo;），叠加上海消费品以旧换新自主品类补贴（简称&ldquo;市补&rdquo;），留给市民抢抓红利的时间只剩不到一个月。除了2026年的&ldquo;国补&rdquo;&ldquo;市补&rdquo;政策导向，点燃市民换新热情的，更根本的是满足消费绿色、智能升级需求的价值导向。三重福利叠加转化为下单行动 今年的&ldquo;国补&rdquo;划定清晰范围：个人消费者选购达到一级能效或水效标准的冰箱（含冰柜）、洗衣机、电视、空调（含中央空调）、热水器（含壁挂炉）、电脑六大类家电，以及单价不超6000元的手机、平板、智能手表（手环）、智能眼镜4类数码智能产品，可按优惠后最终成交价的15%申领补贴。精准接住大家从&ldquo;有家电用&rdquo;到&ldquo;用好家电&rdquo;的消费转变。",
+          "whyItMatters": "“绿色智能消费成大众新需求 上海跨年迎新消费季各类惠民举措同步发力 进一步释放消费潜力 2026-”可能改变个人办事、出行、公共服务或行业规则。提前确认适用范围和生效时间，可以减少信息滞后带来的判断偏差。",
+          "userRelevance": "作为中国居民，你需要留意“绿色智能消费成大众新需求 上海跨年迎新消费季各类惠民举措同步发力 进一步释放消费潜力 2026-”是否改变办事、出行或公共服务规则；如果你从事本地生活、运营增长，还应关注行业执行细则。",
+          "whatToWatch": "接下来要看“绿色智能消费成大众新需求 上海跨年迎新消费季各类惠民举措同步发力 进一步释放消费潜力 2026-”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "直辖市·上海本地公开信息",
+            "url": "https://www.shanghai.gov.cn/nw4411/20261210/59c1a6b3c5b2445c87b3ec2d55805bb6.html",
+            "sourceId": "city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7",
+            "publishedAt": "2026-12-10T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-10T16:38:13.854Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-11T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E5%B9%BF%E5%B7%9E-vro85t",
+        "title": "广州云山生物制造大会亮出产业落地“组合拳”",
+        "oneLine": "政策变化：手机端 关注 · 手机版 微信 关注 · 广州政府网 12月9日，2026广州云山生物制造大会暨第三届合成生物学与生物制造应用大会在广州市白云区召开。",
+        "importance": "C",
+        "credibility": "待确认",
+        "tags": [
+          "C",
+          "industry",
+          "local",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "localLife",
+          "generalPublic",
+          "operationsGrowth"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "大会集中释放场景、载体、平台、生态“四重红利”：正式发布生物美妆、生物农业、生物食品三大领域33条应用场景需求清单，授牌18项生物制造标杆成果，重磅发布华南首个“生物制造+”公共中试平台，举行生物制造产业生态共创战略伙伴签约仪式，全方位展示白云区推动生物制造产业从实验室走向规模化应用、从技术突破走向生态共建的务实举措。据了解，大会组委会调研并梳理形成的“生物美妆、生物农业、生物食品”三大领域应用场景需求清单正式发布。清单基于2026年对100家优质企业开展的问卷调查、座谈交流和实地走访，经逐项摸排梳理，凝练形成33条共性需求。",
+          "keyProgress": "在落地机制上，33条共性需求统一发布，企业个案需求纳入供需对接库，后续通过归口登记、一对一洽谈和要素保障跟进，推动创新团队在“家门口”找到应用场景，实现技术供给与市场需求高效匹配。本届大会以“云山生息・智造新程——构建生物制造产业新生态”为主题，来自高校科研院所、产业链企业、中试平台、投资机构的600余名嘉宾齐聚白云山下，共话前沿趋势、共谋未来发展。三大领域需求各有侧重，直指产业升级现实关口。生物美妆领域围绕绿色原料、功效实证与配方输出三大环节；",
+          "whyItMatters": "“广州云山生物制造大会亮出产业落地组合拳”可能改变个人办事、出行、公共服务或行业规则。提前确认适用范围和生效时间，可以减少信息滞后带来的判断偏差。",
+          "userRelevance": "作为中国居民，你需要留意“广州云山生物制造大会亮出产业落地组合拳”是否改变办事、出行或公共服务规则；如果你从事本地生活、运营增长，还应关注行业执行细则。",
+          "whatToWatch": "接下来要看“广州云山生物制造大会亮出产业落地组合拳”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "广东·广州本地公开信息",
+            "url": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11145350.html",
+            "sourceId": "city-news-rss:%E4%B8%AD%E5%9B%BD-%E5%B9%BF%E5%B7%9E",
+            "publishedAt": "2026-12-10T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-10T16:38:21.090Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.gz.gov.cn/global/ewm_mobile.jpg",
+            "sourceUrl": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11145350.html"
+          },
+          {
+            "url": "https://www.gz.gov.cn/global/ewm_wx.jpg",
+            "sourceUrl": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11145350.html"
+          },
+          {
+            "url": "https://www.gz.gov.cn/global/wzsyx.png",
+            "sourceUrl": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11145350.html"
+          },
+          {
+            "url": "https://www.gz.gov.cn/global/27f6f788a35c4661a43aa7ce1ae91e7f.png",
+            "sourceUrl": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11145350.html"
+          },
+          {
+            "url": "https://www.gz.gov.cn/global/easy_shb_gzh.jpg",
+            "sourceUrl": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11145350.html"
+          }
+        ],
+        "generatedAt": "2026-12-11T02:00:00.000Z"
+      }
+    ],
+    "estimatedReadMinutes": 15,
+    "pageCount": 2,
+    "topCardId": "draft-real-xinhua-world-1oiqmzy",
+    "generatedAt": "2026-12-11T02:00:00.000Z",
+    "pushSlots": [
+      "08:30",
+      "12:30",
+      "21:30"
+    ],
+    "edition": "morning",
+    "editionLabel": "晨报",
+    "coverageWindow": {
+      "start": "2026-12-10T00:00:00+08:00",
+      "end": "2026-12-11T10:00:00+08:00"
+    },
+    "editionCardIds": [
+      "draft-real-xinhua-world-1oiqmzy",
+      "draft-real-xinhua-world-1us8u64",
+      "draft-real-xinhua-world-iqfdzf",
+      "draft-real-xinhua-world-1jgiqkn",
+      "draft-real-cas-science-news-1saua56",
+      "draft-real-cas-science-news-vxla4o",
+      "draft-real-moe-cn-17fdwhw",
+      "draft-real-federal-reserve-rss-sltf6i",
+      "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-aftv4w",
+      "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E5%B9%BF%E5%B7%9E-vro85t"
+    ],
+    "carriedCardIds": []
+  }
+}

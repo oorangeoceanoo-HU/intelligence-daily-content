@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-10T17:19:17.395Z",
+  "status": "review",
+  "reviewMode": "generated",
+  "candidateSha256": "99e3f07a2d9dea412a6f81820650d50acca4800ebe2b256eb7d3a47e2440d79c",
+  "counts": {
+    "cards": 10,
+    "pages": 2,
+    "rawItems": 237,
+    "freshCandidates": 69,
+    "publishableCards": 6,
+    "reviewableCards": 3,
+    "rejectedCards": 59,
+    "blockers": 0,
+    "warnings": 6
+  },
+  "findings": [
+    {
+      "level": "warning",
+      "code": "compact-issue",
+      "message": "当天只有 10 条合格内容，将按原有日报结构发布精简版；系统不会用旧闻或其他行业内容凑数。"
+    },
+    {
+      "level": "warning",
+      "code": "translation-failures",
+      "message": "有 219 条英文或多语言候选没有完成中文化，当前翻译通道为 openai-compatible；这些候选已从最终日报排除。"
+    },
+    {
+      "level": "warning",
+      "code": "source-fetch-failures",
+      "message": "有 8 个来源抓取失败，需要确认是否影响当天覆盖面。"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文信息量有限，需要确认是否足以支持卡片结论。",
+      "cardId": "draft-real-xinhua-world-1us8u64",
+      "cardTitle": "也门胡塞武装称沙特过去24小时袭击致16死95伤"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "官方或主流媒体正文较短，但来源和事实可追溯，需要人工确认是否保留。",
+      "cardId": "draft-real-xinhua-world-iqfdzf",
+      "cardTitle": "外交部：对日方有关动向必须高度警惕、坚决遏制"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文信息量有限，需要确认是否足以支持卡片结论。",
+      "cardId": "draft-real-xinhua-world-1jgiqkn",
+      "cardTitle": "美国众议院通过政府临时拨款法案"
+    }
+  ]
+}

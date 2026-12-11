@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "publishedAt": "2026-12-11T02:00:00.000Z",
+  "publishedAt": "2026-12-12T02:00:00.000Z",
   "issue": {
-    "id": "daily-public-2026-12-11",
-    "date": "2026-12-11",
+    "id": "daily-public-2026-12-12",
+    "date": "2026-12-12",
     "userId": "public",
     "cards": [
       {
-        "id": "draft-real-xinhua-world-1oiqmzy",
-        "title": "鲁比奥：俄乌冲突难以速决 泽连斯基对美“忘恩负义”",
-        "oneLine": "政策变化：美国国务卿鲁比奥9日表示，俄乌冲突不会很快结束，但最终需要通过谈判来解决。",
+        "id": "draft-real-xinhua-world-s6ntly",
+        "title": "韩美同意尽快重启核潜艇等领域磋商",
+        "oneLine": "政策变化：据韩联社11日报道，韩国国家安保室室长魏圣洛10日说，韩国和美国已商定尽快重启有关核动力潜艇、铀浓缩及乏燃料后处理等议题的磋商。",
         "importance": "B",
         "credibility": "主流媒体",
         "tags": [
@@ -27,174 +27,262 @@
         ],
         "section": "front",
         "body": {
-          "background": "鲁比奥当天在美国务院举行的新闻发布会上说，这场已持续近5年的冲突目前远未到即将解决的关头，“不会在未来两三周内结束”。在问及泽连斯基8日接受美国《政治报》网站采访时称美国总统特朗普不希望乌克兰赢得战争时，鲁比奥称泽连斯基这番言论“忘恩负义”，并称“美国向乌克兰提供的援助比世界上任何国家都多……泽连斯基总统对美国唯一应该表达的就是赞赏和感激之情”。特朗普7日敦促国会尽快通过新的拨款法案，称若政府再次“停摆”，将撤回部署在全球各地的美军并停止对包括乌克兰在内的对外援助。",
-          "keyProgress": "他批评乌克兰总统泽连斯基在美国援乌问题上“忘恩负义”。但这场冲突终将结束，而且最终必然是通过谈判来终结，“即便尚未取得预期结果，也不意味着就该停止尝试”。他还说，局势何时变化永远无法预知，“我们既要做好应对最坏情况的准备，也要为实现最好的结果而努力”。泽连斯基8日表示，美国并非首次威胁切断对乌援助，美国施压对象应是俄罗斯，而非乌克兰。",
-          "whyItMatters": "“鲁比奥：俄乌冲突难以速决 泽连斯基对美忘恩负义”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
-          "userRelevance": "即使你不在事发地区，“鲁比奥：俄乌冲突难以速决 泽连斯基对美忘恩负义”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
-          "whatToWatch": "接下来要看“鲁比奥：俄乌冲突难以速决 泽连斯基对美忘恩负义”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+          "background": "魏圣洛当天在美国华盛顿接受媒体采访时说，双方同意近期尽快重启根据两国“联合事实清单”开展的安全领域磋商，重点涉及核动力潜艇、铀浓缩及乏燃料后处理等事宜。魏圣洛说，韩美首轮相关磋商于今年6月在首尔举行，双方原计划7月在美国举行第二轮磋商，但迄今尚未举行。目前双方正努力尽早安排第二轮磋商，具体时间尚未确定。",
+          "keyProgress": "韩美同意尽快重启核潜艇等领域磋商。韩美同意尽快重启核潜艇等领域磋商",
+          "whyItMatters": "“韩美同意尽快重启核潜艇等领域磋商”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在事发地区，“韩美同意尽快重启核潜艇等领域磋商”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“韩美同意尽快重启核潜艇等领域磋商”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
         },
         "sourceLinks": [
           {
             "title": "新华网国际",
-            "url": "https://www.news.cn/world/20261210/17769faa841d4df98cc7f8e383e2bc04/c.html",
+            "url": "https://www.news.cn/world/20261211/c348dd0bf9fe4f09a2abf42aa2806a30/c.html",
             "sourceId": "xinhua-world",
-            "publishedAt": "2026-12-10T00:00:00+08:00",
+            "publishedAt": "2026-12-11T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-10T16:35:56.185Z",
+            "fetchedAt": "2026-12-11T17:51:35.966Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
         ],
         "images": [],
-        "generatedAt": "2026-12-11T02:00:00.000Z"
+        "generatedAt": "2026-12-12T02:00:00.000Z"
       },
       {
-        "id": "draft-real-xinhua-world-1us8u64",
-        "title": "也门胡塞武装称沙特过去24小时袭击致16死95伤",
-        "oneLine": "政策变化：视台9日援引胡塞武装卫生部门的声明报道，过去24小时内，沙特阿拉伯对也门3个省份发动的“侵略行动”造成16人死亡、95人受伤。",
+        "id": "draft-real-xinhua-tech-1iirr1f",
+        "title": "AI进入学术领域，边界如何划定｜新华智见",
+        "oneLine": "趋势信号：讯》发表题为《AI进入学术领域，边界如何划定》的报道。",
         "importance": "B",
         "credibility": "主流媒体",
         "tags": [
           "B",
-          "mustKnow",
           "industry",
-          "world",
-          "policy"
+          "technology",
+          "ai",
+          "product"
         ],
         "industries": [
-          "generalPublic",
-          "financeInvestment",
-          "operationsGrowth",
-          "contentCreator"
+          "technologyEngineering",
+          "educationResearch",
+          "aiProduct",
+          "aiTechnology",
+          "productManagement",
+          "operationsGrowth"
         ],
-        "section": "front",
+        "section": "ai",
         "body": {
-          "background": "胡塞武装当天早些时候宣布，该组织在沙特境内实施了5次军事行动，袭击目标包括利雅得地标性建筑王国中心大厦、吉达港及多处能源设施。这是12月9日在也门首都萨那拍摄的一栋遭空袭损毁的房屋。视台发表的声明，过去24小时内，沙特对也门多地共发动68次袭击。",
-          "keyProgress": "12月9日，在也门首都萨那，人们聚集在遭空袭损毁的电力设施附近。",
-          "whyItMatters": "“也门胡塞武装称沙特过去24小时袭击致16死95伤”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
-          "userRelevance": "即使你不在沙特、也门，“也门胡塞武装称沙特过去24小时袭击致16死95伤”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
-          "whatToWatch": "接下来要看“也门胡塞武装称沙特过去24小时袭击致16死95伤”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+          "background": "2026世界人工智能大会期间发布的《科学智能（上）：科研人员AI应用现状调查》白皮书显示，基于全球超10400份有效反馈数据，近50%的受访者表示经常使用AI进行信息收集和编辑，约48%处于职业生涯早期的科研人员表示经常使用AI来收集信息、改进或编辑论文。受访人士认为，AI既可以是赋能科研的“探照灯”，也可以是掩护学术造假的“隐身衣”，由于标准规范与技术检测手段的局限，“以辅掩代”等乱象屡见不鲜。期刊层面，如《成都大学学报（自然科学版）》不接受AI署名，且AI生成主体内容（含文字、图表等）不得超过20%；",
+          "keyProgress": "写论文可以“一键生成”，跑数据能够“AI代劳”——当工具越来越“聪明”，学术研究还是人类知识的原创阵地吗？新华每日电讯记者调查发现，当前AI进入学术领域，正面临一个矛盾现实：一边是AI迅速成为科研的“标配工具”，另一边却频频沦为学术不端的“隐形推手”。标准尚未统一、边界模糊不清、检测手段可靠性不足……如何在技术进步与学术伦理之间划出合理界限，已成为“AI+学术”时代不可回避的治理之问。写代码、跑数据、查文献、文章校对……近年来生成式人工智能技术不断普及，AI在科研学术中的应用场景越来越多。",
+          "whyItMatters": "“AI进入学术领域，边界如何划定｜新华智见”能帮助你判断这项能力是否已经进入工程、产品或商业场景，并据此调整技术选型、产品规划、学习重点或职业判断。",
+          "userRelevance": "如果你从事技术研发、教育研究、AI 产品、AI 技术，可以重点判断“AI进入学术领域，边界如何划定｜新华智见”是否已经具备产品落地、技术选型或业务合作价值。",
+          "whatToWatch": "接下来要看“AI进入学术领域，边界如何划定｜新华智见”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
         },
         "sourceLinks": [
           {
-            "title": "新华网国际",
-            "url": "https://www.news.cn/world/20261210/0673a15359884d5185f06bfee9c38fc1/c.html",
-            "sourceId": "xinhua-world",
-            "publishedAt": "2026-12-10T00:00:00+08:00",
+            "title": "新华网科技",
+            "url": "https://www.news.cn/tech/20261211/dfe205383efa45c1adba371b01ca350a/c.html",
+            "sourceId": "xinhua-tech",
+            "publishedAt": "2026-12-11T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-10T16:35:56.185Z",
-            "sourceMethod": "web",
-            "verificationStatus": "confirmed"
-          }
-        ],
-        "images": [
-          {
-            "url": "https://www.news.cn/world/20261210/0673a15359884d5185f06bfee9c38fc1/V9wBe2uAI9xg2Yzq.jpeg",
-            "sourceUrl": "https://www.news.cn/world/20261210/0673a15359884d5185f06bfee9c38fc1/c.html"
-          },
-          {
-            "url": "https://www.news.cn/world/20261210/0673a15359884d5185f06bfee9c38fc1/iGkyXzWMAEinaUsk.jpg",
-            "sourceUrl": "https://www.news.cn/world/20261210/0673a15359884d5185f06bfee9c38fc1/c.html"
-          }
-        ],
-        "generatedAt": "2026-12-11T02:00:00.000Z"
-      },
-      {
-        "id": "draft-real-xinhua-world-iqfdzf",
-        "title": "外交部：对日方有关动向必须高度警惕、坚决遏制",
-        "oneLine": "政策变化：外交部发言人毛宁10日在例行记者会上答问时说，日方提出所谓“拒止能力”，将防御范围无限扩大，以防御为名，提升进攻能力，降低战争门槛，目的是摆脱战后体制束缚，推动军力朝着进攻性、实战性、扩张性的方向发展，对有关动向必须高度警惕、坚决遏制。",
-        "importance": "B",
-        "credibility": "主流媒体",
-        "tags": [
-          "B",
-          "mustKnow",
-          "industry",
-          "world",
-          "policy"
-        ],
-        "industries": [
-          "generalPublic",
-          "financeInvestment",
-          "operationsGrowth",
-          "contentCreator"
-        ],
-        "section": "front",
-        "body": {
-          "background": "新华网国际用于补充中文主流媒体对国际局势、外交、战争冲突、能源和重大公共事件的报道。",
-          "keyProgress": "外交部：对日方有关动向必须高度警惕、坚决遏制。外交部：对日方有关动向必须高度警惕、坚决遏制",
-          "whyItMatters": "“外交部：对日方有关动向必须高度警惕、坚决遏制”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
-          "userRelevance": "即使你不在事发地区，“外交部：对日方有关动向必须高度警惕、坚决遏制”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
-          "whatToWatch": "接下来要看“外交部：对日方有关动向必须高度警惕、坚决遏制”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
-        },
-        "sourceLinks": [
-          {
-            "title": "新华网国际",
-            "url": "https://www.news.cn/world/20261210/62f4a04c40ae47a59ae860a9898a7891/c.html",
-            "sourceId": "xinhua-world",
-            "publishedAt": "2026-12-10T00:00:00+08:00",
-            "language": "zh",
-            "originalLanguage": "zh",
-            "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-10T16:35:56.185Z",
+            "fetchedAt": "2026-12-11T17:51:36.397Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
         ],
         "images": [],
-        "generatedAt": "2026-12-11T02:00:00.000Z"
+        "generatedAt": "2026-12-12T02:00:00.000Z"
       },
       {
-        "id": "draft-real-xinhua-world-1jgiqkn",
-        "title": "美国众议院通过政府临时拨款法案",
-        "oneLine": "政策变化：美国国会众议院9日以344票赞成、74票反对的表决结果通过一项政府临时拨款法案，以避免联邦政府从12日开始陷入部分停摆。",
+        "id": "draft-real-xinhua-tech-ao5ulq",
+        "title": "AI+城市治理加速推进 开辟产业发展新空间",
+        "oneLine": "趋势信号：近期，人工智能（AI）在城市治理领域应用的新项目于全国多地密集落地，开辟城市治理智能体、具身智能等产业发展新空间。",
         "importance": "B",
         "credibility": "主流媒体",
         "tags": [
           "B",
-          "mustKnow",
           "industry",
-          "world",
-          "policy"
+          "technology",
+          "ai",
+          "product"
         ],
         "industries": [
-          "generalPublic",
-          "financeInvestment",
-          "operationsGrowth",
-          "contentCreator"
+          "technologyEngineering",
+          "educationResearch",
+          "aiProduct",
+          "aiTechnology",
+          "productManagement",
+          "operationsGrowth"
         ],
-        "section": "front",
+        "section": "ai",
         "body": {
-          "background": "该法案将为大部分政府支出提供资金直至明年3月19日，同时为立法机构、军事建设和退伍军人事务提供资金至明年9月底。不过，国会两院在政府拨款安排上有分歧。参议院正在酝酿推出一项内容更全面的综合性法案，众议院版本的临时拨款法案能否在参议院及时通过仍存在不确定性。",
-          "keyProgress": "根据参议院8月通过的一项联邦政府临时拨款法案，联邦政府在当前资金支持水平下将运转至12月11日。",
-          "whyItMatters": "“美国众议院通过政府临时拨款法案”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
-          "userRelevance": "即使你不在美国，“美国众议院通过政府临时拨款法案”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
-          "whatToWatch": "接下来要看“美国众议院通过政府临时拨款法案”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+          "background": "人工智能应用服务商是指围绕用户单位智能化需求，提供人工智能解决方案咨询规划、交付实施、运营管理、安全治理等服务的企业或机构。2026年8月，工业和信息化部印发关于开展人工智能应用服务商培育专项行动的通知，提出到2027年底，全国服务商资源池内服务商数量不少于3000家。开展“人工智能+城市治理”试点城市建设。",
+          "keyProgress": "城市基础设施生命线安全工程被业界视为增长潜力较大、应用规模较广的赛道。《关于实施“人工智能+城市治理”行动的意见》（以下简称《意见》）则进一步强调了探索应用人工智能、大数据等技术的要求。湖北明确“十五五”期间改造各类地下管网1.5万公里以上，持续扩大城市生命线工程监测覆盖范围，充分运用大数据、人工智能等前沿技术，对基础设施生命线监测数据进行深度挖掘和融合分析；中信建投证券研报显示，智能化改造是“十五五”地下管网更新的重要内容，约占总投资的20%至30%，市场规模超过1万亿元。",
+          "whyItMatters": "“AI+城市治理加速推进 开辟产业发展新空间”能帮助你判断这项能力是否已经进入工程、产品或商业场景，并据此调整技术选型、产品规划、学习重点或职业判断。",
+          "userRelevance": "如果你从事技术研发、教育研究、AI 产品、AI 技术，可以重点判断“AI+城市治理加速推进 开辟产业发展新空间”是否已经具备产品落地、技术选型或业务合作价值。",
+          "whatToWatch": "接下来要看“AI+城市治理加速推进 开辟产业发展新空间”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
         },
         "sourceLinks": [
           {
-            "title": "新华网国际",
-            "url": "https://www.news.cn/world/20261210/fbf1c6fd775e4a32be0b771c2c39d6b6/c.html",
-            "sourceId": "xinhua-world",
-            "publishedAt": "2026-12-10T00:00:00+08:00",
+            "title": "新华网科技",
+            "url": "https://www.news.cn/tech/20261211/4b8a78130e93458392954a9c7920a716/c.html",
+            "sourceId": "xinhua-tech",
+            "publishedAt": "2026-12-11T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-10T16:35:56.185Z",
+            "fetchedAt": "2026-12-11T17:51:36.397Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
         ],
         "images": [],
-        "generatedAt": "2026-12-11T02:00:00.000Z"
+        "generatedAt": "2026-12-12T02:00:00.000Z"
       },
       {
-        "id": "draft-real-cas-science-news-1saua56",
-        "title": "科学家发现脂质介导的免疫杀伤新通路",
-        "oneLine": "趋势信号：近日，中国科学院分子细胞科学卓越创新中心与上海有机化学研究所合作揭示，磷脂酰乙醇胺（PE）是一类新型免疫杀伤因子，对肿瘤细胞和感染细胞具有广谱的杀伤能力。",
+        "id": "draft-real-xinhua-tech-fxwwje",
+        "title": "我科研团队在量子纠错领域达到关键里程碑",
+        "oneLine": "最新进展：我科研团队在量子纠错领域达到关键里程碑。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "industry",
+          "technology",
+          "ai",
+          "product"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch",
+          "aiProduct",
+          "aiTechnology",
+          "productManagement",
+          "operationsGrowth"
+        ],
+        "section": "ai",
+        "body": {
+          "background": "量子计算既要实现在噪声环境中“存得住”量子信息，也要让受保护的量子信息参与运算、完成计算任务，即“算得动”，这正是当前量子计算领域持续探索的重要问题。此前，二者均单独在离子阱、中性原子和超导平台上演示过，但统一为一套可复用的逻辑原语，再组合成完整的克利福德门集合，迟迟未能取得突破。随后又将原语“编译”成模块化的逻辑指令，在同一块固定芯片版图上，依次完成了逻辑态路由、逻辑受控非门（CNOT）、逻辑Hadamard门和逻辑相位门，且逻辑态层析和逻辑过程层析结果均达预期效果，构成了完整的逻辑克利福德生成门集。",
+          "keyProgress": "该成果不仅推动超导量子纠错实验从“受保护的逻辑存储”迈向“主动的容错逻辑运算”，还在架构层面实现了同一套逻辑原语，既能完成逻辑比特的路由，又能支撑起生成逻辑克利福德群的全部门操作；相关成果发表在国际学术期刊《科学》上。作为目前最成熟的量子纠错方案之一，表面码的一大缺陷是限制了可以直接横向实现的逻辑门种类。而码形变与晶格手术则能让量子信息在始终保持编码的状态下完成运算。",
+          "whyItMatters": "“我科研团队在量子纠错领域达到关键里程碑”能帮助你判断这项能力是否已经进入工程、产品或商业场景，并据此调整技术选型、产品规划、学习重点或职业判断。",
+          "userRelevance": "如果你从事技术研发、教育研究、AI 产品、AI 技术，可以重点判断“我科研团队在量子纠错领域达到关键里程碑”是否已经具备产品落地、技术选型或业务合作价值。",
+          "whatToWatch": "接下来要看“我科研团队在量子纠错领域达到关键里程碑”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网科技",
+            "url": "https://www.news.cn/tech/20261211/a5562e2412d64604a7153dd4af629c71/c.html",
+            "sourceId": "xinhua-tech",
+            "publishedAt": "2026-12-11T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-11T17:51:36.397Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-12T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-tech-f4x9qx",
+        "title": "新华读报｜中国加速将AI应用于实体经济",
+        "oneLine": "最新进展：新华读报｜中国加速将AI应用于实体经济。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "industry",
+          "technology",
+          "ai",
+          "product"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch",
+          "aiProduct",
+          "aiTechnology",
+          "productManagement",
+          "operationsGrowth"
+        ],
+        "section": "ai",
+        "body": {
+          "background": "中国企业开发成本较低的模型，并利用开源方案，将AI迅速应用于经济领域成效已经显现。而下一阶段的竞赛将愈发围绕AI在工厂、机器人、汽车与供应链中的应用展开。",
+          "keyProgress": "新华读报｜中国加速将AI应用于实体经济。新华读报｜中国加速将AI应用于实体经济",
+          "whyItMatters": "“新华读报｜中国加速将AI应用于实体经济”能帮助你判断这项能力是否已经进入工程、产品或商业场景，并据此调整技术选型、产品规划、学习重点或职业判断。",
+          "userRelevance": "如果你从事技术研发、教育研究、AI 产品、AI 技术，可以重点判断“新华读报｜中国加速将AI应用于实体经济”是否已经具备产品落地、技术选型或业务合作价值。",
+          "whatToWatch": "接下来要看“新华读报｜中国加速将AI应用于实体经济”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网科技",
+            "url": "https://www.news.cn/tech/20261211/ac0a128faff84ad28f2310863ce06c85/c.html",
+            "sourceId": "xinhua-tech",
+            "publishedAt": "2026-12-11T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-11T17:51:36.397Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-12T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-stats-cn-data-k8tit",
+        "title": "国家统计局关于2026年粮食产量数据的公告",
+        "oneLine": "经营环境信号：根据对全国 31 个省（区、市）的调查， 2026 年全国粮食播种面积、单位面积产量和总产量分别如下： 一、全国粮食播种面积 119592 千公顷（ 179388 万亩），比 2025 年增加 183 千公顷（ 275 万亩），增长 0.2% 。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "industry",
+          "china",
+          "consumer",
+          "operations"
+        ],
+        "industries": [
+          "operationsGrowth",
+          "consumerBrand",
+          "financeInvestment",
+          "ecommerceRetail",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "2026 年 12 月 11 日 注： [1] 谷物主要包括稻谷、小麦、玉米及谷子、高粱、大麦、燕麦和荞麦等。抽样调查的主要粮食品种有稻谷、小麦和玉米等，通过以省为总体抽选具有代表性的村和地块开展调查。在调查时节，由国家统计局各基层调查队调查人员和辅助调查员开展调查，对样方地块内及其压盖的所有自然地块开展播种面积抽样调查。",
+          "keyProgress": "其中谷物 [1] 播种面积 101401 千公顷（ 152102 万亩），比 2025 年增加 782 千公顷（ 1174 万亩），增长 0.8% 。二、全国粮食单位面积产量 6040 公斤 / 公顷（ 403 公斤 / 亩），比 2025 年增加 53.3 公斤 / 公顷（ 3.6 公斤 / 亩），增长 0.9% 。其中谷物单位面积产量 6597 公斤 / 公顷（ 440 公斤 / 亩），比 2025 年增加 35.7 公斤 / 公顷（ 2.4 公斤 / 亩），增长 0.5% 。三、全国粮食总产量 72235 万吨（ 14447 亿斤），比 2025 年增加 747 万吨（ 149 亿斤），增长 1.0% 。",
+          "whyItMatters": "“国家统计局关于2026年粮食产量数据的公告”反映了需求、成本或市场节奏的一次变化。它不一定马上改变日常生活，但会影响选品、定价、投放、库存和内容方向。",
+          "userRelevance": "如果你从事运营增长、消费品牌、金融投资、电商零售，“国家统计局关于2026年粮食产量数据的公告”可用于观察需求和成本变化，并辅助定价、选品、投放或经营节奏判断。",
+          "whatToWatch": "接下来要看“国家统计局关于2026年粮食产量数据的公告”是否出现更细的城市、行业、平台或企业数据，以及这一变化能否连续保持。"
+        },
+        "sourceLinks": [
+          {
+            "title": "国家统计局数据发布",
+            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html",
+            "sourceId": "stats-cn-data",
+            "publishedAt": "2026-12-11T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-11T17:51:47.042Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-12T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-cas-science-news-nj4itx",
+        "title": "科研团队基于LAMOST重构银河系三维尘埃图景",
+        "oneLine": "最新进展：科研团队基于LAMOST重构银河系三维尘埃图景。",
         "importance": "B",
         "credibility": "官方来源",
         "tags": [
@@ -209,84 +297,124 @@
         ],
         "section": "industry",
         "body": {
-          "background": "T细胞是机体抵御肿瘤与感染的主要力量，CD8 + T细胞主要负责免疫杀伤。已知的CD8 + T细胞杀伤通路均是通过蛋白分子介导。研究发现，在经典蛋白质杀伤因子缺失的条件下，CD8 + T细胞仍保留部分杀伤功能。",
-          "keyProgress": "在小鼠模型中，ETA预处理方案可以提升CAR-T和TCR-T细胞疗法的抗肿瘤效果。脂质组学分析与功能实验显示，活化的CD8 + T细胞能够分泌具有杀伤活性的PE脂质。这类脂质对多种肿瘤细胞及病毒感染细胞均表现出杀伤作用。自然杀伤细胞也具有分泌PE脂质的能力，提示这一机制可能是杀伤性免疫细胞共有的作用方式。",
-          "whyItMatters": "“科学家发现脂质介导的免疫杀伤新通路”提供了一个具体的研究进展信号。它是否重要，要看实验指标、可复现性、开源材料和真实应用，而不能只看论文标题。",
-          "userRelevance": "如果你从事科研、工程或正在攻读相关学位，可以重点查看“科学家发现脂质介导的免疫杀伤新通路”的实验条件、指标和可复现性；其他用户可把它作为技术趋势背景了解。",
-          "whatToWatch": "接下来要看“科学家发现脂质介导的免疫杀伤新通路”是否公开论文全文、代码或完整实验条件，以及是否得到独立复现和实际应用。"
+          "background": "日前，中国科学院国家天文台联合北京师范大学、云南大学等单位，基于国家重大科技基础设施郭守敬望远镜（LAMOST）和欧空局盖亚空间望远镜（Gaia）巡天观测数据， 重构了银河系高精度三维尘埃消光图，并在距太阳4kpc范围内识别出30个突破银盘的开放超泡 。大质量恒星演化过程持续释放星风，并在生命末期发生超新星爆发，不断扰动、推挤星际气体和尘埃，吹出一座座连绵的超泡空腔结构。当遥远星光穿过尘埃层时，会像阳光穿过地球大气层一样发生消光，亮度减弱并偏向红端，科学家由此可反演沿途尘埃的分布与浓度。",
+          "keyProgress": "研究团队深度融合郭守敬望远镜（LAMOST）获取的高精度恒星光谱，以及盖亚空间望远镜（Gaia）测得的上亿颗恒星光谱、精确距离，依据上亿束银河星光携带的消光信息，为太阳周边星际空间完成了一次高精度三维“CT”扫描。这些超泡形态多样，是银河系银盘与银晕之间物质交换与能量传输的重要通道。尘埃本身不发光，要看清隐匿于群星之间的星际尘埃并非易事。高精度三维图景显示， 此前教科书中平滑的旋臂不见了，取而代之的是由空腔与致密壳层交错拼接、起伏延展而成的复杂网状结构 。",
+          "whyItMatters": "“科研团队基于LAMOST重构银河系三维尘埃图景”提供了一个具体的研究进展信号。它是否重要，要看实验指标、可复现性、开源材料和真实应用，而不能只看论文标题。",
+          "userRelevance": "如果你从事科研、工程或正在攻读相关学位，可以重点查看“科研团队基于LAMOST重构银河系三维尘埃图景”的实验条件、指标和可复现性；其他用户可把它作为技术趋势背景了解。",
+          "whatToWatch": "接下来要看“科研团队基于LAMOST重构银河系三维尘埃图景”是否公开论文全文、代码或完整实验条件，以及是否得到独立复现和实际应用。"
         },
         "sourceLinks": [
           {
             "title": "中国科学院科研动态",
-            "url": "https://www.cas.cn/syky/202612/t20261210_5126094.shtml",
+            "url": "https://www.cas.cn/syky/202612/t20261211_5126308.shtml",
             "sourceId": "cas-science-news",
-            "publishedAt": "2026-12-10T00:00:00+08:00",
+            "publishedAt": "2026-12-11T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-10T16:35:55.781Z",
+            "fetchedAt": "2026-12-11T17:51:34.292Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
         ],
         "images": [
           {
-            "url": "https://www.cas.cn/syky/202612/W020261210375037527943.png",
-            "sourceUrl": "https://www.cas.cn/syky/202612/t20261210_5126094.shtml"
+            "url": "https://www.cas.cn/syky/202612/W020261211339803164894_ORIGIN.png",
+            "sourceUrl": "https://www.cas.cn/syky/202612/t20261211_5126308.shtml"
           }
         ],
-        "generatedAt": "2026-12-11T02:00:00.000Z"
+        "generatedAt": "2026-12-12T02:00:00.000Z"
       },
       {
-        "id": "draft-real-cas-science-news-vxla4o",
-        "title": "研究显示大模型能自发形成“情绪地图”",
-        "oneLine": "最新进展：研究显示大模型能自发形成“情绪地图”。",
+        "id": "draft-real-chrm-mohrss-s2a764",
+        "title": "河北省 《2026年雄安新区人才需求目录》发布",
+        "oneLine": "政策变化：12月5日，《2026年雄安新区人才需求目录》在第十七届河北省高层次人才引进交流大会上正式发布。",
         "importance": "B",
         "credibility": "官方来源",
         "tags": [
           "B",
           "industry",
-          "technology",
-          "education"
+          "hr",
+          "policy",
+          "china"
         ],
         "industries": [
-          "technologyEngineering",
-          "educationResearch"
+          "hrRecruiting",
+          "generalPublic",
+          "teacher"
         ],
         "section": "industry",
         "body": {
-          "background": "近日，中国科学院自动化研究所等发现，多模态大语言模型无需任何情绪标签作监督，仅凭大规模相似性判断，就能自发形成一张“情绪地图”。实验中每轮呈现三段视频（或其文字描述），要求大模型选出引发情绪感受与另外两段差异最大的视频。这张地图既保留了人类熟悉的情绪类别，也呈现出情感强度的连续渐变，并与人脑观看同一批视频时的激活模式相似。",
-          "keyProgress": "以往研究多让大模型直接给视频打情绪标签或情感评分，容易使结果只局限在训练模型时出现过的标签。为探究大模型内在情绪表征规律，研究团队选取2180段可唤起不同情绪的短视频，让视觉语言多模态大模型观看视频，让纯语言大模型阅读视频对应的文字描述。通过收集的超过1200万次这样的相似性判断，团队分别提取得到两类模型的30维情绪表征。此外，研究还招募人类志愿者完成同类任务，采集了约3万次有效判断数据，并与17个大模型的行为选择数据进行横向比较。",
-          "whyItMatters": "“研究显示大模型能自发形成情绪地图”提供了一个具体的研究进展信号。它是否重要，要看实验指标、可复现性、开源材料和真实应用，而不能只看论文标题。",
-          "userRelevance": "如果你从事科研、工程或正在攻读相关学位，可以重点查看“研究显示大模型能自发形成情绪地图”的实验条件、指标和可复现性；其他用户可把它作为技术趋势背景了解。",
-          "whatToWatch": "接下来要看“研究显示大模型能自发形成情绪地图”是否公开论文全文、代码或完整实验条件，以及是否得到独立复现和实际应用。"
+          "background": "自2019年以来已连续开展八年，在引导各类人才向雄安新区重点领域、重点产业集聚，深入推进雄安新区高质量建设发展等方面发挥了积极作用。《目录》围绕雄安新区高质量建设、高水平管理、高质量疏解发展并举的人才需求，聚焦疏解承接、高端高新产业、城市管理服务等重点领域，对1200多家重点单位2.7万余条人才需求信息进行梳理分析，归纳提炼了人工智能工程技术人员、大数据工程技术人员、机器人工程技术人员、航空产品试验与飞行试验工程技术人员、水文水资源工程技术人员等500多类需求岗位。",
+          "keyProgress": "《目录》是人社部支持雄安新区建设发展的重点项目，由河北省人力资源和社会保障厅、雄安新区管理委员会共同编制。",
+          "whyItMatters": "“河北省 2026年雄安新区人才需求目录发布”可能影响招聘节奏、人才供给、就业服务或用工判断。对 HR、招聘、求职和关注城市人才政策的人更有参考价值。",
+          "userRelevance": "如果你从事 HR、招聘或求职相关工作，可以重点关注“河北省 2026年雄安新区人才需求目录发布”涉及的岗位要求、人才供给和地方执行安排；其他用户可把它作为就业环境背景了解。",
+          "whatToWatch": "接下来要看“河北省 2026年雄安新区人才需求目录发布”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
         },
         "sourceLinks": [
           {
-            "title": "中国科学院科研动态",
-            "url": "https://www.cas.cn/syky/202612/t20261210_5126079.shtml",
-            "sourceId": "cas-science-news",
-            "publishedAt": "2026-12-10T00:00:00+08:00",
+            "title": "中国人力资源市场网",
+            "url": "https://chrm.mohrss.gov.cn/announcement/%e3%80%8a2026%e5%b9%b4%e9%9b%84%e5%ae%89%e6%96%b0%e5%8c%ba%e4%ba%ba%e6%89%8d%e9%9c%80%e6%b1%82%e7%9b%ae%e5%bd%95%e3%80%8b%e5%8f%91%e5%b8%83/",
+            "sourceId": "chrm-mohrss",
+            "publishedAt": "2026-12-11T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-10T16:35:55.781Z",
+            "fetchedAt": "2026-12-11T17:51:47.051Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
         ],
-        "images": [
-          {
-            "url": "https://www.cas.cn/syky/202612/W020261210518467233209.jpg",
-            "sourceUrl": "https://www.cas.cn/syky/202612/t20261210_5126079.shtml"
-          }
-        ],
-        "generatedAt": "2026-12-11T02:00:00.000Z"
+        "images": [],
+        "generatedAt": "2026-12-12T02:00:00.000Z"
       },
       {
-        "id": "draft-real-moe-cn-17fdwhw",
-        "title": "教育部党组书记、部长怀进鹏接受《人民日报》采访：以高质量党建引领教育事业高质量发展",
-        "oneLine": "最新进展：教育部党组书记、部长怀进鹏接受《人民日报》采访：以高质量党建引领教育事业高质量发展。",
+        "id": "draft-real-chrm-mohrss-1d5v5nm",
+        "title": "全国 人力资源社会保障部等16部门关于开展服务业发展促就业行动的通知",
+        "oneLine": "政策变化：为进一步促进服务业优质高效发展，不断挖掘服务业就业空间，推动高质量充分就业取得新进展，现就有关事项通知如下： 以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，全面落实全国服务业大会要求，坚持发展产业和促进就业同向发力，坚持优化供给和扩大需求双轮驱动，坚持投资于物和投。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "industry",
+          "hr",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "hrRecruiting",
+          "generalPublic",
+          "teacher"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "探索实施废弃电器电子产品回收目标责任制度，鼓励各地结合实际通过政府购买服务等方式开展低值可回收物以及农林剩余物回收利用工作，扩大回收分拣、分类利用、初加工等服务岗位。统筹建设县级综合养老服务管理平台，做强乡镇（街道）区域养老服务中心，因地制宜建设嵌入式社区养老机构、村级互助养老服务站点，依托各级养老服务机构持续开发生活照料、助餐助浴、康复护理等民生服务岗位。深入开展托育服务补助示范试点，发展普惠托育和托幼一体化服务，完善托育机构配套建设，增加专业化、技术型岗位供给。",
+          "keyProgress": "服务业发展关系国计民生，关系现代化建设全局，是未来重要的就业增长点，对支撑产业升级、满足民生需要、带动就业扩容具有重要意义。推动检验检测机构集聚化、专业化发展，加快知识产权服务业集聚区建设，鼓励构建重点产业专利池，挖掘工业设计、计量、检验检测、专利代理等就业岗位，完善职业资格体系。打造全国制造业中试服务网络，健全技术转移和创业孵化体系，培育深耕行业、市场化运作的高水平技术转移机构和科技型企业孵化器，开发更多科研辅助、中试运维、科技中介、成果孵化等岗位，挖掘成果转化等领域就业空间。加快培育一批商贸供应链领军企业，依托农产品产地、销地和集散地，培育骨干农产品批发市场，发展乡村产销服务站点，稳定大宗商品批发、农产品流通、工业消费品经销等吸纳就业规模。",
+          "whyItMatters": "“全国 人力资源社会保障部等16部门关于开展服务业发展促就业行动的通知”可能影响招聘节奏、人才供给、就业服务或用工判断。对 HR、招聘、求职和关注城市人才政策的人更有参考价值。",
+          "userRelevance": "如果你从事 HR、招聘或求职相关工作，可以重点关注“全国 人力资源社会保障部等16部门关于开展服务业发展促就业行动的通知”涉及的岗位要求、人才供给和地方执行安排；其他用户可把它作为就业环境背景了解。",
+          "whatToWatch": "接下来要看“全国 人力资源社会保障部等16部门关于开展服务业发展促就业行动的通知”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国人力资源市场网",
+            "url": "https://chrm.mohrss.gov.cn/announcement/%e4%ba%ba%e5%8a%9b%e8%b5%84%e6%ba%90%e7%a4%be%e4%bc%9a%e4%bf%9d%e9%9a%9c%e9%83%a8%e7%ad%8916%e9%83%a8%e9%97%a8%e5%85%b3%e4%ba%8e%e5%bc%80%e5%b1%95%e6%9c%8d%e5%8a%a1%e4%b8%9a%e5%8f%91%e5%b1%95%e4%bf%83/",
+            "sourceId": "chrm-mohrss",
+            "publishedAt": "2026-12-11T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-11T17:51:47.051Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-12T02:00:00.000Z"
+      },
+      {
+        "id": "draft-cluster-real-moe-cn-17m69kp",
+        "title": "教育部党组学习贯彻中央经济工作会议精神",
+        "oneLine": "政策变化：教育部党组书记、部长怀进鹏主持召开党组会，传达学习中央经济工作会议精神，研究部署教育系统贯彻落实工作。",
         "importance": "B",
         "credibility": "官方来源",
         "tags": [
@@ -303,198 +431,375 @@
         ],
         "section": "industry",
         "body": {
-          "background": "完善学校党的领导制度体系，修订《中国共产党普通高等学校基层组织工作条例》，印发《关于建立中小学校党组织领导的校长负责制的意见（试行）》，出台加强高校党的政治建设的若干措施，高校党委领导下的校长负责制运行效能持续提升。深入开展党的二十大和二十届历次全会精神宣讲和培训，有序推进高校党员基本培训全覆盖。接续开展新时代高校党建示范创建和质量创优工作，创建培育示范高校47个、标杆院系487个、样板党支部4510个。",
-          "keyProgress": "从人民属性看，全面加强学校党建工作是站稳人民立场、办好人民满意的教育的本质要求。答：党的十八大以来，以习近平同志为核心的党中央从党和国家事业全局出发，推动成立中央和地方教育工作领导小组，召开全国教育大会、全国高校思想政治工作会议、全国高校党的建设工作会议等重要会议，系统部署推进学校党建工作，为教育改革发展提供坚强保障。高质量实施新时代立德树人工程，一体推进党的创新理论主课堂、实践育人大课堂、网络育人新课堂建设，全员全过程全方位全领域育人体系基本形成。坚持思政课建设和党的创新理论武装同步推进、思政课程和课程思政同向同行，新时代高校思政课课程方案实施稳妥有序推进，全面开设“习近平新时代中国特色社会主义思想概论”课，每年覆盖1000余万名大学生。",
-          "whyItMatters": "“教育部党组书记、部长怀进鹏接受人民日报采访：以高质量党建引领教育事业高质量发展”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
-          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“教育部党组书记、部长怀进鹏接受人民日报采访：以高质量党建引领教育事业高质量发展”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
-          "whatToWatch": "接下来要看“教育部党组书记、部长怀进鹏接受人民日报采访：以高质量党建引领教育事业高质量发展”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+          "background": "落实就业优先战略，把促进大学生就业摆在更加突出的位置，开展高校毕业生就业扩容提质行动，确保高校毕业生就业总体稳定。会议指出，中央经济工作会议是党中央在“十五五”稳步开局、即将迎来党的二十一大关键节点召开的一次重要会议。习近平总书记出席会议并发表重要讲话，深入总结2026年经济工作，科学分析当前经济形势，全面部署2027年经济工作，深刻阐明了需要把握的几个重大问题，为做好明年经济工作、扎实推进中国式现代化具有重大指导意义。",
+          "keyProgress": "会议强调，要全面把握教育的政治属性、人民属性、战略属性，强化教育对科技和人才的支撑作用，把中央经济工作会议部署转化为推动教育高质量发展的具体举措，在服务中国式现代化中展现教育担当。推动中外青少年常态化交流，加强“留学中国”品牌和能力建设，在国际中文教育、基础教育、工程师教育、数智教育等领域培育推广一批中国教育品牌和标准，不断提升我国教育国际影响力、竞争力和话语权。强化极限思维、底线思维，健全完善教育安全工作机制，持续提升态势感知、问题发现、情况处置的能力水平，全力维护教育系统安全稳定。教育系统要把思想和行动统一到习近平总书记重要讲话精神和党中央决策部署上来，从发展成就中深刻领悟“两个确立”的决定性意义，坚决做到“两个维护”，结合教育实际抓好贯彻落实，为加快推进教育强国建设凝心聚力、攻坚克难。",
+          "whyItMatters": "“教育部党组学习贯彻中央经济工作会议精神”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“教育部党组学习贯彻中央经济工作会议精神”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“教育部党组学习贯彻中央经济工作会议精神”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
         },
         "sourceLinks": [
           {
             "title": "教育部",
-            "url": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202612/t20261210_1461853.html",
+            "url": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202612/t20261211_1462089.html",
             "sourceId": "moe-cn",
-            "publishedAt": "2026-12-10T00:00:00+08:00",
+            "publishedAt": "2026-12-11T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-10T16:36:05.531Z",
+            "fetchedAt": "2026-12-11T17:51:41.510Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
+          },
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/yaowen/202612/t20261211_2806365.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-11T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-11T17:51:41.001Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          },
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261211_2111552476.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-11T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-11T17:51:42.732Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
           }
         ],
         "images": [
           {
             "url": "http://www.moe.gov.cn/images/scy_jyb_lgo_03.png",
-            "sourceUrl": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202612/t20261210_1461853.html"
+            "sourceUrl": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202612/t20261211_1462089.html"
           },
           {
             "url": "http://www.moe.gov.cn/images/red.png",
-            "sourceUrl": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202612/t20261210_1461853.html"
+            "sourceUrl": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202612/t20261211_1462089.html"
           }
         ],
-        "generatedAt": "2026-12-11T02:00:00.000Z"
+        "generatedAt": "2026-12-12T02:00:00.000Z"
       },
       {
-        "id": "draft-real-federal-reserve-rss-sltf6i",
-        "title": "美联储发布联邦公开市场委员会（FOMC）声明",
-        "oneLine": "最新进展：美联储发布联邦公开市场委员会（FOMC）声明。",
+        "id": "draft-cluster-real-eol-education-p9x8mm",
+        "title": "未来教师公益计划工作推进会召开",
+        "oneLine": "政策变化：会议强调，要坚持标准引领、应用导向、贯通培养、底线思维，准确把握教师人工智能素养提升的关键要求，稳慎推进人工智能应用。",
         "importance": "B",
-        "credibility": "官方来源",
+        "credibility": "待确认",
         "tags": [
           "B",
           "industry",
-          "finance"
-        ],
-        "industries": [
-          "financeInvestment"
-        ],
-        "section": "industry",
-        "body": {
-          "background": "保持联系 - 美联储 Facebook 页面 - 美联储 Instagram 页面 - 美联储 YouTube 页面 - 美联储 Flickr 页面 - 美联储 LinkedIn 页面 - 美联储 Threads 页面 - 美联储 X 页面 - 美联储 Bluesky 页面 订阅 RSS | 订阅电子邮件 近期发布 出版物 美联储是美国中央银行，为国家提供安全、灵活且稳定的货币与金融体系。关于美联储 - 美联储系统结构 - 美联储简介 - 理事委员会成员 - 咨询委员会 - 联邦储备银行 - 联邦储备银行及分行董事 - 《联邦储备法》 - 理事会会议 - 法定假日 - K.8 道德与价值观 - 信息请求（FOIA） - 经济教育 - 美联储财务报表 - 金融创新 新闻与活动 - 新闻稿 - 演讲与证词 - 图片。",
-          "keyProgress": "安全的 .gov 网站使用 HTTPS 协议，地址栏中的锁形图标（🔒）或 https:// 表示您已安全连接到该 .gov 网站。请仅在官方、安全的网站上分享敏感信息。",
-          "whyItMatters": "“美联储发布联邦公开市场委员会声明”能帮助你补齐对这项外部变化的基本认识，并判断它是否会继续影响生活、工作或近期决策。",
-          "userRelevance": "如果你从事金融投资，“美联储发布联邦公开市场委员会声明”可用于观察需求和成本变化，并辅助定价、选品、投放或经营节奏判断。",
-          "whatToWatch": "接下来要看“美联储发布联邦公开市场委员会声明”是否出现更细的城市、行业、平台或企业数据，以及这一变化能否连续保持。"
-        },
-        "sourceLinks": [
-          {
-            "title": "美联储新闻 RSS",
-            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-            "sourceId": "federal-reserve-rss",
-            "publishedAt": "2026-12-09T19:00:00.000Z",
-            "language": "zh",
-            "originalLanguage": "en",
-            "translationStatus": "translated",
-            "fetchedAt": "2026-12-10T16:36:15.706Z",
-            "sourceMethod": "rss",
-            "verificationStatus": "confirmed"
-          }
-        ],
-        "images": [
-          {
-            "url": "https://www.federalreserve.gov/images/USAGov%402x.png",
-            "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-          },
-          {
-            "url": "https://www.federalreserve.gov/images/OpenGov%402x.png",
-            "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-          }
-        ],
-        "generatedAt": "2026-12-11T02:00:00.000Z"
-      },
-      {
-        "id": "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-aftv4w",
-        "title": "绿色智能消费成大众新需求 上海跨年迎新消费季各类惠民举措同步发力 进一步释放消费潜力 2026-12-10 今日上海",
-        "oneLine": "最新进展：绿色智能消费成大众新需求 上海跨年迎新消费季各类惠民举措同步发力 进一步释放消费潜力 2026-12-10 今日上海。",
-        "importance": "C",
-        "credibility": "待确认",
-        "tags": [
-          "C",
-          "industry",
-          "local",
+          "education",
           "policy",
           "china"
         ],
         "industries": [
-          "localLife",
-          "generalPublic",
-          "operationsGrowth"
+          "teacher",
+          "educationResearch",
+          "generalPublic"
         ],
-        "section": "local",
+        "section": "industry",
         "body": {
-          "background": "上海苏宁易购透露，自上月起门店客流同比翻倍，销售额同比上涨31%，其中可以享受&ldquo;国补&rdquo;&ldquo;市补&rdquo;的订单占比超八成。均价约8000元的吸油烟机、4000元上下的智能灶具最受欢迎，这类机型销量占到门店八成以上。上海苏宁易购的数据显示，今年9月以来各大手机品牌集中发布年度旗舰新品，华为、苹果、OPPO等新机轮番登场，带动手机品类销售额同比增幅突破40%，iPhone18 Pro、华为Mate X8、小米18 Pro等机型成为门店爆款。",
-          "keyProgress": "记者 吴卫群 见习记者 杨爱博 进入12月，2026年国家家电以旧换新、数码和智能产品购新补贴（简称&ldquo;国补&rdquo;），叠加上海消费品以旧换新自主品类补贴（简称&ldquo;市补&rdquo;），留给市民抢抓红利的时间只剩不到一个月。除了2026年的&ldquo;国补&rdquo;&ldquo;市补&rdquo;政策导向，点燃市民换新热情的，更根本的是满足消费绿色、智能升级需求的价值导向。三重福利叠加转化为下单行动 今年的&ldquo;国补&rdquo;划定清晰范围：个人消费者选购达到一级能效或水效标准的冰箱（含冰柜）、洗衣机、电视、空调（含中央空调）、热水器（含壁挂炉）、电脑六大类家电，以及单价不超6000元的手机、平板、智能手表（手环）、智能眼镜4类数码智能产品，可按优惠后最终成交价的15%申领补贴。精准接住大家从&ldquo;有家电用&rdquo;到&ldquo;用好家电&rdquo;的消费转变。",
-          "whyItMatters": "“绿色智能消费成大众新需求 上海跨年迎新消费季各类惠民举措同步发力 进一步释放消费潜力 2026-”可能改变个人办事、出行、公共服务或行业规则。提前确认适用范围和生效时间，可以减少信息滞后带来的判断偏差。",
-          "userRelevance": "作为中国居民，你需要留意“绿色智能消费成大众新需求 上海跨年迎新消费季各类惠民举措同步发力 进一步释放消费潜力 2026-”是否改变办事、出行或公共服务规则；如果你从事本地生活、运营增长，还应关注行业执行细则。",
-          "whatToWatch": "接下来要看“绿色智能消费成大众新需求 上海跨年迎新消费季各类惠民举措同步发力 进一步释放消费潜力 2026-”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+          "background": "会上发布了《未来教师公益计划中小学教师人工智能教学应用报告(2026年度)》《未来教师公益计划人工智能赋能中小学学科教学参考指南(2026年版)》以及未来教师公益计划教学案例等成果。合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 12月9日，未来教师公益计划工作推进会在京召开。教育部党组成员、副部长杜江峰出席并讲话。",
+          "keyProgress": "会议指出，教师是立教之本、兴教之源，是建设教育强国的关键力量。当前，人工智能正深刻重塑教育形态，改变知识获取的方式、教学组织的方式和师生互动的方式，充分发挥教师的育人主导作用、提升教师人工智能素养尤为重要。要系统谋划人工智能赋能教师发展，多方协同构建高质量教师发展体系，做实保障支撑惠及广大教师，凝聚教师队伍建设合力，推动教师共享教育数字化发展成果，在人机协同教学实践中强底气、增本领，引导广大教师努力成为“通科技、善引导、有温度”的好教师。该计划由教育部教师工作司指导，北京字节跳动公益基金会捐赠支持，中国教师发展基金会立项实施，聚焦教师人工智能素养提升、学科教学课程资源研发、研训组织实施和课题研究，探索人工智能与教育教学深度融合的应用范式和实践路径。",
+          "whyItMatters": "“未来教师公益计划工作推进会召开”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“未来教师公益计划工作推进会召开”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“未来教师公益计划工作推进会召开”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
         },
         "sourceLinks": [
           {
-            "title": "直辖市·上海本地公开信息",
-            "url": "https://www.shanghai.gov.cn/nw4411/20261210/59c1a6b3c5b2445c87b3ec2d55805bb6.html",
-            "sourceId": "city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7",
-            "publishedAt": "2026-12-10T00:00:00+08:00",
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/yaowen/202612/t20261211_2806262.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-11T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-10T16:38:13.854Z",
+            "fetchedAt": "2026-12-11T17:51:41.001Z",
             "sourceMethod": "web",
             "verificationStatus": "pending"
-          }
-        ],
-        "images": [],
-        "generatedAt": "2026-12-11T02:00:00.000Z"
-      },
-      {
-        "id": "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E5%B9%BF%E5%B7%9E-vro85t",
-        "title": "广州云山生物制造大会亮出产业落地“组合拳”",
-        "oneLine": "政策变化：手机端 关注 · 手机版 微信 关注 · 广州政府网 12月9日，2026广州云山生物制造大会暨第三届合成生物学与生物制造应用大会在广州市白云区召开。",
-        "importance": "C",
-        "credibility": "待确认",
-        "tags": [
-          "C",
-          "industry",
-          "local",
-          "policy",
-          "china"
-        ],
-        "industries": [
-          "localLife",
-          "generalPublic",
-          "operationsGrowth"
-        ],
-        "section": "industry",
-        "body": {
-          "background": "大会集中释放场景、载体、平台、生态“四重红利”：正式发布生物美妆、生物农业、生物食品三大领域33条应用场景需求清单，授牌18项生物制造标杆成果，重磅发布华南首个“生物制造+”公共中试平台，举行生物制造产业生态共创战略伙伴签约仪式，全方位展示白云区推动生物制造产业从实验室走向规模化应用、从技术突破走向生态共建的务实举措。据了解，大会组委会调研并梳理形成的“生物美妆、生物农业、生物食品”三大领域应用场景需求清单正式发布。清单基于2026年对100家优质企业开展的问卷调查、座谈交流和实地走访，经逐项摸排梳理，凝练形成33条共性需求。",
-          "keyProgress": "在落地机制上，33条共性需求统一发布，企业个案需求纳入供需对接库，后续通过归口登记、一对一洽谈和要素保障跟进，推动创新团队在“家门口”找到应用场景，实现技术供给与市场需求高效匹配。本届大会以“云山生息・智造新程——构建生物制造产业新生态”为主题，来自高校科研院所、产业链企业、中试平台、投资机构的600余名嘉宾齐聚白云山下，共话前沿趋势、共谋未来发展。三大领域需求各有侧重，直指产业升级现实关口。生物美妆领域围绕绿色原料、功效实证与配方输出三大环节；",
-          "whyItMatters": "“广州云山生物制造大会亮出产业落地组合拳”可能改变个人办事、出行、公共服务或行业规则。提前确认适用范围和生效时间，可以减少信息滞后带来的判断偏差。",
-          "userRelevance": "作为中国居民，你需要留意“广州云山生物制造大会亮出产业落地组合拳”是否改变办事、出行或公共服务规则；如果你从事本地生活、运营增长，还应关注行业执行细则。",
-          "whatToWatch": "接下来要看“广州云山生物制造大会亮出产业落地组合拳”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
-        },
-        "sourceLinks": [
+          },
           {
-            "title": "广东·广州本地公开信息",
-            "url": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11145350.html",
-            "sourceId": "city-news-rss:%E4%B8%AD%E5%9B%BD-%E5%B9%BF%E5%B7%9E",
-            "publishedAt": "2026-12-10T00:00:00+08:00",
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261211_2111552487.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-11T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-10T16:38:21.090Z",
+            "fetchedAt": "2026-12-11T17:51:42.732Z",
             "sourceMethod": "web",
             "verificationStatus": "pending"
           }
         ],
         "images": [
           {
-            "url": "https://www.gz.gov.cn/global/ewm_mobile.jpg",
-            "sourceUrl": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11145350.html"
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261211_2806262.shtml"
           },
           {
-            "url": "https://www.gz.gov.cn/global/ewm_wx.jpg",
-            "sourceUrl": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11145350.html"
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261211_2806262.shtml"
           },
           {
-            "url": "https://www.gz.gov.cn/global/wzsyx.png",
-            "sourceUrl": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11145350.html"
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261211_2806262.shtml"
           },
           {
-            "url": "https://www.gz.gov.cn/global/27f6f788a35c4661a43aa7ce1ae91e7f.png",
-            "sourceUrl": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11145350.html"
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261211_2806262.shtml"
           },
           {
-            "url": "https://www.gz.gov.cn/global/easy_shb_gzh.jpg",
-            "sourceUrl": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11145350.html"
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261211_2806262.shtml"
           }
         ],
-        "generatedAt": "2026-12-11T02:00:00.000Z"
+        "generatedAt": "2026-12-12T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-t20tlc",
+        "title": "资源随人走，让每个孩子“上好学”",
+        "oneLine": "政策变化：《意见》）印发之际，认真学习领会其中关于健全适应人口变化的教育资源配置机制的部署，有三个方面令我印象深刻：一是鲜明树立“一切围绕孩子”的资源配置导向，二是精准回应“上好学”的民生关切，三是系统明确“动态统筹”的落。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "市县结合管理体制则把统筹半径拉大，管理重心适当上提、统筹管理范围扩大，这有利于破解高中资源不足等难题，促进市域内优质均衡，再加强省级统筹，让老百姓就近、方便、公平接受教育，让“家门口上好学”更可及。首先，《意见》体现的一大变化，是推动教育资源从“孩子找资源”转向“资源随人走”。过去一段时间，我国教育资源在紧平衡中不断增加，往往是“孩子找资源”；",
+          "keyProgress": "这一轮人口变化有三个特点：长期看呈下降趋势；要通过提高教师水平、转变教育观念，在课堂教学、课后活动、课程结构中提供适合孩子的成长要素，让师生交流更充分、因材施教更到位，让孩子更从容学习、更舒缓成长。人口总体呈现下降趋势，同时强国建设对高质量教育提出新要求，更要把未来高质量发展的基础教育底座打好。只要把“省级统筹、以县为主、市县结合”的管理体制完善到位，就能以更大幅度、更大力度，把区域资源配置得更科学、更合理、更公平、更优质，推进基础教育整体均衡发展。",
+          "whyItMatters": "“资源随人走，让每个孩子上好学”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“资源随人走，让每个孩子上好学”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“资源随人走，让每个孩子上好学”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261211_2111552480.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-11T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-11T17:51:42.732Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/W020261211251602237841.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261211_2111552480.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261211_2111552480.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261211_2111552480.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261211_2111552480.html"
+          }
+        ],
+        "generatedAt": "2026-12-12T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-1kjg0rj",
+        "title": "中小学校长怎样提升教育领导素养",
+        "oneLine": "政策变化：admin | 退出 用户中心 0 前不久，中共中央组织部、教育部修订印发了《中小学校领导人员管理办法》（以下简称《办法》），对新时代中小学校领导人员的任职要求、选拔任用、考核评价等作出了明确规定。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "在教育治理体系不断完善的背景下，这样的用人导向正在被逐步纠正。另一种观点则觉得，校长的主要任务是做好组织协调，为教师开展教育教学做好保障。许多中小学校长本身就是优秀教师，有着扎实的教学功底，但从教师成长为校长，意味着角色发生了转变：教师的重心是教好自己班上的学生，而校长要引领全校的教育教学方向。",
+          "keyProgress": "《办法》的修订，正是对这一现实问题的制度性回应。一种观点认为，校长应当是不离讲台的优秀教师；长期的一线教学经验，能帮助校长吃透教学规律，精准判断课堂质量，真切体会教师日常教学的难点与困境。基于听课评课、组织教研、规划教学安排、搭建教师培养体系的经验，校长才能立足教学实际提出可行的思路，而不是脱离课堂、外行指导内行。",
+          "whyItMatters": "“中小学校长怎样提升教育领导素养”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“中小学校长怎样提升教育领导素养”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“中小学校长怎样提升教育领导素养”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261211_2111552500.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-11T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-11T17:51:42.732Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261211_2111552500.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261211_2111552500.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261211_2111552500.html"
+          }
+        ],
+        "generatedAt": "2026-12-12T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-f9zcjd",
+        "title": "做好科技教育需在融通上下功夫",
+        "oneLine": "政策变化：基于此，我们提出“跨域融通·一体育人”的科技教育主张，拆成四条可操作的路径——融通学科见素养、贯通学段见衔接、畅通家校社见共育、联通数智见循证。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "衔接的关键在教师，小学与初中的科学、信息科技教师共同备课、共同磨课、共同评价，让衔接发生在教研桌上。学校长期联动东北师范大学、浙江清华长三角研究院、浙江中科应用技术研究院及本地高新企业，常态化开展专家指导、科研观摩、企业研学、工程师进校园等活动。学校开发“评价数智驾驶舱”，把课程参与、项目完成、实验记录、竞赛表现、作品成果等数据结构化，生成动态更新的“学生科技素养发展画像”，定期发布《五向少年科技素养发展评估报告》，形成“线上数据、线下证据、多元决策、优化验证”的循证改进范式。",
+          "keyProgress": "依托九年贯通学制，学校搭建循序渐进、适配义务教育阶段的课程实施体系；整合资源开发AI编程、汽车创客、智慧农场等项目，推动国家课程校本化改进。学校同时建立学生科技素养成长档案，让每个孩子的探究轨迹被连续记录、可回溯、可对比，避免升入初中后重新“归零”。家庭不是科技教育的“配合方”，而是“共同实施方”；",
+          "whyItMatters": "“做好科技教育需在融通上下功夫”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“做好科技教育需在融通上下功夫”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“做好科技教育需在融通上下功夫”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261211_2111552499.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-11T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-11T17:51:42.732Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/W020261211251710967564.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261211_2111552499.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261211_2111552499.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261211_2111552499.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261211_2111552499.html"
+          }
+        ],
+        "generatedAt": "2026-12-12T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-1xqp1pd",
+        "title": "学校尽职免责制度须细化操作标准",
+        "oneLine": "政策变化：对此，《教育发展“十五五”规划》有针对性地提出“探索建立学校尽职免责制度”，指向的正是这一校园管理中的长期痛点。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "admin | 退出 用户中心 0 据报道，一些学校在教学实践中经常对学生课间活动作出诸多限制，以尽量避免孩子们出现磕碰乃至受伤等意外情况。近年来，一旦学生在校园内出现各类安全问题，尤其是受到人身损害，校方经常要承担无限责任，社会上有些声音也习惯于将责任一股脑地推给学校。民法典第一千一百九十九条、第一千二百条对无民事行为能力人与限制民事行为能力人在校受到人身损害的情形，分别设置了过错推定与过错责任规则，核心判断标准始终是学校是否尽到教育、管理职责，而非损害事实是否发生。",
+          "keyProgress": "探索建立学校尽职免责制度的要义，恰恰是把那条本就存在的法律界限落到实处。学校尽到了事前风险评估、事中组织管理、事后及时救助的义务，就不应因无法预见的意外承担赔偿责任；免责与追责是问题的一体两面，免责的前提恰恰是“尽职”二字，这一点必须明确。标准层面，应将体育课、课间活动、校外实践等高频场景的职责清单细化，让学校明确知道做到什么程度算“尽职”。",
+          "whyItMatters": "“学校尽职免责制度须细化操作标准”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“学校尽职免责制度须细化操作标准”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“学校尽职免责制度须细化操作标准”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261211_2111552484.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-11T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-11T17:51:42.732Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261211_2111552484.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261211_2111552484.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261211_2111552484.html"
+          }
+        ],
+        "generatedAt": "2026-12-12T02:00:00.000Z"
       }
     ],
-    "estimatedReadMinutes": 15,
-    "pageCount": 2,
-    "topCardId": "draft-real-xinhua-world-1oiqmzy",
-    "generatedAt": "2026-12-11T02:00:00.000Z",
+    "estimatedReadMinutes": 24,
+    "pageCount": 3,
+    "topCardId": "draft-real-xinhua-world-s6ntly",
+    "generatedAt": "2026-12-12T02:00:00.000Z",
     "pushSlots": [
       "08:30",
       "12:30",
@@ -503,20 +808,25 @@
     "edition": "morning",
     "editionLabel": "晨报",
     "coverageWindow": {
-      "start": "2026-12-10T00:00:00+08:00",
-      "end": "2026-12-11T10:00:00+08:00"
+      "start": "2026-12-11T00:00:00+08:00",
+      "end": "2026-12-12T10:00:00+08:00"
     },
     "editionCardIds": [
-      "draft-real-xinhua-world-1oiqmzy",
-      "draft-real-xinhua-world-1us8u64",
-      "draft-real-xinhua-world-iqfdzf",
-      "draft-real-xinhua-world-1jgiqkn",
-      "draft-real-cas-science-news-1saua56",
-      "draft-real-cas-science-news-vxla4o",
-      "draft-real-moe-cn-17fdwhw",
-      "draft-real-federal-reserve-rss-sltf6i",
-      "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-aftv4w",
-      "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E5%B9%BF%E5%B7%9E-vro85t"
+      "draft-real-xinhua-world-s6ntly",
+      "draft-real-xinhua-tech-1iirr1f",
+      "draft-real-xinhua-tech-ao5ulq",
+      "draft-real-xinhua-tech-fxwwje",
+      "draft-real-xinhua-tech-f4x9qx",
+      "draft-real-stats-cn-data-k8tit",
+      "draft-real-cas-science-news-nj4itx",
+      "draft-real-chrm-mohrss-s2a764",
+      "draft-real-chrm-mohrss-1d5v5nm",
+      "draft-cluster-real-moe-cn-17m69kp",
+      "draft-cluster-real-eol-education-p9x8mm",
+      "draft-real-jyb-education-t20tlc",
+      "draft-real-jyb-education-1kjg0rj",
+      "draft-real-jyb-education-f9zcjd",
+      "draft-real-jyb-education-1xqp1pd"
     ],
     "carriedCardIds": []
   }

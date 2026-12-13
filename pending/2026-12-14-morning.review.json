@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-13T16:33:10.071Z",
+  "status": "blocked",
+  "reviewMode": "generated",
+  "candidateSha256": "2797bf879cb1aa96785d8f8078f1659d50f7c0b8f27d48987db4c00f27fb4855",
+  "counts": {
+    "cards": 15,
+    "pages": 3,
+    "rawItems": 118,
+    "freshCandidates": 48,
+    "publishableCards": 7,
+    "reviewableCards": 8,
+    "rejectedCards": 33,
+    "blockers": 1,
+    "warnings": 10
+  },
+  "findings": [
+    {
+      "level": "warning",
+      "code": "translation-failures",
+      "message": "有 98 条英文或多语言候选没有完成中文化，当前翻译通道为 openai-compatible；这些候选已从最终日报排除。"
+    },
+    {
+      "level": "blocker",
+      "code": "source-concentration",
+      "message": "jyb-education 占 10/15 条，单一来源超过一半，不能视为覆盖充分。"
+    },
+    {
+      "level": "warning",
+      "code": "source-fetch-failures",
+      "message": "有 6 个来源抓取失败，需要确认是否影响当天覆盖面。"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文信息量有限，需要确认是否足以支持卡片结论。",
+      "cardId": "draft-real-xinhua-world-1wwg3sl",
+      "cardTitle": "塞尔维亚军工厂爆炸已致11人死亡 全国将哀悼三天"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "官方或主流媒体正文较短，但来源和事实可追溯，需要人工确认是否保留。",
+      "cardId": "draft-real-mem-cn-4nkj65",
+      "cardTitle": "国家防减救灾委办公室、应急管理部会同国家粮食和储备局调拨1.5万件中央救灾物资支持河南、湖北、湖南妥善做好低温雨雪冰冻救灾救助工作"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "一句话导读偏短，可能没有讲清楚核心事实。",
+      "cardId": "draft-real-jyb-education-3b4wrf",
+      "cardTitle": "用AI助学生探得“语文味”"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "一句话导读偏短，可能没有讲清楚核心事实。",
+      "cardId": "draft-real-jyb-education-1hpo1ll",
+      "cardTitle": "把“教师为本”放在AI应用的前面"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "一句话导读偏短，可能没有讲清楚核心事实。",
+      "cardId": "draft-real-jyb-education-qzsf2n",
+      "cardTitle": "英语教学难题有了“AI解”"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "一句话导读偏短，可能没有讲清楚核心事实。",
+      "cardId": "draft-real-jyb-education-o99knb",
+      "cardTitle": "放下标签，“看见”孩子"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "一句话导读偏短，可能没有讲清楚核心事实。",
+      "cardId": "draft-real-jyb-education-9l1zwo",
+      "cardTitle": "项目式学习让科学素养萌芽"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "一句话导读偏短，可能没有讲清楚核心事实。",
+      "cardId": "draft-real-jyb-education-1jas1ma",
+      "cardTitle": "托起孩子的幸福童年"
+    }
+  ]
+}

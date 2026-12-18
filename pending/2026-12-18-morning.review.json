@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T08:36:52.777Z",
+  "status": "review",
+  "reviewMode": "generated",
+  "candidateSha256": "85dab983deffdac4fef115f66b905d3018686a44ffd80b2b78d3228c03889a74",
+  "counts": {
+    "cards": 20,
+    "pages": 3,
+    "rawItems": 276,
+    "freshCandidates": 103,
+    "publishableCards": 27,
+    "reviewableCards": 10,
+    "rejectedCards": 60,
+    "blockers": 0,
+    "warnings": 12
+  },
+  "findings": [
+    {
+      "level": "warning",
+      "code": "translation-failures",
+      "message": "有 230 条英文或多语言候选没有完成中文化，当前翻译通道为 openai-compatible；这些候选已从最终日报排除。"
+    },
+    {
+      "level": "warning",
+      "code": "source-fetch-failures",
+      "message": "有 9 个来源抓取失败，需要确认是否影响当天覆盖面。"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "一句话导读偏短，可能没有讲清楚核心事实。",
+      "cardId": "draft-real-eol-education-1ghd6s2",
+      "cardTitle": "北京、上海考研规定考生须摘眼镜检查"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文信息量有限，需要确认是否足以支持卡片结论。",
+      "cardId": "draft-real-xinhua-world-1y47148",
+      "cardTitle": "以媒：以色列与德国签署价值约50亿美元防务交易"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文信息量有限，需要确认是否足以支持卡片结论。",
+      "cardId": "draft-real-xinhua-world-1l2prrn",
+      "cardTitle": "日本政府通过新版“安保三文件”"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文信息量有限，需要确认是否足以支持卡片结论。",
+      "cardId": "draft-real-xinhua-world-urf4jd",
+      "cardTitle": "阿尔及利亚要求法国为其在阿核试验作出赔偿"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文信息量有限，需要确认是否足以支持卡片结论。",
+      "cardId": "draft-real-xinhua-tech-tzvfim",
+      "cardTitle": "《机器人产品标识码》国家标准正式发布"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "官方或主流媒体正文较短，但来源和事实可追溯，需要人工确认是否保留。",
+      "cardId": "draft-real-xinhua-tech-i9zrvk",
+      "cardTitle": "2026亚太机器人世界杯长沙国际邀请赛开幕"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "官方或主流媒体正文较短，但来源和事实可追溯，需要人工确认是否保留。",
+      "cardId": "draft-real-xinhua-tech-mr2w1c",
+      "cardTitle": "机器人配送走进机场候机区 商品直送登机口"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "官方或主流媒体正文较短，但来源和事实可追溯，需要人工确认是否保留。",
+      "cardId": "draft-real-xinhua-tech-7x1ahz",
+      "cardTitle": "新华读报｜中国公司主导AI视频生成领域"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文信息量有限，需要确认是否足以支持卡片结论。",
+      "cardId": "draft-cluster-real-moe-cn-xofvmp",
+      "cardTitle": "教育部公布2027年全国硕士研究生招生考试违法违规行为举报电话"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "一句话导读偏短，可能没有讲清楚核心事实。",
+      "cardId": "draft-real-eol-education-14qut2s",
+      "cardTitle": "吉林3所高校，校长调整"
+    }
+  ]
+}

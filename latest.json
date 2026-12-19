@@ -1,59 +1,15 @@
 {
   "schemaVersion": 2,
-  "publishedAt": "2026-12-18T02:00:00.000Z",
+  "publishedAt": "2026-12-19T02:00:00.000Z",
   "issue": {
-    "id": "daily-public-2026-12-18",
-    "date": "2026-12-18",
+    "id": "daily-public-2026-12-19",
+    "date": "2026-12-19",
     "userId": "public",
     "cards": [
       {
-        "id": "draft-real-xinhua-world-31itsj",
-        "title": "欧盟通过第22轮对俄制裁",
-        "oneLine": "政策变化：对俄特定行业经济制裁的期限将由此前的6个月延长至3年，到2029年12月。",
-        "importance": "S",
-        "credibility": "主流媒体",
-        "tags": [
-          "S",
-          "mustKnow",
-          "industry",
-          "world",
-          "policy"
-        ],
-        "industries": [
-          "generalPublic",
-          "financeInvestment",
-          "operationsGrowth",
-          "contentCreator"
-        ],
-        "section": "front",
-        "body": {
-          "background": "欧盟理事会发布的公告称，新一轮制裁涉及能源、银行、加密货币和体育等领域，还将对俄方参战人员实施签证禁令。欧盟17日通过第22轮对俄罗斯制裁措施，进一步扩大对俄能源、金融和体育等领域的限制，并将对俄经济制裁延长至2029年。在体育领域，欧盟限制运动员和团队代表俄罗斯参加体育赛事，但允许俄罗斯个人运动员以中立身份在欧盟参加比赛。",
-          "keyProgress": "此外，当天起，欧盟成员国将拒绝向涉及对乌克兰行动的现役和前俄罗斯战斗人员发放短期签证。公告还称，将俄罗斯和白俄罗斯115个军工复合体相关的实体列入制裁名单。这是欧盟今年通过的第三轮对俄一揽子制裁措施。",
-          "whyItMatters": "“欧盟通过第22轮对俄制裁”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
-          "userRelevance": "即使你不在欧盟，“欧盟通过第22轮对俄制裁”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
-          "whatToWatch": "接下来要看“欧盟通过第22轮对俄制裁”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
-        },
-        "sourceLinks": [
-          {
-            "title": "新华网国际",
-            "url": "https://www.news.cn/world/20261217/219c8052784441f9a94ce13f2b0c6d45/c.html",
-            "sourceId": "xinhua-world",
-            "publishedAt": "2026-12-17T00:00:00+08:00",
-            "language": "zh",
-            "originalLanguage": "zh",
-            "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-18T07:53:49.527Z",
-            "sourceMethod": "web",
-            "verificationStatus": "confirmed"
-          }
-        ],
-        "images": [],
-        "generatedAt": "2026-12-18T02:00:00.000Z"
-      },
-      {
-        "id": "draft-real-xinhua-world-1tvw1lx",
-        "title": "塞尔维亚爆炸军工厂明火已被扑灭",
-        "oneLine": "风险提醒：塞尔维亚内务部16日证实，位于首都贝尔格莱德西南郊巴里奇地区的“第一火花”军工厂发生爆炸4天后，现场明火已被内务部应急管理部门人员扑灭。",
+        "id": "draft-real-xinhua-world-rmqtji",
+        "title": "塞尔维亚军工厂爆炸事故死亡人数升至16人",
+        "oneLine": "风险提醒：塞尔维亚内务部18日发表声明表示，塞首都贝尔格莱德附近巴里奇地区军工厂爆炸事故死亡人数已升至16人。",
         "importance": "S",
         "credibility": "主流媒体",
         "tags": [
@@ -73,28 +29,28 @@
         ],
         "section": "risk",
         "body": {
-          "background": "废墟搜救队16日继续对巴里奇周边展开全面排查，检查受爆炸波及区域，确保没有人员仍处于危险之中。“第一火花”军工厂12日凌晨发生剧烈爆炸，波及周边多处民宅及其他设施，造成14人遇难、超过1700人受伤。中国驻塞尔维亚大使馆证实，爆炸波及邻近两家中资企业，造成20余名中国员工受伤，均无生命危险。",
-          "keyProgress": "塞尔维亚内务部在一份声明中说，消防和救援人员目前仍值守现场，持续监测情况，防止复燃。爆炸造成巴里奇地区建筑严重损毁，当地政府随即宣布进入紧急状态并疏散居民。“第一火花”军工厂厂长斯比奥查宁此前接受塞尔维亚广播电视台采访时说，首次爆炸发生在处理炸药干燥工序的自动化生产车间，并引发连锁反应。塞尔维亚打击有组织犯罪检察院已就此次事件展开调查。",
-          "whyItMatters": "“塞尔维亚爆炸军工厂明火已被扑灭”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
-          "userRelevance": "对于“塞尔维亚爆炸军工厂明火已被扑灭”，如果你近期计划前往事发地区或与当地有工作、家人联系，需要留意后续预警；没有直接联系时，可把它作为区域风险背景了解。",
-          "whatToWatch": "接下来要看“塞尔维亚爆炸军工厂明火已被扑灭”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
+          "background": "塞内务部说，遇难者包括一名消防救援人员和15名民众。目前，事故善后工作由贝尔格莱德市和奥布雷诺瓦茨市有关部门负责协调，下一阶段工作重点包括评估受损建筑安全状况、安置受灾居民及保障疏散居民安全返家等。位于贝尔格莱德西南郊巴里奇地区的“第一火花”军工厂12日凌晨发生爆炸。",
+          "keyProgress": "塞内务部应急管理部门累计投入979名人员参与救援，事故现场明火已于16日扑灭。据塞官方公布的数据，爆炸造成超过1700人受伤，周边居民被迫疏散。欧盟委员会主席冯德莱恩17日访问塞尔维亚时宣布，欧盟将调动6000万欧元资金，帮助塞尔维亚开展巴里奇军工厂爆炸事故的灾后恢复工作，包括清理受灾区域、重建受损基础设施以及帮扶受灾家庭。",
+          "whyItMatters": "“塞尔维亚军工厂爆炸事故死亡人数升至16人”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
+          "userRelevance": "对于“塞尔维亚军工厂爆炸事故死亡人数升至16人”，如果你近期计划前往事发地区或与当地有工作、家人联系，需要留意后续预警；没有直接联系时，可把它作为区域风险背景了解。",
+          "whatToWatch": "接下来要看“塞尔维亚军工厂爆炸事故死亡人数升至16人”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
         },
         "sourceLinks": [
           {
             "title": "新华网国际",
-            "url": "https://www.news.cn/world/20261217/1a61f87ed0f44d6bbf7f1b72a1ee64ce/c.html",
+            "url": "https://www.news.cn/world/20261219/7dfc5b2b2a1748c0aa496c21a39d855b/c.html",
             "sourceId": "xinhua-world",
-            "publishedAt": "2026-12-17T00:00:00+08:00",
+            "publishedAt": "2026-12-19T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-18T07:53:49.527Z",
+            "fetchedAt": "2026-12-19T07:36:57.849Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
         ],
         "images": [],
-        "generatedAt": "2026-12-18T02:00:00.000Z"
+        "generatedAt": "2026-12-19T02:00:00.000Z"
       },
       {
         "id": "draft-real-mofcom-trade-255pro",
@@ -133,7 +89,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-18T07:53:53.146Z",
+            "fetchedAt": "2026-12-19T07:37:00.824Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -144,66 +100,206 @@
             "sourceUrl": "https://www.mofcom.gov.cn/xwfb/bldhd/art/2026/art_a2a097d8c5d7414d95c449e4321739b6.html"
           }
         ],
-        "generatedAt": "2026-12-18T02:00:00.000Z"
+        "generatedAt": "2026-12-19T02:00:00.000Z"
       },
       {
-        "id": "draft-real-mofcom-trade-e6t9l3",
-        "title": "商务部副部长兼中华人民共和国国际贸易谈判副代表凌激主持召开欧盟企业圆桌会",
-        "oneLine": "最新进展：商务部副部长兼中华人民共和国国际贸易谈判副代表凌激主持召开欧盟企业圆桌会。",
-        "importance": "S",
-        "credibility": "官方来源",
+        "id": "draft-real-xinhua-world-1ek6rpr",
+        "title": "俄军总参谋长：北约正加强在北极的军事存在",
+        "oneLine": "政策变化：俄罗斯武装力量总参谋长格拉西莫夫18日在莫斯科表示，北约正在加强其在北极地区的军事存在。",
+        "importance": "A",
+        "credibility": "主流媒体",
         "tags": [
-          "S",
+          "A",
+          "mustKnow",
           "industry",
           "world",
-          "china",
           "policy"
         ],
         "industries": [
           "generalPublic",
           "financeInvestment",
           "operationsGrowth",
-          "ecommerceRetail",
-          "consumerBrand"
+          "contentCreator"
         ],
-        "section": "industry",
+        "section": "front",
         "body": {
-          "background": "12 月 16 日，商务部副部长兼中华人民共和国国际贸易谈判副代表凌激主持召开欧盟企业圆桌会。凌激表示，中欧互为重要合作伙伴，产业链深度交融，双方有智慧、有能力通过对话协商解决发展中的分歧。中欧贸易投资磋商成果为双方企业合作提供了确定性。",
-          "keyProgress": "与会欧盟在华商会和企业代表表示，中国是其全球重要的研发和制造枢纽，欧中经贸关系保持稳定有利于工商界深耕中国市场，期待中欧贸易投资磋商达成新的成果共识。学习宣传贯彻党的二十大精神 国家层面海外综合服务平台 提振消费专项行动 政策集成和综合解读专栏 优化营商环境-国际贸易专题 外资企业问题诉求收集办理 国际消费中心城市培育建设 丝路电商——电子商务国际合作 《区域全面经济伙伴关系协定》（RCEP） 市场运行与流通发展服务平台 2025年度网站工作年度报表希望中国欧盟商会和在华欧企致力于中欧经贸合作向上平衡、向前发展。",
-          "whyItMatters": "“商务部副部长兼中华人民共和国国际贸易谈判副代表凌激主持召开欧盟企业圆桌会”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
-          "userRelevance": "即使你不在欧盟，“商务部副部长兼中华人民共和国国际贸易谈判副代表凌激主持召开欧盟企业圆桌会”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
-          "whatToWatch": "接下来要看“商务部副部长兼中华人民共和国国际贸易谈判副代表凌激主持召开欧盟企业圆桌会”是否出现更细的城市、行业、平台或企业数据，以及这一变化能否连续保持。"
+          "background": "格拉西莫夫当天举行吹风会，向外国驻俄武官通报情况。他表示，北约成员国每年向北极地区派出战略侦察机和巡逻机约300架次，并在该地区举行多达20场大型演习，演练联军在低温条件下的部署和实战运用。格拉西莫夫还表示，国际军控形势日益复杂，《新削减战略武器条约》已到期，就新的军控协议恢复谈判的前景并不乐观。",
+          "keyProgress": "俄军总参谋长：北约正加强在北极的军事存在。俄军总参谋长：北约正加强在北极的军事存在",
+          "whyItMatters": "“俄军总参谋长：北约正加强在北极的军事存在”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在事发地区，“俄军总参谋长：北约正加强在北极的军事存在”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“俄军总参谋长：北约正加强在北极的军事存在”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
         },
         "sourceLinks": [
           {
-            "title": "商务部新闻发布",
-            "url": "https://www.mofcom.gov.cn/xwfb/bldhd/art/2026/art_12c1aacdcfa740528af5c2e298f421c5.html",
-            "sourceId": "mofcom-trade",
-            "publishedAt": "2026-12-17T00:00:00+08:00",
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261219/e0674456a7a349ad8e69f37e582486e5/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-19T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-18T07:53:53.146Z",
+            "fetchedAt": "2026-12-19T07:36:57.849Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-19T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-1vnl07l",
+        "title": "古巴外长：美国政府执意给古巴人民制造苦难",
+        "oneLine": "最新进展：古巴外长：美国政府执意给古巴人民制造苦难。",
+        "importance": "A",
+        "credibility": "主流媒体",
+        "tags": [
+          "A",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "古巴外长罗德里格斯18日表示，美国政府在近期采取强制措施后，仍执意给古巴人民制造苦难。新华社发（华金·埃尔南德斯摄） pagebreak 这是12月18日在古巴首都哈瓦那拍摄的一处街景。12月18日，在古巴首都哈瓦那，一名女子在街边售卖物品。",
+          "keyProgress": "古巴外长：美国政府执意给古巴人民制造苦难。古巴外长：美国政府执意给古巴人民制造苦难",
+          "whyItMatters": "“古巴外长：美国政府执意给古巴人民制造苦难”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在美国，“古巴外长：美国政府执意给古巴人民制造苦难”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“古巴外长：美国政府执意给古巴人民制造苦难”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261219/aaf8b2811aca46b8a6260a385843a63e/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-19T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-19T07:36:57.849Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
         ],
         "images": [
           {
-            "url": "https://www.mofcom.gov.cn/cms_files/filemanager/1077459795/picture/202612/S625907bd2970450a8d3e1a8c30935c19-700.jpg",
-            "sourceUrl": "https://www.mofcom.gov.cn/xwfb/bldhd/art/2026/art_12c1aacdcfa740528af5c2e298f421c5.html"
+            "url": "https://www.news.cn/world/20261219/aaf8b2811aca46b8a6260a385843a63e/20261219aaf8b2811aca46b8a6260a385843a63e_202612191df4d73e89074d1bb7f4ce0b29e7da9c.jpg",
+            "sourceUrl": "https://www.news.cn/world/20261219/aaf8b2811aca46b8a6260a385843a63e/c.html"
+          },
+          {
+            "url": "https://www.news.cn/world/20261219/aaf8b2811aca46b8a6260a385843a63e/20261219aaf8b2811aca46b8a6260a385843a63e_20261219d62fbab47ed043b7a56ab60c197d064a.jpg",
+            "sourceUrl": "https://www.news.cn/world/20261219/aaf8b2811aca46b8a6260a385843a63e/c.html"
+          },
+          {
+            "url": "https://www.news.cn/world/20261219/aaf8b2811aca46b8a6260a385843a63e/20261219aaf8b2811aca46b8a6260a385843a63e_202612192afaa51f6bef4c72b3fa595be1f5e057.jpg",
+            "sourceUrl": "https://www.news.cn/world/20261219/aaf8b2811aca46b8a6260a385843a63e/c.html"
           }
         ],
-        "generatedAt": "2026-12-18T02:00:00.000Z"
+        "generatedAt": "2026-12-19T02:00:00.000Z"
       },
       {
-        "id": "draft-real-xinhua-world-omofb",
-        "title": "美国防部被曝正筹划对古巴的军事行动",
-        "oneLine": "政策变化：美国国防部一名官员在回应媒体提出的置评请求时说，出于对行动安全的考虑，不会对假设性情况或未来行动进行猜测。",
+        "id": "draft-real-mem-cn-e3otql",
+        "title": "国家防减救灾委办公室、应急管理部持续会商调度重点地区 督促做好低温雨雪冰冻灾害防范应对工作",
+        "oneLine": "风险提醒：12月19日上午，国家防灾减灾救灾委员会办公室、应急管理部继续组织交通运输部、中国气象局、国家能源局等部门以及安徽、湖北、湖南等省份专题会商。",
         "importance": "A",
-        "credibility": "主流媒体",
+        "credibility": "官方来源",
         "tags": [
           "A",
+          "risk",
+          "industry",
+          "disaster",
+          "publicSafety",
+          "china"
+        ],
+        "industries": [
+          "generalPublic",
+          "localLife",
+          "operationsGrowth"
+        ],
+        "section": "risk",
+        "body": {
+          "background": "会商指出，本轮雨雪冰冻天气雨雪相态复杂、落区与前期高度重叠，部分地区公路交通受阻、线路覆冰断电，积雪未消、冰冻未解，持续雨雪可能加重灾情，道路交通保畅、电力燃气保供压力较大，高海拔山区冻雨风险较高。会商强调，要认清叠加风险、树立底线目标，坚决守住不发生群死群伤、不发生大面积长时间停电停水停气、不发生主要通道长时间中断的底线。要抓好民生兜底，逐户排查危旧房屋、简易安置点、农村取暖设施、大跨度构筑物等重点部位风险，做好冬春救助和临时救助、困难帮扶等机制有效衔接，高效调拨救灾款物，全力保障受灾群众基本生活和安全温暖过冬。",
+          "keyProgress": "交通保畅要 “一段一策”，聚焦桥梁、隧道出入口、急弯陡坡、跨省路段等风险部位，逐段明确铲冰除雪责任人和装备预置点，坚持机械先行、循环作业，及时扫雪除冰；按照国家防灾减灾救灾委员会副主任、应急管理部部长张成中安排，研究部署重点地区低温雨雪冰冻灾害防范应对工作。对不具备通行条件的路段，提前采取远端分流管控措施，极端情况果断封路，同步做好滞留人员疏导和临时安置，防止大量人员长时间滞留；要强化基础设施保运行，落实输配电线路设施融冰除雪、通信设施加固和应急发电保障等措施，确保医院、养老机构、学校、集中安置点等重点部位不间断供应，统筹煤电油气运保障，保持民生领域商品物价稳定。",
+          "whyItMatters": "“国家防减救灾委办公室、应急管理部持续会商调度重点地区 督促做好低温雨雪冰冻灾害防范应对工作”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
+          "userRelevance": "对于“国家防减救灾委办公室、应急管理部持续会商调度重点地区 督促做好低温雨雪冰冻灾害防范应对工作”，如果你所在地区出现同类预警，应优先确认当地通知、交通变化和避险要求；其他地区通常无需因此改变日常安排。",
+          "whatToWatch": "接下来要看“国家防减救灾委办公室、应急管理部持续会商调度重点地区 督促做好低温雨雪冰冻灾害防范应对工作”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
+        },
+        "sourceLinks": [
+          {
+            "title": "应急管理部",
+            "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261219_743253.shtml",
+            "sourceId": "mem-cn",
+            "publishedAt": "2026-12-19T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-19T07:36:54.760Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-19T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-mem-cn-vq2g5u",
+        "title": "国家防减救灾委办公室、应急管理部会同国家粮食和储备局增加调拨5万件中央救灾物资 支持安徽、湖北、湖南妥善做好低温雨雪冰冻救灾救助工作",
+        "oneLine": "风险提醒：12 月 18 日，国家防灾减灾救灾委员会办公室、应急管理部针对新一轮雨雪冰冻天气影响，在前期调拨 1.5 万件中央救灾物资基础上，会同国家粮食和物资储备局向安徽、湖北、湖南增加调拨防寒服、棉被等 5 万件中央救灾物资，支持当地妥善做好低温雨雪冰冻灾害处置工作，确保灾区群众安全温暖过冬。",
+        "importance": "A",
+        "credibility": "官方来源",
+        "tags": [
+          "A",
+          "mustKnow",
+          "risk",
+          "industry",
+          "disaster",
+          "publicSafety",
+          "china"
+        ],
+        "industries": [
+          "generalPublic",
+          "localLife",
+          "operationsGrowth"
+        ],
+        "section": "risk",
+        "body": {
+          "background": "应急管理部信息用于确认国内防汛、防台风、地质灾害、救灾和安全生产响应。",
+          "keyProgress": "国家防减救灾委办公室、应急管理部会同国家粮食和储备局增加调拨5万件中央救灾物资 支持安徽、湖北、湖南妥善做好低温雨雪冰冻救灾救助工作。国家防减救灾委办公室、应急管理部会同国家粮食和储备局增加调拨5万件中央救灾物资 支持安徽、湖北、湖南妥善做好低温雨雪冰冻救灾救助工作",
+          "whyItMatters": "“国家防减救灾委办公室、应急管理部会同国家粮食和储备局增加调拨5万件中央救灾物资 支持安徽、湖北”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
+          "userRelevance": "对于“国家防减救灾委办公室、应急管理部会同国家粮食和储备局增加调拨5万件中央救灾物资 支持安徽、湖北”，如果你居住、出行或有家人在安徽、湖北、湖南，应及时查看当地预警和交通变化；不在相关地区时，通常无需改变日常安排。",
+          "whatToWatch": "接下来要看“国家防减救灾委办公室、应急管理部会同国家粮食和储备局增加调拨5万件中央救灾物资 支持安徽、湖北”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
+        },
+        "sourceLinks": [
+          {
+            "title": "应急管理部",
+            "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261218_743221.shtml",
+            "sourceId": "mem-cn",
+            "publishedAt": "2026-12-18T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-19T07:36:54.760Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-19T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-en2qc",
+        "title": "美国防部被曝正筹划对古巴的军事行动",
+        "oneLine": "政策变化：美国国防部一名官员在回应媒体提出的置评请求时说，出于对行动安全的考虑，不会对假设性情况或未来行动进行猜测。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
           "mustKnow",
           "industry",
           "world",
@@ -232,149 +328,60 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-18T07:53:49.527Z",
+            "fetchedAt": "2026-12-19T07:36:57.849Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
         ],
         "images": [],
-        "generatedAt": "2026-12-18T02:00:00.000Z"
+        "generatedAt": "2026-12-19T02:00:00.000Z"
       },
       {
-        "id": "draft-real-xinhua-world-e4eu5z",
-        "title": "为提前大选铺路 比利时看守政府开始讨论修宪声明",
-        "oneLine": "政策变化：据比利时通讯社17日报道，比利时看守政府首相巴尔特·德韦弗当天表示，政府已开始讨论修宪声明，为可能提前举行大选铺路。",
-        "importance": "A",
-        "credibility": "主流媒体",
-        "tags": [
-          "A",
-          "mustKnow",
-          "industry",
-          "world",
-          "policy"
-        ],
-        "industries": [
-          "generalPublic",
-          "financeInvestment",
-          "operationsGrowth",
-          "contentCreator"
-        ],
-        "section": "front",
-        "body": {
-          "background": "比利时国王菲利普当天接受辞呈，并责成政府处理日常事务。德韦弗当天在比利时联邦议会众议院发言时说，若要打破当前僵局，比利时面临两种选择，要么组建一个在议会占多数席位的新政府，要么重新举行选举。他表示，近期各政党公开发表的言论并未给组建新政府这一选择增添信心：“如果目前的议席分配无法形成一个能够继续执政并采取必要措施的多数派，那么最终就应由民众再次作出选择。",
-          "keyProgress": "比利时可通过解散联邦议会众议院或启动修宪程序两种途径实现提前举行大选。后一种情况下，依据宪法条款启动修宪程序并作出相关宣布后，联邦议会众议院和参议院依法自动解散，随后举行选举，新一届议会方能对修宪内容进行审议。他认为，如有必要提前举行大选，启动修宪程序是最合适的途径。德韦弗表示，由各部长办公室代表组成的宪法事务工作组已开始讨论修宪声明草案。",
-          "whyItMatters": "“为提前大选铺路 比利时看守政府开始讨论修宪声明”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
-          "userRelevance": "即使你不在事发地区，“为提前大选铺路 比利时看守政府开始讨论修宪声明”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
-          "whatToWatch": "接下来要看“为提前大选铺路 比利时看守政府开始讨论修宪声明”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
-        },
-        "sourceLinks": [
-          {
-            "title": "新华网国际",
-            "url": "https://www.news.cn/world/20261218/cb93806877f746eab47e2211271fee33/c.html",
-            "sourceId": "xinhua-world",
-            "publishedAt": "2026-12-18T00:00:00+08:00",
-            "language": "zh",
-            "originalLanguage": "zh",
-            "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-18T07:53:49.527Z",
-            "sourceMethod": "web",
-            "verificationStatus": "confirmed"
-          }
-        ],
-        "images": [],
-        "generatedAt": "2026-12-18T02:00:00.000Z"
-      },
-      {
-        "id": "draft-real-mem-cn-1454p71",
-        "title": "应急管理部 中国地震局发布甘肃会宁5.8级地震烈度图",
-        "oneLine": "风险提醒：2026年12月14日5时13分，在甘肃省白银市会宁县（北纬35.79度，东经105.38度）发生5.8级地震，震源深度10公里。",
-        "importance": "A",
-        "credibility": "官方来源",
-        "tags": [
-          "A",
-          "mustKnow",
-          "risk",
-          "industry",
-          "disaster",
-          "publicSafety",
-          "china"
-        ],
-        "industries": [
-          "generalPublic",
-          "localLife",
-          "operationsGrowth"
-        ],
-        "section": "risk",
-        "body": {
-          "background": "地震发生后，按照国务院抗震救灾指挥部工作部署和应急管理部安排，中国地震局派出地震现场工作队，依照《地震现场工作 第3部分：调查规范》（GB/T 18208.3-2011）、《中国地震烈度表》（GB/T 17742-2020）、《地震烈度现场评定》（DB/T 107-2025）等标准规范要求，在震区范围内开展地震烈度调查工作。此外，位于 Ⅵ度（6度）区之外个别乡镇及其它部分地区也受到波及，个别老旧房屋出现破坏受损现象。此次地震最高烈度为 Ⅷ度（8度），宏观震中和微观震中位于甘肃省白银市会宁县老君坡镇，等震线长轴呈北东东走向，长轴约85公里，短轴约67公里，Ⅵ度（6度）区及以上面积约4494平方公里，其中甘肃省约3419平方公里，宁夏回族自治区约1075平方公里。",
-          "keyProgress": "此次地震涉及2个省（自治区）4个市5个县（区）41个乡镇，其中甘肃省3个市4个县（区）31个乡镇，宁夏回族自治区1个市1个县10个乡镇。Ⅷ度（8度）区面积约324平方公里，主要涉及甘肃省白银市会宁县老君坡镇、平头川镇、太平店镇、翟家所镇、八里湾乡；宁夏回族自治区固原市西吉县震湖乡、田坪乡，共计7个乡镇。Ⅶ度（7度）区面积约901平方公里，主要涉及甘肃省白银市会宁县老君坡镇、平头川镇、太平店镇、翟家所镇、八里湾乡、柴家门镇、大沟镇、杨崖集镇、韩家集镇、会师镇、新添堡回族乡，平凉市静宁县三合乡；",
-          "whyItMatters": "“应急管理部 中国地震局发布甘肃会宁5.8级地震烈度图”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
-          "userRelevance": "对于“应急管理部 中国地震局发布甘肃会宁5.8级地震烈度图”，如果你居住、出行或有家人在中国、甘肃，应及时查看当地预警和交通变化；不在相关地区时，通常无需改变日常安排。",
-          "whatToWatch": "接下来要看“应急管理部 中国地震局发布甘肃会宁5.8级地震烈度图”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
-        },
-        "sourceLinks": [
-          {
-            "title": "应急管理部",
-            "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261217_743096.shtml",
-            "sourceId": "mem-cn",
-            "publishedAt": "2026-12-17T00:00:00+08:00",
-            "language": "zh",
-            "originalLanguage": "zh",
-            "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-18T07:53:48.156Z",
-            "sourceMethod": "web",
-            "verificationStatus": "confirmed"
-          }
-        ],
-        "images": [],
-        "generatedAt": "2026-12-18T02:00:00.000Z"
-      },
-      {
-        "id": "draft-real-mem-cn-16e1icr",
-        "title": "国家防减救灾委办公室 应急管理部持续组织联合会商 调度部署新一轮大范围雨雪冰冻天气防范应对工作",
-        "oneLine": "最新进展：国家防减救灾委办公室 应急管理部持续组织联合会商 调度部署新一轮大范围雨雪冰冻天气防范应对工作。",
+        "id": "draft-real-chrm-mohrss-1ldnmak",
+        "title": "上海市 《上海市金融领域“十五五”急需紧缺人才目录》发布：6大板块、58个金融岗位类别",
+        "oneLine": "政策变化：围绕上海国际金融中心能级提升的总体目标，设监管、管理、研究、业务、专业服务、金融科技等6大板块，共58个岗位类别，逐项写明能力素质要求、经历业绩要求和紧缺程度。",
         "importance": "B",
         "credibility": "官方来源",
         "tags": [
           "B",
-          "risk",
           "industry",
-          "disaster",
-          "publicSafety",
+          "local",
+          "hr",
+          "policy",
           "china"
         ],
         "industries": [
+          "hrRecruiting",
           "generalPublic",
-          "localLife",
-          "operationsGrowth"
+          "teacher"
         ],
-        "section": "risk",
+        "section": "local",
         "body": {
-          "background": "要 加强高速公路、国省干线、农村山区道路风险防控，动态做好交通分流管控，聚焦桥梁、隧道出入口、急弯陡坡、跨省路段等风险部位，预置力量装备物资，及时开展扫雪除冰作业，全力保障交通畅通。要 强化民生兜底，排查危旧房屋、简易安置点、农村取暖设施、大跨度构筑物等风险隐患，做好冬春救助和临时救助、困难帮扶等机制有效衔接，高效调拨救灾款物，全力保障受灾群众基本生活和安全温暖过冬。要 严格值班值守和信息报送，抢险救援队伍要保持应急状态，装备物资专车待命，确保一旦发生险情快速出动、有效处置。",
-          "keyProgress": "国家防减救灾委办公室 应急管理部 持续组织联合会商 调度部署新一轮大范围雨雪冰冻天气防范应对工作 12月17日上午，国家防灾减灾救灾委员会办公室、应急管理部继续组织交通运输部、中国气象局、国家能源局等部门以及湖北、湖南、安徽等省份专题会商。按照国家防灾减灾救灾委员会副主任、应急管理部部长张成中安排，综合研判新一轮大范围雨雪冰冻天气形势，调度部署防范应对工作。会商指出，预计 12月17日至19日，新一轮雨雪冰冻天气将影响黄河以南大部地区，安徽、河南、湖北、湖南等地部分地区有暴雪或大暴雪，西北地区东部、黄淮南部及以南部分地区气温将较常年同期持续偏低。此轮过程影响范围广、持续时间长、局地雨雪相态复杂，具有一定极端性，灾害防范应对形势严峻复杂。",
-          "whyItMatters": "“国家防减救灾委办公室 应急管理部持续组织联合会商 调度部署新一轮大范围雨雪冰冻天气防范应对工作”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
-          "userRelevance": "对于“国家防减救灾委办公室 应急管理部持续组织联合会商 调度部署新一轮大范围雨雪冰冻天气防范应对工作”，如果你所在地区出现同类预警，应优先确认当地通知、交通变化和避险要求；其他地区通常无需因此改变日常安排。",
-          "whatToWatch": "接下来要看“国家防减救灾委办公室 应急管理部持续组织联合会商 调度部署新一轮大范围雨雪冰冻天气防范应对工作”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
+          "background": "12月7日，“2026 高水平人才高地建设论坛（上海）”在国家会展中心（上海）举办，现场发布了上海市首批7个重点行业、重点领域急需紧缺人才目录。由市委金融办、市金融工作党委、市人才局联合印发的《上海市金融领域“十五五”急需紧缺人才目录》作为首批目录之一，正式发布。《目录》对上海金融人才的紧缺类型、急需程度进行了指引，旨在提高金融人才资源开发利用效率，促进金融人才资源合理布局和协调发展,为上海加快建成具有世界影响力的社会主义现代化国际大都市提供坚强的金融人才支撑。",
+          "keyProgress": "这条信息的核心变化围绕“上海市 《上海市金融领域“十五五”急需紧缺人才目录》发布：6大板块、58个金融岗位类别”展开，后续需要重点确认报名对象、时间节点、岗位条件和地方执行范围。",
+          "whyItMatters": "“上海市 上海市金融领域十五五急需紧缺人才目录发布：6大板块、58个金融岗位类别”可能影响招聘节奏、人才供给、就业服务或用工判断。对 HR、招聘、求职和关注城市人才政策的人更有参考价值。",
+          "userRelevance": "如果你从事 HR、招聘或求职相关工作，可以重点关注“上海市 上海市金融领域十五五急需紧缺人才目录发布：6大板块、58个金融岗位类别”涉及的岗位要求、人才供给和地方执行安排；其他用户可把它作为就业环境背景了解。",
+          "whatToWatch": "接下来要看“上海市 上海市金融领域十五五急需紧缺人才目录发布：6大板块、58个金融岗位类别”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
         },
         "sourceLinks": [
           {
-            "title": "应急管理部",
-            "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261217_743110.shtml",
-            "sourceId": "mem-cn",
-            "publishedAt": "2026-12-17T00:00:00+08:00",
+            "title": "中国人力资源市场网",
+            "url": "https://chrm.mohrss.gov.cn/announcement/%e3%80%8a%e4%b8%8a%e6%b5%b7%e5%b8%82%e9%87%91%e8%9e%8d%e9%a2%86%e5%9f%9f%e5%8d%81%e4%ba%94%e4%ba%94%e6%80%a5%e9%9c%80%e7%b4%a7%e7%bc%ba%e4%ba%ba%e6%89%8d%e7%9b%ae%e5%bd%95%e3%80%8b/",
+            "sourceId": "chrm-mohrss",
+            "publishedAt": "2026-12-18T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-18T07:53:48.156Z",
+            "fetchedAt": "2026-12-19T07:37:16.250Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
         ],
         "images": [],
-        "generatedAt": "2026-12-18T02:00:00.000Z"
+        "generatedAt": "2026-12-19T02:00:00.000Z"
       },
       {
-        "id": "draft-real-eol-education-1ghd6s2",
+        "id": "draft-real-eol-education-1grcsh1",
         "title": "北京、上海考研规定考生须摘眼镜检查",
         "oneLine": "最新进展：北京、上海考研规定考生须摘眼镜检查。",
         "importance": "B",
@@ -409,7 +416,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-18T07:53:59.647Z",
+            "fetchedAt": "2026-12-19T07:37:06.220Z",
             "sourceMethod": "web",
             "verificationStatus": "pending"
           }
@@ -436,59 +443,7 @@
             "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261218_2808779.shtml"
           }
         ],
-        "generatedAt": "2026-12-18T02:00:00.000Z"
-      },
-      {
-        "id": "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-1lunwpo",
-        "title": "全力打造社会主义现代化建设引领区 张国清调研浦东新区 2026-12-18 今日上海",
-        "oneLine": "政策变化：市委书记张国清12月17日下午在浦东新区调研时强调，要深入贯彻习近平总书记考察上海重要讲话精神和对浦东开发开放作出的重要指示要求，落实党的二十届五中全会和中央经济工作会议部署，深刻领会、牢牢把握浦东的历史方位和使命任务，勇挑最重的担子、敢啃最硬的骨头，努力成为高水平改革开放的开路先锋，全力打造社会主。",
-        "importance": "B",
-        "credibility": "待确认",
-        "tags": [
-          "B",
-          "industry",
-          "local",
-          "policy",
-          "china"
-        ],
-        "industries": [
-          "localLife",
-          "generalPublic",
-          "operationsGrowth"
-        ],
-        "section": "local",
-        "body": {
-          "background": "在以科技创新为引领、以改革开放为动力、以国家重大战略为牵引、以城市治理现代化为保障上走在前列、当好标杆，更好为全市发展挑大梁、作贡献 张国清来到浦东展览馆，参观“在国家战略的引领下——浦东开发开放主题展”，听取浦东新区经济社会发展情况汇报，了解在党中央坚强领导下浦东打造引领区开展的实践、取得的成果。张国清强调，习近平总书记高度重视、十分关心浦东发展，对浦东开发开放发表重要讲话、作出重要指示、赋予重大使命。要深入学习领会，抓好贯彻落实，切实把思想和行动统一到党中央决策部署上来，锚定引领区目标任务，更好发挥“五个中心”核心承载区优势，在以科技创新为引领、以改革开放为动力、以国家重大战略为牵引、以城市治理现代化为保障上走在前列、当好标杆，更好为全市发展挑大梁、作贡献。",
-          "keyProgress": "全力做强创新引擎，聚焦重点领域强化原始创新和关键核心技术攻关，推动科技创新和产业创新深度融合，打造世界级产业集群 张国清还前往罗氏制药中国总部园区、华虹集团，了解企业生产经营、科技创新、发展布局等情况。要全力做强创新引擎，聚焦重点领域强化原始创新和关键核心技术攻关，推动科技创新和产业创新深度融合，畅通科技、产业、金融循环，加速科技成果向现实生产力转化，提升创新链产业链供应链水平，打造世界级产业集群。要持续营造市场化、法治化、国际化一流营商环境，善于从事物发展的全过程、产业发展的全链条、企业发展的全生命周期出发制定政策举措、提供服务保障，及时帮助企业解决发展中的具体问题，更好强信心、稳预期、促发展。要深入贯彻习近平党建思想，按照党的二十届五中全会部署，压紧压实管党治党政治责任，持之以恒推进全面从严治党，以高水平党建引领高质量发展和高效能治理。",
-          "whyItMatters": "“全力打造社会主义现代化建设引领区 张国清调研浦东新区 2026-12-18 今日上海”可能改变个人办事、出行、公共服务或行业规则。提前确认适用范围和生效时间，可以减少信息滞后带来的判断偏差。",
-          "userRelevance": "作为中国居民，你需要留意“全力打造社会主义现代化建设引领区 张国清调研浦东新区 2026-12-18 今日上海”是否改变办事、出行或公共服务规则；如果你从事本地生活、运营增长，还应关注行业执行细则。",
-          "whatToWatch": "接下来要看“全力打造社会主义现代化建设引领区 张国清调研浦东新区 2026-12-18 今日上海”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
-        },
-        "sourceLinks": [
-          {
-            "title": "直辖市·上海本地公开信息",
-            "url": "https://www.shanghai.gov.cn/nw4411/20261218/09ab9aaf79ab4c48911680952eeba4bf.html",
-            "sourceId": "city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7",
-            "publishedAt": "2026-12-18T00:00:00+08:00",
-            "language": "zh",
-            "originalLanguage": "zh",
-            "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-18T07:56:05.683Z",
-            "sourceMethod": "web",
-            "verificationStatus": "pending"
-          }
-        ],
-        "images": [
-          {
-            "url": "https://www.shanghai.gov.cn/cmsres/d4/d415b5ed5a894857b7b8e3640ed7ddf1/841a3274a945b3a06d241a1975c26d76.jpg",
-            "sourceUrl": "https://www.shanghai.gov.cn/nw4411/20261218/09ab9aaf79ab4c48911680952eeba4bf.html"
-          },
-          {
-            "url": "https://www.shanghai.gov.cn/cmsres/98/9831be5ff1d14191871ced9726bc4089/f27221f6c4fc299c6343998c506c7800.jpg",
-            "sourceUrl": "https://www.shanghai.gov.cn/nw4411/20261218/09ab9aaf79ab4c48911680952eeba4bf.html"
-          }
-        ],
-        "generatedAt": "2026-12-18T02:00:00.000Z"
+        "generatedAt": "2026-12-19T02:00:00.000Z"
       },
       {
         "id": "draft-real-xinhua-tech-tzvfim",
@@ -528,13 +483,13 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-18T07:53:49.649Z",
+            "fetchedAt": "2026-12-19T07:36:58.428Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
         ],
         "images": [],
-        "generatedAt": "2026-12-18T02:00:00.000Z"
+        "generatedAt": "2026-12-19T02:00:00.000Z"
       },
       {
         "id": "draft-real-xinhua-tech-opgl19",
@@ -574,13 +529,13 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-18T07:53:49.649Z",
+            "fetchedAt": "2026-12-19T07:36:58.428Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
         ],
         "images": [],
-        "generatedAt": "2026-12-18T02:00:00.000Z"
+        "generatedAt": "2026-12-19T02:00:00.000Z"
       },
       {
         "id": "draft-real-xinhua-tech-o7k2ne",
@@ -620,13 +575,13 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-18T07:53:49.649Z",
+            "fetchedAt": "2026-12-19T07:36:58.428Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
         ],
         "images": [],
-        "generatedAt": "2026-12-18T02:00:00.000Z"
+        "generatedAt": "2026-12-19T02:00:00.000Z"
       },
       {
         "id": "draft-real-xinhua-tech-i4rqwn",
@@ -666,7 +621,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-18T07:53:49.649Z",
+            "fetchedAt": "2026-12-19T07:36:58.428Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -677,10 +632,10 @@
             "sourceUrl": "https://www.news.cn/tech/20261218/446009296e4a470285426298cd3e8056/c.html"
           }
         ],
-        "generatedAt": "2026-12-18T02:00:00.000Z"
+        "generatedAt": "2026-12-19T02:00:00.000Z"
       },
       {
-        "id": "draft-real-cas-science-news-1yibenr",
+        "id": "draft-real-cas-science-news-1y8bsys",
         "title": "\" target=\"_blank\" ignoreapd=\"1\" >二氧化碳加氢制多碳醇研究获进展",
         "oneLine": "最新进展：\" target=\"_blank\" ignoreapd=\"1\" >二氧化碳加氢制多碳醇研究获进展。",
         "importance": "B",
@@ -712,7 +667,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-18T07:53:49.633Z",
+            "fetchedAt": "2026-12-19T07:36:51.889Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -723,10 +678,129 @@
             "sourceUrl": "https://www.cas.cn/syky/202612/t20261218_5126686.shtml"
           }
         ],
-        "generatedAt": "2026-12-18T02:00:00.000Z"
+        "generatedAt": "2026-12-19T02:00:00.000Z"
       },
       {
-        "id": "draft-real-eol-education-ctc9tt",
+        "id": "draft-cluster-real-chrm-mohrss-hjmvdl",
+        "title": "河北省 第十七届河北省高层次人才引进交流大会主会场活动举行 《河北省重点产业技能人才需求目录》发布",
+        "oneLine": "政策变化：该目录由省人社厅编制，聚焦现代化钢铁、绿色化工、生物医药、电子信息等重点产业，对全省179家企业的技能类岗位需求信息进行梳理分析，归纳提炼出药物制剂工、有机合成工、汽车生产线操作工、汽车维修工等177种需求岗位，同时涵盖岗位的学历要求、专业要求、技能要求、薪酬水平和紧缺程度等信息。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "industry",
+          "hr",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "hrRecruiting",
+          "generalPublic",
+          "teacher"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "活动期间发布了《河北省重点产业技能人才需求目录》。该目录的编制发布，既有助于摸清全省重点产业对技能人才的真实需求状况，也有助于引导技能人才与岗位精准匹配、明确技能人才培养重点方向，为政府部门精准施策提供重要参考。其中，人才交流活动共发动全省322家优质企事业单位现场参会引才，发布高层次人才需求岗位7000余个，吸引了1.36万名省内外重点高校毕业生和社会人才参会求职。",
+          "keyProgress": "活动从10月持续至12月底，紧扣重点产业建圈强链筑基行动和“人工智能+”行动，精心打造聚人才、聚项目、聚技术的交流平台，推动人才链产业链创新链深度融合。河北日报讯（记者解楚楚）12月5日，由河北省委人才工作领导小组办公室、省人社厅共同主办的第十七届河北省高层次人才引进交流大会主会场活动在雄安新区举行。“目录显示，我省重点产业技能人才需求稳中有升，重点企业和关键岗位带动作用明显。”省人社厅相关负责人介绍，随着产业的数字化转型，新的技能人才需求也不断涌现，其中人工智能训练师、全媒体运营师、生成式人工智能系统应用员等新兴职业逐步进入企业需求范围。",
+          "whyItMatters": "“河北省 第十七届河北省高层次人才引进交流大会主会场活动举行 河北省重点产业技能人才需求目录发”可能影响招聘节奏、人才供给、就业服务或用工判断。对 HR、招聘、求职和关注城市人才政策的人更有参考价值。",
+          "userRelevance": "如果你从事 HR、招聘或求职相关工作，可以重点关注“河北省 第十七届河北省高层次人才引进交流大会主会场活动举行 河北省重点产业技能人才需求目录发”涉及的岗位要求、人才供给和地方执行安排；其他用户可把它作为就业环境背景了解。",
+          "whatToWatch": "接下来要看“河北省 第十七届河北省高层次人才引进交流大会主会场活动举行 河北省重点产业技能人才需求目录发”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国人力资源市场网",
+            "url": "https://chrm.mohrss.gov.cn/announcement/%e7%ac%ac%e5%8d%81%e4%b8%83%e5%b1%8a%e6%b2%b3%e5%8c%97%e7%9c%81%e9%ab%98%e5%b1%82%e6%ac%a1%e4%ba%ba%e6%89%8d%e5%bc%95%e8%bf%9b%e4%ba%a4%e6%b5%81%e5%a4%a7%e4%bc%9a%e4%b8%bb%e4%bc%9a%e5%9c%ba%e6%b4%bb/",
+            "sourceId": "chrm-mohrss",
+            "publishedAt": "2026-12-18T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-19T07:37:16.250Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          },
+          {
+            "title": "中国人力资源市场网",
+            "url": "https://chrm.mohrss.gov.cn/announcement/%e5%86%85%e8%92%99%e5%8f%a4%e8%87%aa%e6%b2%bb%e5%8c%ba2026%e5%b9%b4%e7%ac%ac%e5%8d%81%e5%85%ad%e6%89%b9%e9%ab%98%e5%b1%82%e6%ac%a1%e4%ba%ba%e6%89%8d%e9%9c%80%e6%b1%82%e7%9b%ae%e5%bd%95%ef%bc%882026/",
+            "sourceId": "chrm-mohrss",
+            "publishedAt": "2026-12-18T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-19T07:37:16.250Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-19T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-4vw3bb",
+        "title": "2026年中国高等教育十大事件评析",
+        "oneLine": "政策变化：由贺祖斌教授主持、高等教育学专业博士和硕士研究生参加的“高等教育十大事件年度盘点”学术沙龙到2026年已经举办了21期，并先后出版《中国大学这五年(2006—2010)》(2011版)、《中国大学这五年(2011—2015)》(2016版)、《中国大学这五年(2016—2020)》(2021版)等系。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "一年间，高等教育领域发生了一系列影响深远的事件，折射出改革向纵深推进的轨迹。规划领航： 《教育发展“十五五”规划》颁布实施 2026年6月22日，国务院印发《教育发展“十五五”规划》(国发〔2026〕19号)[1]。在全球创新格局重构、产业链供应链深度调整的背景下，人才已成为支撑经济社会发展的战略性资源。",
+          "keyProgress": "2026年是“十五五”规划的开局之年，也是教育强国建设由全面布局转入深化实施的关键一年。《教育发展“十五五”规划》颁布实施，分类推进高校改革、应用型本科“双优”建设、“人工智能+教育”行动计划、国家交叉学科中心建设等相继落地，高等教育的结构调整与功能重塑同步展开。规划明确到2030年的教育发展目标，在高等教育领域部署分类推进高校改革、新一轮“双一流”建设、应用型本科“双优”建设和职业教育“新双高”建设，对优化高等教育布局、扩大优质本科供给、建立规划监测评估机制作出安排。林盟初 ：作为教育发展的顶层设计，《规划》明确了分类推进高校改革、开展应用型本科“双优”建设的方向。",
+          "whyItMatters": "“2026年中国高等教育十大事件评析”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“2026年中国高等教育十大事件评析”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“2026年中国高等教育十大事件评析”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/yaowen/202612/t20261218_2808844.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-18T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-19T07:37:06.220Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261218_2808844.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261218_2808844.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261218_2808844.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261218_2808844.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261218_2808844.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-19T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-bzdgqw",
         "title": "我国光学仪器领域主要奠基人金国藩院士逝世",
         "oneLine": "政策变化：合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 12月17日，清华大学发布讣告： 中国共产党党员、中国工程院院士、我国著名的光学工程专家、教育家，我国光学仪器、光学信息处理和二元光学领域的主要奠基人之一，清华大学精密仪器系教授金国藩同志，因病医治无效，于2026年12月17日。",
         "importance": "B",
@@ -760,7 +834,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-18T07:53:59.647Z",
+            "fetchedAt": "2026-12-19T07:37:06.220Z",
             "sourceMethod": "web",
             "verificationStatus": "pending"
           }
@@ -787,10 +861,10 @@
             "sourceUrl": "https://www.eol.cn/tech/dongtai/202612/t20261218_2808647.shtml"
           }
         ],
-        "generatedAt": "2026-12-18T02:00:00.000Z"
+        "generatedAt": "2026-12-19T02:00:00.000Z"
       },
       {
-        "id": "draft-real-eol-education-1dqnvam",
+        "id": "draft-real-eol-education-1e0ngzl",
         "title": "2027研考准备就绪！教育部提醒广大考生诚信考试",
         "oneLine": "政策变化：合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 2027年全国硕士研究生招生考试将于2026年12月19日至20日举行。",
         "importance": "B",
@@ -824,7 +898,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-18T07:53:59.647Z",
+            "fetchedAt": "2026-12-19T07:37:06.220Z",
             "sourceMethod": "web",
             "verificationStatus": "pending"
           }
@@ -851,180 +925,13 @@
             "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261218_2808643.shtml"
           }
         ],
-        "generatedAt": "2026-12-18T02:00:00.000Z"
-      },
-      {
-        "id": "draft-real-cas-science-news-4uy5dj",
-        "title": "研究揭示光合能量溢出模块的结构与组装机制",
-        "oneLine": "趋势信号：近日，中国科学院植物研究所与合作者成功解析了嗜热蓝藻、莱茵衣藻和挪威云杉三种代表性光合生物中光系统I-光系统II（PSI-PSII）超大复合体的结构，首次系统揭示了从原核蓝藻到真核绿藻及陆生植物中PSI-PSII的多样性组装机制，并阐明了两个光系统之间潜在的激发能溢出传递途径。",
-        "importance": "B",
-        "credibility": "官方来源",
-        "tags": [
-          "B",
-          "industry",
-          "technology",
-          "education"
-        ],
-        "industries": [
-          "technologyEngineering",
-          "educationResearch"
-        ],
-        "section": "industry",
-        "body": {
-          "background": "针对这一难题，研究团队选取了处于不同演化阶段的三种代表性光合生物——原核蓝藻（嗜热蓝藻）、真核绿藻（莱茵衣藻）和陆生裸子植物（挪威云杉），对其PSI-PSII超大复合体开展了系统的结构解析与功能分析。在放氧光合生物的类囊体膜上，PSI和PSII是负责光能转化的核心色素蛋白复合体。为了适应复杂多变的光照环境，光合生物进化出了“能量溢出”这一重要的光适应机制。",
-          "keyProgress": "该机制通过形成PSI-PSII超大复合体，动态调节激发能分配，从而维持两个光系统之间的能量平衡。然而，PSI-PSII超大复合体的精细三维结构、不同物种间的组装差异以及具体的能量传递路径，长期以来一直是学界尚未完全破解的科学难题。研究发现，不同光合生物中的PSI-PSII超大复合体主要通过“直接连接型”和“捕光天线桥接型”两种方式进行连接，并呈现出多样的超分子组装特征。在嗜热蓝藻中，两个光系统呈现典型的“直接连接型”，由PSII与PSI的核心亚基相互作用形成复合体。",
-          "whyItMatters": "“研究揭示光合能量溢出模块的结构与组装机制”提供了一个具体的研究进展信号。它是否重要，要看实验指标、可复现性、开源材料和真实应用，而不能只看论文标题。",
-          "userRelevance": "如果你从事科研、工程或正在攻读相关学位，可以重点查看“研究揭示光合能量溢出模块的结构与组装机制”的实验条件、指标和可复现性；其他用户可把它作为技术趋势背景了解。",
-          "whatToWatch": "接下来要看“研究揭示光合能量溢出模块的结构与组装机制”是否公开论文全文、代码或完整实验条件，以及是否得到独立复现和实际应用。"
-        },
-        "sourceLinks": [
-          {
-            "title": "中国科学院科研动态",
-            "url": "https://www.cas.cn/syky/202612/t20261217_5126640.shtml",
-            "sourceId": "cas-science-news",
-            "publishedAt": "2026-12-17T00:00:00+08:00",
-            "language": "zh",
-            "originalLanguage": "zh",
-            "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-18T07:53:49.633Z",
-            "sourceMethod": "web",
-            "verificationStatus": "confirmed"
-          }
-        ],
-        "images": [
-          {
-            "url": "https://www.cas.cn/syky/202612/W020261218545763068368.jpg",
-            "sourceUrl": "https://www.cas.cn/syky/202612/t20261217_5126640.shtml"
-          }
-        ],
-        "generatedAt": "2026-12-18T02:00:00.000Z"
-      },
-      {
-        "id": "draft-cluster-real-moe-cn-xofvmp",
-        "title": "教育部公布2027年全国硕士研究生招生考试违法违规行为举报电话",
-        "oneLine": "政策变化：合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 2027年全国硕士研究生招生考试在即。",
-        "importance": "B",
-        "credibility": "官方来源",
-        "tags": [
-          "B",
-          "industry",
-          "education",
-          "policy",
-          "china"
-        ],
-        "industries": [
-          "teacher",
-          "educationResearch",
-          "generalPublic"
-        ],
-        "section": "industry",
-        "body": {
-          "background": "现向社会公布2027年全国硕士研究生招生考试违法违规行为举报电话，欢迎广大考生和公众参与监督，共同营造风清气正的考试环境。为严肃考风考纪，维护国家教育考试公平和考生合法权益，国家教育统一考试工作部际联席会议有关成员单位联合部署、齐抓共管，严厉打击涉考违法违规活动，坚持零容忍，发现一起、查处一起，绝不姑息，坚决维护考试公平公正。② 本站注明稿件来源为其他媒体的文/图等稿件均为转载稿，本站转载出于非商业性的教育和科研之目的，并不意味着赞同其观点或证实其内容的真实性。",
-          "keyProgress": "这条信息的核心变化围绕“教育部公布2027年全国硕士研究生招生考试违法违规行为举报电话”展开，后续需要重点确认适用学校、教师或学生范围，以及地方执行节奏。",
-          "whyItMatters": "“教育部公布2027年全国硕士研究生招生考试违法违规行为举报电话”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
-          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“教育部公布2027年全国硕士研究生招生考试违法违规行为举报电话”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
-          "whatToWatch": "接下来要看“教育部公布2027年全国硕士研究生招生考试违法违规行为举报电话”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
-        },
-        "sourceLinks": [
-          {
-            "title": "教育部",
-            "url": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202612/t20261217_1462719.html",
-            "sourceId": "moe-cn",
-            "publishedAt": "2026-12-17T00:00:00+08:00",
-            "language": "zh",
-            "originalLanguage": "zh",
-            "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-18T07:53:58.869Z",
-            "sourceMethod": "web",
-            "verificationStatus": "confirmed"
-          },
-          {
-            "title": "中国教育在线要闻",
-            "url": "https://www.eol.cn/news/yaowen/202612/t20261217_2808268.shtml",
-            "sourceId": "eol-education",
-            "publishedAt": "2026-12-17T00:00:00+08:00",
-            "language": "zh",
-            "originalLanguage": "zh",
-            "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-18T07:53:59.647Z",
-            "sourceMethod": "web",
-            "verificationStatus": "pending"
-          }
-        ],
-        "images": [
-          {
-            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
-            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261217_2808268.shtml"
-          },
-          {
-            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
-            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261217_2808268.shtml"
-          },
-          {
-            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
-            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261217_2808268.shtml"
-          },
-          {
-            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
-            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261217_2808268.shtml"
-          },
-          {
-            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
-            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261217_2808268.shtml"
-          }
-        ],
-        "generatedAt": "2026-12-18T02:00:00.000Z"
-      },
-      {
-        "id": "draft-real-mofcom-consumption-bzp4f1",
-        "title": "商务部办公厅关于公布绿色消费试点单位名单的通知",
-        "oneLine": "政策变化：三、各试点单位要对照绿色消费推进行动部署和本单位的试点建设侧重方向，进一步完善试点方案和项目清单，细化目标任务、重点举措和责任分工，明确时间表、路线图，确保各项任务落地见效。",
-        "importance": "B",
-        "credibility": "官方来源",
-        "tags": [
-          "B",
-          "industry",
-          "consumer",
-          "operations",
-          "policy"
-        ],
-        "industries": [
-          "operationsGrowth",
-          "consumerBrand",
-          "ecommerceRetail",
-          "startupBusiness",
-          "generalPublic"
-        ],
-        "section": "industry",
-        "body": {
-          "background": "各省、自治区、直辖市及计划单列市、新疆生产建设兵团商务主管部门： 为深入贯彻党的二十大和二十届历次全会精神，落实《商务部等 9部门关于实施绿色消费推进行动的通知 》（商流通函 〔 2026 〕 1号 ）和《商务部办公厅关于开展绿色消费试点工作的通知》（商办流通函 〔 2026 〕 368号 ），在各地推荐的基础上，经专家评审并向社会公示，确定绿色消费试点单位 36个。现予公布并将有关事项通知如下： 一、开展绿色消费试点是推动发展方式和消费模式绿色转型、促进绿色消费的重要举措。",
-          "keyProgress": "涉及 “绿色消费激励探索”的试点单位，要稳妥、规范推进绿色消费激励体系建设。要加强政策集成和部门协同，为试点工作创造良好环境。要及时总结提炼本地区试点经验做法，做好宣传推广。各试点单位请于每年 6月底、12月底前，将阶段性工作进展、工作成效和典型经验做法逐级报商务部（流通发展司）。",
-          "whyItMatters": "“商务部办公厅关于公布绿色消费试点单位名单的通知”可能改变个人办事、出行、公共服务或行业规则。提前确认适用范围和生效时间，可以减少信息滞后带来的判断偏差。",
-          "userRelevance": "作为中国居民，你需要留意“商务部办公厅关于公布绿色消费试点单位名单的通知”是否改变办事、出行或公共服务规则；如果你从事运营增长、消费品牌、电商零售、创业商业，还应关注行业执行细则。",
-          "whatToWatch": "接下来要看“商务部办公厅关于公布绿色消费试点单位名单的通知”是否出现更细的城市、行业、平台或企业数据，以及这一变化能否连续保持。"
-        },
-        "sourceLinks": [
-          {
-            "title": "商务部市场运行和消费促进司",
-            "url": "https://www.mofcom.gov.cn/zwgk/gztz/art/2026/art_266436c73dc441378f6600fcb2c264ee.html",
-            "sourceId": "mofcom-consumption",
-            "publishedAt": "2026-12-17T00:00:00+08:00",
-            "language": "zh",
-            "originalLanguage": "zh",
-            "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-18T07:54:14.137Z",
-            "sourceMethod": "web",
-            "verificationStatus": "confirmed"
-          }
-        ],
-        "images": [],
-        "generatedAt": "2026-12-18T02:00:00.000Z"
+        "generatedAt": "2026-12-19T02:00:00.000Z"
       }
     ],
-    "estimatedReadMinutes": 34,
+    "estimatedReadMinutes": 29,
     "pageCount": 3,
-    "topCardId": "draft-real-xinhua-world-31itsj",
-    "generatedAt": "2026-12-18T02:00:00.000Z",
+    "topCardId": "draft-real-xinhua-world-rmqtji",
+    "generatedAt": "2026-12-19T02:00:00.000Z",
     "pushSlots": [
       "08:30",
       "12:30",
@@ -1033,30 +940,28 @@
     "edition": "morning",
     "editionLabel": "晨报",
     "coverageWindow": {
-      "start": "2026-12-17T00:00:00+08:00",
-      "end": "2026-12-18T10:00:00+08:00"
+      "start": "2026-12-18T00:00:00+08:00",
+      "end": "2026-12-19T10:00:00+08:00"
     },
     "editionCardIds": [
-      "draft-real-xinhua-world-31itsj",
-      "draft-real-xinhua-world-1tvw1lx",
+      "draft-real-xinhua-world-rmqtji",
       "draft-real-mofcom-trade-255pro",
-      "draft-real-mofcom-trade-e6t9l3",
-      "draft-real-xinhua-world-omofb",
-      "draft-real-xinhua-world-e4eu5z",
-      "draft-real-mem-cn-1454p71",
-      "draft-real-mem-cn-16e1icr",
-      "draft-real-eol-education-1ghd6s2",
-      "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-1lunwpo",
+      "draft-real-xinhua-world-1ek6rpr",
+      "draft-real-xinhua-world-1vnl07l",
+      "draft-real-mem-cn-e3otql",
+      "draft-real-mem-cn-vq2g5u",
+      "draft-real-xinhua-world-en2qc",
+      "draft-real-chrm-mohrss-1ldnmak",
+      "draft-real-eol-education-1grcsh1",
       "draft-real-xinhua-tech-tzvfim",
       "draft-real-xinhua-tech-opgl19",
       "draft-real-xinhua-tech-o7k2ne",
       "draft-real-xinhua-tech-i4rqwn",
-      "draft-real-cas-science-news-1yibenr",
-      "draft-real-eol-education-ctc9tt",
-      "draft-real-eol-education-1dqnvam",
-      "draft-real-cas-science-news-4uy5dj",
-      "draft-cluster-real-moe-cn-xofvmp",
-      "draft-real-mofcom-consumption-bzp4f1"
+      "draft-real-cas-science-news-1y8bsys",
+      "draft-cluster-real-chrm-mohrss-hjmvdl",
+      "draft-real-eol-education-4vw3bb",
+      "draft-real-eol-education-bzdgqw",
+      "draft-real-eol-education-1e0ngzl"
     ],
     "carriedCardIds": []
   }

@@ -42,7 +42,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-20T07:46:16.806Z",
+            "fetchedAt": "2026-12-20T08:26:13.315Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -88,7 +88,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-20T07:46:16.806Z",
+            "fetchedAt": "2026-12-20T08:26:13.315Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           },
@@ -100,7 +100,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-20T07:46:16.806Z",
+            "fetchedAt": "2026-12-20T08:26:13.315Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -144,7 +144,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-20T07:46:16.806Z",
+            "fetchedAt": "2026-12-20T08:26:13.315Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -188,7 +188,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-20T07:46:16.806Z",
+            "fetchedAt": "2026-12-20T08:26:13.315Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -232,7 +232,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-20T07:46:16.806Z",
+            "fetchedAt": "2026-12-20T08:26:13.315Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -276,7 +276,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-20T07:46:16.806Z",
+            "fetchedAt": "2026-12-20T08:26:13.315Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -333,7 +333,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-20T07:46:16.806Z",
+            "fetchedAt": "2026-12-20T08:26:13.315Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -355,110 +355,67 @@
         "generatedAt": "2026-12-20T02:00:00.000Z"
       },
       {
-        "id": "draft-real-xinhua-world-iexkqe",
-        "title": "俄军总参谋长：北约正加强在北极的军事存在",
-        "oneLine": "政策变化：俄罗斯武装力量总参谋长格拉西莫夫18日在莫斯科表示，北约正在加强其在北极地区的军事存在。",
+        "id": "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E5%B9%BF%E5%B7%9E-1jd5fko",
+        "title": "广州各区寒冷橙色预警均已生效 12月21日晨北部最低气温1℃～3℃",
+        "oneLine": "最新进展：广州各区寒冷橙色预警均已生效 12月21日晨北部最低气温1℃～3℃。",
         "importance": "B",
-        "credibility": "主流媒体",
+        "credibility": "待确认",
         "tags": [
           "B",
           "mustKnow",
+          "risk",
           "industry",
-          "world",
-          "policy"
+          "local",
+          "policy",
+          "china"
         ],
         "industries": [
+          "localLife",
           "generalPublic",
-          "financeInvestment",
-          "operationsGrowth",
-          "contentCreator"
+          "operationsGrowth"
         ],
-        "section": "front",
+        "section": "risk",
         "body": {
-          "background": "格拉西莫夫当天举行吹风会，向外国驻俄武官通报情况。他表示，北约成员国每年向北极地区派出战略侦察机和巡逻机约300架次，并在该地区举行多达20场大型演习，演练联军在低温条件下的部署和实战运用。格拉西莫夫还表示，国际军控形势日益复杂，《新削减战略武器条约》已到期，就新的军控协议恢复谈判的前景并不乐观。",
-          "keyProgress": "俄军总参谋长：北约正加强在北极的军事存在。俄军总参谋长：北约正加强在北极的军事存在",
-          "whyItMatters": "“俄军总参谋长：北约正加强在北极的军事存在”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
-          "userRelevance": "即使你不在事发地区，“俄军总参谋长：北约正加强在北极的军事存在”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
-          "whatToWatch": "接下来要看“俄军总参谋长：北约正加强在北极的军事存在”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+          "background": "受冷空气影响， 12月19日 广东大部气温持续下降，17时气温和前天相比的下降幅度：韶关大部、清远大部、河源东部、珠三角北部、粤东沿海市县下降了3℃～5℃，茂名南部、雷州半岛南部下降了7℃～10℃，其余大部分地区下降了5℃～7℃。12月20日受冷空气影响，广州有小到中雨，气温明显下降，风力加大到7～9级。12月19日 广州各区寒冷橙色预警信号均已生效，五山观测站全天气温都在10℃上下徘徊。",
+          "keyProgress": "五山观测站录得 12月19日 最高气温10.6℃，比前天下降了5.1℃；17时气温9.4℃，比前天17时下降了5.3℃。气象台预计，12月20日—21日强冷空气主体进一步南下影响广东，各地最低气温还将继续下降，大部分市县过程最低气温出现在12月21日早晨。12月25日—28日先后有两股冷空气补充影响，气温再次下降。",
+          "whyItMatters": "“广州各区寒冷橙色预警均已生效 12月21日晨北部最低气温1℃～3℃”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
+          "userRelevance": "对于“广州各区寒冷橙色预警均已生效 12月21日晨北部最低气温1℃～3℃”，如果你居住、出行或有家人在广州，应及时查看当地预警和交通变化；不在相关地区时，通常无需改变日常安排。",
+          "whatToWatch": "接下来要看“广州各区寒冷橙色预警均已生效 12月21日晨北部最低气温1℃～3℃”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
         },
         "sourceLinks": [
           {
-            "title": "新华网国际",
-            "url": "https://www.news.cn/world/20261219/e0674456a7a349ad8e69f37e582486e5/c.html",
-            "sourceId": "xinhua-world",
-            "publishedAt": "2026-12-19T00:00:00+08:00",
+            "title": "广东·广州本地公开信息",
+            "url": "https://www.gz.gov.cn/zt/fxbxaqdx/gg/content/post_11161672.html",
+            "sourceId": "city-news-rss:%E4%B8%AD%E5%9B%BD-%E5%B9%BF%E5%B7%9E",
+            "publishedAt": "2026-12-20T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-20T07:46:16.806Z",
+            "fetchedAt": "2026-12-20T08:28:34.679Z",
             "sourceMethod": "web",
-            "verificationStatus": "confirmed"
-          }
-        ],
-        "images": [],
-        "generatedAt": "2026-12-20T02:00:00.000Z"
-      },
-      {
-        "id": "draft-real-xinhua-world-18laykl",
-        "title": "大国元首外交，跨山越海再谱新篇",
-        "oneLine": "最新进展：大国元首外交，跨山越海再谱新篇。",
-        "importance": "B",
-        "credibility": "主流媒体",
-        "tags": [
-          "B",
-          "mustKnow",
-          "industry",
-          "world",
-          "policy"
-        ],
-        "industries": [
-          "generalPublic",
-          "financeInvestment",
-          "operationsGrowth",
-          "contentCreator"
-        ],
-        "section": "front",
-        "body": {
-          "background": "“我希望请习主席来开场，他深受大家尊敬，尤其是我。时值岁末，二十国集团领导人第二十一次峰会在美国海滨城市迈阿密举行。世界经济复苏乏力、国际形势动荡变革之际，人们期盼负责任大国为世界发展繁荣注入稳定而持久的力量。",
-          "keyProgress": "围绕创新议题，以三个“始终有利于”标定人工智能发展前进方向…… 习近平主席在峰会上发表的系列重要讲话，围绕“促进经济增长和繁荣”主题阐释中国理念、贡献中国方案，赢得国际社会高度认同和普遍欢迎。2026年，习近平主席先后赴吉尔吉斯斯坦出席上海合作组织成员国元首理事会会议，赴印度出席金砖国家领导人会晤，在深圳主持亚太经合组织领导人非正式会议，赴迈阿密出席二十国集团领导人峰会，在一个个重大多边场合就推动平等有序的世界多极化、加强全球南方团结合作、促进共同发展繁荣等提出一系列中国主张，激荡起广泛共鸣和持久回响。” 继5月北京、9月华盛顿、11月深圳三次会晤后，两国元首在迈阿密实现年内第四次面对面会晤，共同为推动中美关系行稳致远领航掌舵，为两国关系“历史性、标志性的一年”收官。大国之间如何增进沟通、管控分歧、推动合作，既考验大国智慧，也关乎全球战略稳定。",
-          "whyItMatters": "“大国元首外交，跨山越海再谱新篇”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
-          "userRelevance": "即使你不在事发地区，“大国元首外交，跨山越海再谱新篇”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
-          "whatToWatch": "接下来要看“大国元首外交，跨山越海再谱新篇”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
-        },
-        "sourceLinks": [
-          {
-            "title": "新华网国际",
-            "url": "https://www.news.cn/world/20261219/c2c946e69ae5401f96e9303cea5d9b04/c.html",
-            "sourceId": "xinhua-world",
-            "publishedAt": "2026-12-19T00:00:00+08:00",
-            "language": "zh",
-            "originalLanguage": "zh",
-            "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-20T07:46:16.806Z",
-            "sourceMethod": "web",
-            "verificationStatus": "confirmed"
+            "verificationStatus": "pending"
           }
         ],
         "images": [
           {
-            "url": "https://img-xhpfm.xinhuaxmt.com/News/202612/b83fe048c8f84ca8b3a337b86618ece2.jpg?x-oss-process=image/resize,w_1000/auto-orient,1/quality,Q_80",
-            "sourceUrl": "https://www.news.cn/world/20261219/c2c946e69ae5401f96e9303cea5d9b04/c.html"
+            "url": "https://www.gz.gov.cn/global/ewm_mobile.jpg",
+            "sourceUrl": "https://www.gz.gov.cn/zt/fxbxaqdx/gg/content/post_11161672.html"
           },
           {
-            "url": "https://img-xhpfm.xinhuaxmt.com/News/202612/45bbc4ccad1947d9ac363208bc3fcf06.jpg?x-oss-process=image/resize,w_1000/auto-orient,1/quality,Q_80",
-            "sourceUrl": "https://www.news.cn/world/20261219/c2c946e69ae5401f96e9303cea5d9b04/c.html"
+            "url": "https://www.gz.gov.cn/global/ewm_wx.jpg",
+            "sourceUrl": "https://www.gz.gov.cn/zt/fxbxaqdx/gg/content/post_11161672.html"
           },
           {
-            "url": "https://img-xhpfm.xinhuaxmt.com/News/202612/462bbcf6873c4b35b297a6eb44fdbc53.jpg?x-oss-process=image/resize,w_1000/auto-orient,1/quality,Q_80",
-            "sourceUrl": "https://www.news.cn/world/20261219/c2c946e69ae5401f96e9303cea5d9b04/c.html"
+            "url": "https://www.gz.gov.cn/global/wzsyx.png",
+            "sourceUrl": "https://www.gz.gov.cn/zt/fxbxaqdx/gg/content/post_11161672.html"
           },
           {
-            "url": "https://img-xhpfm.xinhuaxmt.com/News/202612/d9eff7fbfbcf4ed18992f062cc3fd3f8.jpg?x-oss-process=image/resize,w_1000/auto-orient,1/quality,Q_80",
-            "sourceUrl": "https://www.news.cn/world/20261219/c2c946e69ae5401f96e9303cea5d9b04/c.html"
+            "url": "https://www.gz.gov.cn/global/27f6f788a35c4661a43aa7ce1ae91e7f.png",
+            "sourceUrl": "https://www.gz.gov.cn/zt/fxbxaqdx/gg/content/post_11161672.html"
           },
           {
-            "url": "https://img-xhpfm.xinhuaxmt.com/News/202612/ec7ea6b9cca24195a77e59009506b8b5.jpg?x-oss-process=image/resize,w_1000/auto-orient,1/quality,Q_80",
-            "sourceUrl": "https://www.news.cn/world/20261219/c2c946e69ae5401f96e9303cea5d9b04/c.html"
+            "url": "https://www.gz.gov.cn/global/easy_shb_gzh.jpg",
+            "sourceUrl": "https://www.gz.gov.cn/zt/fxbxaqdx/gg/content/post_11161672.html"
           }
         ],
         "generatedAt": "2026-12-20T02:00:00.000Z"
@@ -499,17 +456,357 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-20T07:46:15.194Z",
+            "fetchedAt": "2026-12-20T08:26:12.592Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
         ],
         "images": [],
         "generatedAt": "2026-12-20T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-1bf87ao",
+        "title": "载体拓宽，深化实践育人与网络育人",
+        "oneLine": "政策变化：拓展实践育人和网络育人空间和阵地，是新形势下做好高校思想政治工作的必然要求。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "admin | 退出 用户中心 0 日前，全国高校思想政治工作会议在京召开。当前，世界正经历百年未有之大变局，意识形态领域斗争复杂尖锐，青年学生的思想观念、价值取向、行为方式发生深刻变化。习近平总书记强调，要“拓展实践育人和网络育人空间和阵地”。",
+          "keyProgress": "思想政治工作是学校各项工作的生命线，总书记的重要指示高瞻远瞩、内涵丰富，为高质量实施新时代立德树人工程指明了方向。一体推进党的创新理论主课堂、实践育人大课堂、网络育人新课堂建设，有助于持续拓宽育人载体，进一步完善全员全过程全方位育人体系。要将实践育人融入人才培养体系，合理增加实践教学比重，明确目标要求和考核标准，把国情调研、志愿服务、专业实习等纳入育人环节，形成课上与课下衔接、校内与校外联动的实践育人链条。要推动思想政治工作与信息技术深度融合，依托校园新媒体平台、在线教育资源和网络文化阵地，建强高校网络思政载体矩阵，打造一批学生愿意看、看得懂、信得过的网络思想政治教育特色品牌。",
+          "whyItMatters": "“载体拓宽，深化实践育人与网络育人”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“载体拓宽，深化实践育人与网络育人”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“载体拓宽，深化实践育人与网络育人”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261220_2111555580.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-20T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-20T08:26:19.775Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261220_2111555580.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261220_2111555580.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261220_2111555580.html"
+          }
+        ],
+        "generatedAt": "2026-12-20T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-xs03cs",
+        "title": "体育1小时，不能只“游戏”没“体育”",
+        "oneLine": "政策变化：《3—6岁儿童学习与发展指南》要求每天体育活动时间不少于1小时。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "身体机能提升离不开“刺激—反应—适应”，这一规律同样适用于3—6岁幼儿。开展体育活动，不能只看幼儿“喜不喜欢”，更要关注身体“需要什么”。admin | 退出 用户中心 0 一名幼儿说：“我不想走平衡木。",
+          "keyProgress": "第一张是“开心就好”，体育活动设计简单，缺乏动作发展目标，幼儿高兴，教师轻松，身体锻炼退居次要位置。第三张是“自主为上”，教师将“尊重幼儿自主性”误读为“放弃专业责任”，忽视基础动作发展，不敢指导示范，不愿组织练习。幼儿园体育首先得是体育，以身体运动促进幼儿身心成长，能否奏效取决于运动负荷是否适宜、动作发展是否科学、教师指导是否有效。《学龄前儿童（3～6岁）运动指南》明确，幼儿每天中等及以上强度身体活动不少于60分钟。",
+          "whyItMatters": "“体育1小时，不能只游戏没体育”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“体育1小时，不能只游戏没体育”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“体育1小时，不能只游戏没体育”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261220_2111555586.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-20T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-20T08:26:19.775Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261220_2111555586.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261220_2111555586.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261220_2111555586.html"
+          }
+        ],
+        "generatedAt": "2026-12-20T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-1h1hddy",
+        "title": "负责任地放手 有边界地探索",
+        "oneLine": "最新进展：负责任地放手 有边界地探索。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "学前周刊今起推出“我们如何做评估”系列报道，分享幼儿园落实《评估指南》的新突破、新亮点，以供借鉴。户外游戏进行了40多分钟，孩子们玩跳台游戏，跳得越来越高。陶老师满心焦灼：别跳了，摔了怎么跟家长交代？",
+          "keyProgress": "《幼儿园保育教育质量评估指南》倡导自主游戏，但磕碰隐患让教师心存顾虑。卡住教师放手的，究竟是“怕出事”还是“怕担责”？我们以这一痛点为起点，探索“会自护”课程，把教师的担忧转化为以评促建的切入点。从“评看护”到“评自护” 经过深入分析，我们发现，教师心存顾虑，根源在于安全定位的偏差——把安全视作“教师看护幼儿不出事”的结果性指标，而非“幼儿学习自我保护”的过程性发展。",
+          "whyItMatters": "“负责任地放手 有边界地探索”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“负责任地放手 有边界地探索”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“负责任地放手 有边界地探索”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261220_2111555583.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-20T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-20T08:26:19.775Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261220_2111555583.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261220_2111555583.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261220_2111555583.html"
+          }
+        ],
+        "generatedAt": "2026-12-20T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-19snrn8",
+        "title": "保教不分家，处处皆教育",
+        "oneLine": "最新进展：保教不分家，处处皆教育。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "但我时常琢磨，这种看似高效的“包办”，是否无形中剥夺了孩子们摸爬滚打、自主学习的机会？保教结合不是一句口号，而是“保”中有“教”、“教”中有“保”的行动融合。只有打通生活与教育，点滴日常才能转化为孩子们实实在在的成长。",
+          "keyProgress": "以“情绪托举”促“认知发展” 教中有保并非生硬加入生活环节，而是教师在追求教学目标的同时，敏锐捕捉现场“意外”，将其转化为关注孩子身心健康的契机。最好的“教”有时恰恰是教师暂停时的“不教”——先“保”住孩子探索世界的好奇心与安全感。在传统认知中，嘉阳的行为是“扰乱秩序”的负面事件，教师干预是为了“恢复教学”。破“身份界限”创“共育情境” 保教结合绝不是保育员只管吃喝拉撒、教师只管组织教育活动，而是在同一现场打破身份界限。",
+          "whyItMatters": "“保教不分家，处处皆教育”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“保教不分家，处处皆教育”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“保教不分家，处处皆教育”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261220_2111555584.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-20T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-20T08:26:19.775Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261220_2111555584.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261220_2111555584.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261220_2111555584.html"
+          }
+        ],
+        "generatedAt": "2026-12-20T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-1ooxdj4",
+        "title": "老师讲了学生不懂，怎么办",
+        "oneLine": "最新进展：老师讲了学生不懂，怎么办。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "于是，学生慢慢地接受了这个标签，在这个过程中，会带来行为、情绪的变化。而我们接下来的讨论，不妨把目光从“教师怎么做”转移到“学生怎么感受”上。面对教师A时，尽管教师A对学生甲没做任何动作，但这种无视，或者说教师看学生甲时的眼光，会让学生感受到教师的失望或漠然，会有灰心的心理感受。",
+          "keyProgress": "作者供图 这些年常进课堂，我越来越觉得，教师教学的困难大致有两个：学生不听，怎么办？我选取一个校园中的小切片，讨论它，是为了改善教学——教学一改善，学生的学习现状和教师的职业幸福感都会跟着改善。教师可能会想：“算了算了，随他吧，反正长大了会做的。”为了让学生听懂，教师有时候会换一种说法，叫“破十法”或者其他法。",
+          "whyItMatters": "“老师讲了学生不懂，怎么办”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“老师讲了学生不懂，怎么办”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“老师讲了学生不懂，怎么办”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261220_2111555587.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-20T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-20T08:26:19.775Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/W020261220251384434843.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261220_2111555587.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261220_2111555587.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261220_2111555587.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261220_2111555587.html"
+          }
+        ],
+        "generatedAt": "2026-12-20T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-1xbe8o6",
+        "title": "油气藏诊断软件实现工业化应用",
+        "oneLine": "政策变化：针对行业痛点问题，合肥工业大学数学学院应用数学研究所创新提出“理论—模型—软件”三位一体研发模式：基于流动机理建立高精度数学模型，通过自研软件实现方程求解与参数反演，再以现场数据持续优化模型，形成“诊断—决策—验证”的完整技术闭环。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "admin | 退出 用户中心 0 本报讯（记者 方梦宇）记者近日从合肥工业大学获悉，该校团队经过20余年攻关，成功研发具有完全自主知识产权的系列数值试井软件体系——油气藏智能数值诊断软件平台，实现了油气藏诊断工业软件技术全面国产化替代，并在中石油、中石化、中海油实现工业化应用。据了解，油气藏诊断工业软件技术难度极高，长期以来，复杂油藏表征与建模、以高精度仿真模拟为核心的数值试井技术、复杂情形下的油气水流动数学模型等关键核心技术均受制于其他国家。系列应用表明，该技术不仅提升了单井治理效率与水平，更从全局层面大幅降低了非常规油气开发风险，有效提高了采收率，经济效益与社会效益显著。",
+          "keyProgress": "该套系列软件实现了三大技术突破：一是首创化学驱油藏数值诊断技术，首次实现化学驱油田千米地下化学剂分布的精准模拟，解决了化学驱诊断的世界性难题；二是突破致密油气和页岩气诊断关键技术，破解了“压力导数上翘”这一数十年学术争议，为低渗油气藏开发奠定理论基础；三是首创数值停泵压裂效果评价技术，成功诊断某海上致密气区块开发难题。系列技术为大庆油田稳产提供了技术支撑，为中石油、中石化、中海油高质量开发保驾护航，潜在经济价值有望达千亿元。",
+          "whyItMatters": "“油气藏诊断软件实现工业化应用”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“油气藏诊断软件实现工业化应用”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“油气藏诊断软件实现工业化应用”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261219_2111555434.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-19T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-20T08:26:19.775Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261219_2111555434.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261219_2111555434.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261219_2111555434.html"
+          }
+        ],
+        "generatedAt": "2026-12-20T02:00:00.000Z"
       }
     ],
-    "estimatedReadMinutes": 14,
-    "pageCount": 2,
+    "estimatedReadMinutes": 21,
+    "pageCount": 3,
     "topCardId": "draft-real-xinhua-world-1fr1zrs",
     "generatedAt": "2026-12-20T02:00:00.000Z",
     "pushSlots": [
@@ -531,9 +828,14 @@
       "draft-real-xinhua-world-my93md",
       "draft-real-xinhua-world-1gw5cyh",
       "draft-real-xinhua-world-1wsyjy3",
-      "draft-real-xinhua-world-iexkqe",
-      "draft-real-xinhua-world-18laykl",
-      "draft-real-mem-cn-e3otql"
+      "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E5%B9%BF%E5%B7%9E-1jd5fko",
+      "draft-real-mem-cn-e3otql",
+      "draft-real-jyb-education-1bf87ao",
+      "draft-real-jyb-education-xs03cs",
+      "draft-real-jyb-education-1h1hddy",
+      "draft-real-jyb-education-19snrn8",
+      "draft-real-jyb-education-1ooxdj4",
+      "draft-real-jyb-education-1xbe8o6"
     ],
     "carriedCardIds": []
   }

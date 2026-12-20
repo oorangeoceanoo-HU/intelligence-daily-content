@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T08:12:52.321Z",
+  "status": "blocked",
+  "reviewMode": "generated",
+  "candidateSha256": "6e114c021a747ae663446129694c8ed71544b0d8097840aac26c6e7bee73f5be",
+  "counts": {
+    "cards": 10,
+    "pages": 2,
+    "rawItems": 133,
+    "freshCandidates": 55,
+    "publishableCards": 5,
+    "reviewableCards": 5,
+    "rejectedCards": 45,
+    "blockers": 1,
+    "warnings": 8
+  },
+  "findings": [
+    {
+      "level": "warning",
+      "code": "compact-issue",
+      "message": "当天只有 10 条合格内容，将按原有日报结构发布精简版；系统不会用旧闻或其他行业内容凑数。"
+    },
+    {
+      "level": "warning",
+      "code": "translation-failures",
+      "message": "有 120 条英文或多语言候选没有完成中文化，当前翻译通道为 openai-compatible；这些候选已从最终日报排除。"
+    },
+    {
+      "level": "blocker",
+      "code": "source-concentration",
+      "message": "xinhua-world 占 9/10 条，单一来源超过一半，不能视为覆盖充分。"
+    },
+    {
+      "level": "warning",
+      "code": "source-fetch-failures",
+      "message": "有 7 个来源抓取失败，需要确认是否影响当天覆盖面。"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文信息量有限，需要确认是否足以支持卡片结论。",
+      "cardId": "draft-real-xinhua-world-1fr1zrs",
+      "cardTitle": "苏林：永远铭记中国对越南抗法战争的宝贵支持"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "官方或主流媒体正文较短，但来源和事实可追溯，需要人工确认是否保留。",
+      "cardId": "draft-real-xinhua-world-lb0xxg",
+      "cardTitle": "乌方称袭击俄罗斯南部一处炼油厂"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "官方或主流媒体正文较短，但来源和事实可追溯，需要人工确认是否保留。",
+      "cardId": "draft-real-xinhua-world-1wsyjy3",
+      "cardTitle": "莫斯科市中心一餐厅火灾致9人受伤"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "官方或主流媒体正文较短，但来源和事实可追溯，需要人工确认是否保留。",
+      "cardId": "draft-real-xinhua-world-iexkqe",
+      "cardTitle": "俄军总参谋长：北约正加强在北极的军事存在"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "一句话导读偏短，可能没有讲清楚核心事实。",
+      "cardId": "draft-real-xinhua-world-18laykl",
+      "cardTitle": "大国元首外交，跨山越海再谱新篇"
+    }
+  ]
+}

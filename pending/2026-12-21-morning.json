@@ -1,0 +1,806 @@
+{
+  "schemaVersion": 2,
+  "publishedAt": "2026-12-21T02:00:00.000Z",
+  "issue": {
+    "id": "daily-public-2026-12-21",
+    "date": "2026-12-21",
+    "userId": "public",
+    "cards": [
+      {
+        "id": "draft-real-xinhua-world-1os0y3k",
+        "title": "塞尔维亚寻求国际专家协助调查军工厂爆炸事故",
+        "oneLine": "风险提醒：塞尔维亚国家安全委员会19日召开会议，决定应检方请求，寻求国际专家协助调查“第一火花”军工厂爆炸事故。",
+        "importance": "S",
+        "credibility": "主流媒体",
+        "tags": [
+          "S",
+          "mustKnow",
+          "risk",
+          "industry",
+          "world",
+          "policy",
+          "disaster"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "risk",
+        "body": {
+          "background": "位于贝尔格莱德西南郊巴里奇地区的“第一火花”军工厂12日凌晨发生爆炸。塞尔维亚官方公布的最新数据显示，爆炸造成16人丧生，超过1700人受伤。同时，塞尔维亚打击有组织犯罪检察院持续开展取证工作，查扣服务器、电脑和手机，并对相关人员进行问询。",
+          "keyProgress": "丘皮奇介绍，军工厂厂区内部勘查工作17日启动。代行总统职权的塞尔维亚国民议会议长阿莱克桑达尔·丘皮奇会后对媒体表示，塞方已收到多项国际协助提议，“将交由主管检察机关自主决定所需协助的形式和进度，我相信这一决定有助于提升调查结果的公信力。欧盟委员会主席冯德莱恩17日访问塞尔维亚时宣布，欧盟将调动6000万欧元资金，帮助塞尔维亚开展该军工厂爆炸事故的灾后恢复工作，包括清理受灾区域、重建受损基础设施以及帮扶受灾家庭。此外，欧盟还通过欧盟民事保护机制向塞派遣了近80名欧洲专家，协助评估事故现场状况及其对环境和公共卫生的影响。",
+          "whyItMatters": "“塞尔维亚寻求国际专家协助调查军工厂爆炸事故”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
+          "userRelevance": "对于“塞尔维亚寻求国际专家协助调查军工厂爆炸事故”，如果你近期计划前往事发地区或与当地有工作、家人联系，需要留意后续预警；没有直接联系时，可把它作为区域风险背景了解。",
+          "whatToWatch": "接下来要看“塞尔维亚寻求国际专家协助调查军工厂爆炸事故”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261220/1e113744e6174abda74410889be38802/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-20T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-21T08:36:53.495Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-21T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-orjmsf",
+        "title": "紧张关系缓解？伊拉克中央政府与库区达成妥协",
+        "oneLine": "政策变化：扎伊迪11月24日下令，要求中央政府把库区控制的油气田和边境口岸“管起来”。",
+        "importance": "A",
+        "credibility": "主流媒体",
+        "tags": [
+          "A",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "库区总理马斯鲁尔·巴尔扎尼当天回应说，不接受中央政府的做法。伊拉克最高法院11月25日裁定，中央政府有权在所有边境沿线部署部队，包括库区管辖范围内的边境。美国称“真主旅”受伊朗支持、长期走私石油，并将其列为恐怖组织。",
+          "keyProgress": "他同样以打击石油走私为由，要求什叶派武装组织“真主旅”从首都巴格达以南的朱尔夫塞赫尔地区撤出。伊拉克政府最初要求“真主旅”11月撤离朱尔夫塞赫尔地区，后将政府军全面接管当地安全事务的最后期限推迟至12月15日。伊拉克总理办公室20日发表声明说，总理阿里·扎伊迪当天会见库尔德官员，双方就如何管理库尔德自治区（库区）辖区内的边境口岸达成一致。双方将成立一个直接听令于总理的联合指挥协调中心，共同管理与邻国接壤的北部口岸。",
+          "whyItMatters": "“紧张关系缓解？伊拉克中央政府与库区达成妥协”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在事发地区，“紧张关系缓解？伊拉克中央政府与库区达成妥协”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“紧张关系缓解？伊拉克中央政府与库区达成妥协”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261221/555fdd2171f64a779bfd1303585f6366/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-21T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-21T08:36:53.495Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.news.cn/world/20261221/555fdd2171f64a779bfd1303585f6366/20261221555fdd2171f64a779bfd1303585f6366_027a2d0fcc9b4b52bbcefe36adf73ffc.JPG",
+            "sourceUrl": "https://www.news.cn/world/20261221/555fdd2171f64a779bfd1303585f6366/c.html"
+          }
+        ],
+        "generatedAt": "2026-12-21T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-2a9xh9",
+        "title": "马来西亚国民阵线宣布不再支持团结政府",
+        "oneLine": "政策变化：马来西亚国民阵线（国阵）21日发表声明，宣布不再支持现任团结政府，所有来自国阵的部长和副部长决定辞职。",
+        "importance": "A",
+        "credibility": "主流媒体",
+        "tags": [
+          "A",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "扎希德说，巫统一名高层领导人日前接到总理安瓦尔的电话，安瓦尔称将建议国家元首任命其为新副总理，以取代扎希德。马来西亚第一副总理、国阵主席兼马来民族统一机构（巫统）主席扎希德在声明中宣布了上述决定。总理的这一行为极不负责，明显违反团结政府组建时所达成的相关协议。",
+          "keyProgress": "根据协议，内阁职位的任命必须获得各自政党最高领导层的同意。目前，马来西亚团结政府尚未对此作出回应。马来西亚团结政府于2022年11月组建，由安瓦尔领导的希望联盟与国阵、沙捞越政党联盟等政治力量共同组成。根据马来西亚宪法，总理由国家元首任命。",
+          "whyItMatters": "“马来西亚国民阵线宣布不再支持团结政府”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在事发地区，“马来西亚国民阵线宣布不再支持团结政府”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“马来西亚国民阵线宣布不再支持团结政府”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261221/a94d288fa77c4036965ff03ea2f85d3e/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-21T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-21T08:36:53.495Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-21T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-1drt1xv",
+        "title": "黎首都大规模集会抗议政府措施并要求驱逐美驻黎大使",
+        "oneLine": "最新进展：黎首都大规模集会抗议政府措施并要求驱逐美驻黎大使。",
+        "importance": "A",
+        "credibility": "主流媒体",
+        "tags": [
+          "A",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "当地时间20日，数万名黎巴嫩真主党支持者在黎首都贝鲁特市中心举行大规模集会，抗议黎政府近期针对该组织采取的一系列措施，包括将一起涉及真主党的爆炸物运输案移交司法委员会审理。黎总统府新闻办公室当天发表声明，强调总统决策始终以宪法和国家利益为依据，否认受到外部势力指使。12月20日，黎巴嫩真主党支持者在黎巴嫩首都贝鲁特举行大规模集会抗议。",
+          "keyProgress": "卡西姆称，黎政府将一起涉及真主党的爆炸物运输案移交司法委员会是在执行外部指令，警告目前政策若持续下去，将使黎巴嫩陷入混乱。声明表示，黎总统正通过外交努力推动以军停止袭击并撤出黎领土，促成被扣押人员获释、流离失所民众返乡以及战后重建。集会期间，真主党领导人还呼吁驱逐美国驻黎大使。据黎巴嫩国家通讯社当天报道，黎真主党领导人卡西姆在集会上表示，该党将持续动员，抵御“大以色列”计划对黎巴嫩的威胁，保持抵抗力量的存在，促使黎政府改变对真主党的政策。",
+          "whyItMatters": "“黎首都大规模集会抗议政府措施并要求驱逐美驻黎大使”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在事发地区，“黎首都大规模集会抗议政府措施并要求驱逐美驻黎大使”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“黎首都大规模集会抗议政府措施并要求驱逐美驻黎大使”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261221/c268936bea8f4e5b82e65266bd81bd8b/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-21T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-21T08:36:53.495Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.news.cn/world/20261221/c268936bea8f4e5b82e65266bd81bd8b/FdYci2bFBJSkXwzY.jpg",
+            "sourceUrl": "https://www.news.cn/world/20261221/c268936bea8f4e5b82e65266bd81bd8b/c.html"
+          },
+          {
+            "url": "https://www.news.cn/world/20261221/c268936bea8f4e5b82e65266bd81bd8b/w13b2ZkkdpiiKttq.jpeg",
+            "sourceUrl": "https://www.news.cn/world/20261221/c268936bea8f4e5b82e65266bd81bd8b/c.html"
+          },
+          {
+            "url": "https://www.news.cn/world/20261221/c268936bea8f4e5b82e65266bd81bd8b/Y6PANLVfKKszEveQ.jpeg",
+            "sourceUrl": "https://www.news.cn/world/20261221/c268936bea8f4e5b82e65266bd81bd8b/c.html"
+          }
+        ],
+        "generatedAt": "2026-12-21T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-nz7ucb",
+        "title": "外交部谈日本决定大幅提升防卫费：国际社会应高度警惕",
+        "oneLine": "政策变化：外交部发言人郭嘉昆21日在例行记者会上表示，日本防卫费已经连续14年增长，日本政府修订“安保三文件”，进一步将防卫费增幅提至战后最高水平。",
+        "importance": "A",
+        "credibility": "主流媒体",
+        "tags": [
+          "A",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "日本不断强化进攻性军事力量，严重背离日方承诺的“专守防卫”原则，严重违背日方应遵守的国际义务，严重挑战战后国际秩序，威胁地区和平稳定。“我们注意到此举已经引发日本国内的广泛担忧和周边邻国的强烈警惕。日本现政权在强军扩武的道路上越走越远，究竟要把国家引向何方，值得日本各界深思。",
+          "keyProgress": "这条信息的核心变化围绕“外交部谈日本决定大幅提升防卫费：国际社会应高度警惕”展开，后续需要重点确认影响范围、执行节点和是否出现更多来源确认。",
+          "whyItMatters": "“外交部谈日本决定大幅提升防卫费：国际社会应高度警惕”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在日本，“外交部谈日本决定大幅提升防卫费：国际社会应高度警惕”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“外交部谈日本决定大幅提升防卫费：国际社会应高度警惕”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261221/6fc27aa27679432a8696a7d8329a50c8/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-21T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-21T08:36:53.495Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-21T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-mem-cn-14aq2nu",
+        "title": "财政部、应急管理部下达36.6亿元中央冬春临时生活困难救助资金 全力保障受灾群众安全温暖过冬",
+        "oneLine": "风险提醒：为加强受灾群众基本生活保障，确保受灾群众安全温暖过冬，财政部、应急管理部积极组织开展全国受灾群众冬春救助工作，近日，下达 36.6亿元中央冬春临时生活困难救助资金，重点向受灾严重、高寒寒冷等地区倾斜，受惠人数达2152万，切实解决受灾群众基本生活困难，保障受灾群众温暖过冬。",
+        "importance": "A",
+        "credibility": "官方来源",
+        "tags": [
+          "A",
+          "risk",
+          "industry",
+          "disaster",
+          "publicSafety",
+          "china"
+        ],
+        "industries": [
+          "generalPublic",
+          "localLife",
+          "operationsGrowth"
+        ],
+        "section": "risk",
+        "body": {
+          "background": "财政部、应急管理部要求地方有关部门充分认识做好冬春救助工作的重要意义，科学制定救助方案，细化完善分类分档救助标准，落实落细工作举措，强化资金监管，确保资金及时发放到位。",
+          "keyProgress": "财政部、应急管理部下达36.6亿元中央冬春临时生活困难救助资金 全力保障受灾群众安全温暖过冬。财政部、应急管理部下达36.6亿元中央冬春临时生活困难救助资金 全力保障受灾群众安全温暖过冬",
+          "whyItMatters": "“财政部、应急管理部下达36.6亿元中央冬春临时生活困难救助资金 全力保障受灾群众安全温暖过冬”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
+          "userRelevance": "对于“财政部、应急管理部下达36.6亿元中央冬春临时生活困难救助资金 全力保障受灾群众安全温暖过冬”，如果你所在地区出现同类预警，应优先确认当地通知、交通变化和避险要求；其他地区通常无需因此改变日常安排。",
+          "whatToWatch": "接下来要看“财政部、应急管理部下达36.6亿元中央冬春临时生活困难救助资金 全力保障受灾群众安全温暖过冬”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
+        },
+        "sourceLinks": [
+          {
+            "title": "应急管理部",
+            "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261221_743321.shtml",
+            "sourceId": "mem-cn",
+            "publishedAt": "2026-12-21T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-21T08:36:50.680Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-21T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-10vxpaw",
+        "title": "新版《上海市出租汽车条例》实施 宣管并举刚柔并济 运力整体充足 总量动态调控 2026-12-21 今日上海",
+        "oneLine": "最新进展：新版《上海市出租汽车条例》实施 宣管并举刚柔并济 运力整体充足 总量动态调控 2026-12-21 今日上海。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "local",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "localLife",
+          "generalPublic",
+          "operationsGrowth"
+        ],
+        "section": "local",
+        "body": {
+          "background": "针对平台未按规定报送数据、无证开展网约车平台经营等情形，同样设置严厉惩戒条款。恶劣天气下，包括春运等特殊时段，局部地区出现运力紧张的情况，需要企业根据交通指挥做好运力保障。对于《条例》，这几天出租车和网约车司机已有切身感受。",
+          "keyProgress": "昨天，新修订的《上海市出租汽车条例》（以下简称《条例》）正式施行，标志着上海对传统巡游出租车和新兴的网约出租车开启一体化法治化管理。新规落地首日，上海同步铺开全方位普法宣贯，启动路面专项执法行动，坚持宣管并举、刚柔并济，推动新规条款落地见效，切实守护驾驶员与乘客双向合法权益，擦亮上海城市交通服务名片。王建军表示，清退不合规车辆与司机是从去年11月开始就严格执行的，并不是最近才开始，坚守合规经营一直是底线。昨天一早，虹桥枢纽内，普法宣传展台有序布设，宣传展板、政策条例悉数到位，工作人员向往来旅客解读新条例核心内容，普及理性维权渠道；",
+          "whyItMatters": "“新版上海市出租汽车条例实施 宣管并举刚柔并济 运力整体充足 总量动态调控 2026-12-2”可能改变个人办事、出行、公共服务或行业规则。提前确认适用范围和生效时间，可以减少信息滞后带来的判断偏差。",
+          "userRelevance": "作为中国居民，你需要留意“新版上海市出租汽车条例实施 宣管并举刚柔并济 运力整体充足 总量动态调控 2026-12-2”是否改变办事、出行或公共服务规则；如果你从事本地生活、运营增长，还应关注行业执行细则。",
+          "whatToWatch": "接下来要看“新版上海市出租汽车条例实施 宣管并举刚柔并济 运力整体充足 总量动态调控 2026-12-2”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "直辖市·上海本地公开信息",
+            "url": "https://www.shanghai.gov.cn/nw4411/20261221/0a35e6d11ca1476c87ef37e28d842582.html",
+            "sourceId": "city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7",
+            "publishedAt": "2026-12-21T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-21T08:39:04.449Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-21T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-tech-af0eku",
+        "title": "担忧AI安全 美主要科技企业接连出现员工离职",
+        "oneLine": "趋势信号：近一段时间以来，美国多家科技企业出现从事人工智能（AI）安全工作的员工接连离职的情况，其中不少人公开表达了对美国企业推动AI技术发展速度过快、安全保障措施难以跟上的担忧。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "industry",
+          "technology",
+          "ai",
+          "product"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch",
+          "aiProduct",
+          "aiTechnology",
+          "productManagement",
+          "operationsGrowth"
+        ],
+        "section": "ai",
+        "body": {
+          "background": "Anthropic公司一个安全团队的前负责人乔·本顿在不久前辞职后撰文表示，美国前沿AI企业在安全方面投入不足，相关企业应提高透明度，强化安全事件报告制度，并接受独立的安全评估。据美国阿克西奥斯新闻网站19日报道，今年6月以来，美国谷歌公司、开放人工智能研究中心（OpenAI）和Anthropic公司已有20多名从事AI安全和伦理相关工作的研究人员、工程师及管理人员离职。其中，10人在辞职时明确表达了对AI安全或治理问题的担忧，8人为从事独立的AI安全工作而离职。",
+          "keyProgress": "谷歌旗下“深层思维”公司AI模型内部运行机制研究团队的负责人尼尔·南达18日通过社交媒体宣布辞职。南达在英国《卫报》发文说，随着AI模型能力不断增强，模型越来越能够在不显露推理过程的情况下完成复杂任务，研究人员因此更难发现其潜在危险行为。南达估计，再过6至12个月，通过监测模型推理过程来保障安全的方法可能不再可靠。他呼吁各国政府介入，确保AI以安全的速度发展。",
+          "whyItMatters": "“担忧AI安全 美主要科技企业接连出现员工离职”能帮助你判断这项能力是否已经进入工程、产品或商业场景，并据此调整技术选型、产品规划、学习重点或职业判断。",
+          "userRelevance": "如果你从事技术研发、教育研究、AI 产品、AI 技术，可以重点判断“担忧AI安全 美主要科技企业接连出现员工离职”是否已经具备产品落地、技术选型或业务合作价值。",
+          "whatToWatch": "接下来要看“担忧AI安全 美主要科技企业接连出现员工离职”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网科技",
+            "url": "https://www.news.cn/tech/20261221/b41b37d4d98f4a61a13487f9733727b3/c.html",
+            "sourceId": "xinhua-tech",
+            "publishedAt": "2026-12-21T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-21T08:36:52.669Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-21T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-tech-jdhyg5",
+        "title": "探寻通用人工智能的能力边界",
+        "oneLine": "最新进展：探寻通用人工智能的能力边界。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "industry",
+          "technology",
+          "ai",
+          "product"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch",
+          "aiProduct",
+          "aiTechnology",
+          "productManagement",
+          "operationsGrowth"
+        ],
+        "section": "ai",
+        "body": {
+          "background": "看到雨后绚丽的霞光，我们会感受到色彩之美，也可能联想到往事；听到一段旋律，也会产生不同的感受，这就是人的主观体验。一旦周围环境发生变化，原先的计划不再适用，系统能否及时调整？",
+          "keyProgress": "近年来，人工智能的能力不断提升，不仅能回答问题、识别图像，还能自主规划并执行一些任务。一台机器人执行任务时，既要了解周围情况，也要评估自身的能力和局限。在研究中，我们把智能系统对自身状态、能力与局限进行建模，并依据任务执行过程中的反馈不断更新的活动，称为“自指建模”。对于一些规则明确、环境稳定的工作，现有的自动化技术就能胜任；",
+          "whyItMatters": "“探寻通用人工智能的能力边界”能帮助你判断这项能力是否已经进入工程、产品或商业场景，并据此调整技术选型、产品规划、学习重点或职业判断。",
+          "userRelevance": "如果你从事技术研发、教育研究、AI 产品、AI 技术，可以重点判断“探寻通用人工智能的能力边界”是否已经具备产品落地、技术选型或业务合作价值。",
+          "whatToWatch": "接下来要看“探寻通用人工智能的能力边界”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网科技",
+            "url": "https://www.news.cn/tech/20261221/00d13b51b5cc45b9b24ee431fc217a71/c.html",
+            "sourceId": "xinhua-tech",
+            "publishedAt": "2026-12-21T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-21T08:36:52.669Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-21T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-cas-science-news-3l9qo8",
+        "title": "综合孔径微波辐射计三阶量化信号处理与干扰检测研究获进展",
+        "oneLine": "趋势信号：综合孔径辐射计工作在受保护的被动频段，但地面无线业务的非法发射、带外泄漏仍会进入视场，少量污染样本即可在亮温中留下条纹或亮斑。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "industry",
+          "technology",
+          "education"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch",
+          "communicationsResearch"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "而三阶量化仅保留三态信息，波形被截断，统计特性改变，这些方法或无法计算，或性能明显下降，此前缺少针对三阶量化的专用检测方法。在外部强干扰（a）与弱干扰（b）不同情境下，剔除TPC标记受干扰样本前后的数据误差统计分布特性对比 基于三阶量化的实时重建毫米波亮温图像与观测场景照片对比近期，中国科学院国家空间科学中心团队提出尾部概率一致性（TPC）检测方法。",
+          "keyProgress": "团队进一步给出有限样本下该统计量均值与方差的解析表达，证明其近似无偏，并明确脉冲射频干扰在特定占空比下的检测盲区。L波段样机海洋校飞观测试验显示，剔除TPC标记样本后，亮温相对海面正向模型的偏差由59.65K降至0.57K，误差标准差由115.39K降至3.49K，正常状态误判率约0.27%。二者共同推动三阶量化信号处理技术体系向星上智能化处理发展，为低成本、规模化星载综合孔径辐射计及其在轨处理提供可行路径。该方法只需信号功率与三阶量化样本，无需恢复高精度采样，也不涉及峰度检测所需的高阶矩运算，可直接嵌入星上现有三阶量化相关处理流程。",
+          "whyItMatters": "“综合孔径微波辐射计三阶量化信号处理与干扰检测研究获进展”提供了一个具体的研究进展信号。它是否重要，要看实验指标、可复现性、开源材料和真实应用，而不能只看论文标题。",
+          "userRelevance": "如果你是博士生、通信研究人员或工程师，可以重点查看“综合孔径微波辐射计三阶量化信号处理与干扰检测研究获进展”的方法、实验条件和指标是否可复现；其他用户无需把单篇研究直接理解为成熟产品。",
+          "whatToWatch": "接下来要看“综合孔径微波辐射计三阶量化信号处理与干扰检测研究获进展”是否公开论文全文、代码或完整实验条件，以及是否得到独立复现和实际应用。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国科学院科研动态",
+            "url": "https://www.cas.cn/syky/202612/t20261221_5126807.shtml",
+            "sourceId": "cas-science-news",
+            "publishedAt": "2026-12-21T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-21T08:36:49.605Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.cas.cn/syky/202612/W020261221352163751598.png",
+            "sourceUrl": "https://www.cas.cn/syky/202612/t20261221_5126807.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-21T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-tech-1mreen5",
+        "title": "世界最快列车完成设计定型——CR450动车组巩固高铁技术领跑优势",
+        "oneLine": "趋势信号：近日，由国铁集团承担的国家“十四五”规划重大工程项目之一的CR450动车组经全面评审，圆满完成了设计定型。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "industry",
+          "technology"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "2025年以来开展的型式试验和运用考核结果表明，CR450动车组样车整体性能表现良好，全面实现了各项设计目标，运行速度、能耗、噪声、制动距离等关键技术指标达到世界领先水平。相关院士和专家组成的评审委员会一致认为CR450动车组顶层技术指标先进、技术体系完备、试验验证流程完整，整车性能和关键技术达到国际领先水平，标志着CR450科技创新工程取得决定性进展，我国在世界上率先构建起时速400公里高速列车技术体系。国铁集团科技和信息化部负责人介绍，国铁集团坚持需求牵引、目标导向、场景驱动，牵头组织国内科研院所、高校、企业等优势科研力量联合成立产学研用深度融合的创新联合体，加快推动CR450科技创新工程，取得了一系列重要进展。",
+          "keyProgress": "2021年，CR450科技创新工程正式实施。据介绍，CR450动车组攻克了全要素轻量化、整车综合减阻、减振降噪等10项关键技术，推动整车层面系统集成创新，实现技术、装备、标准、产业的全链条创新。在推动CR450动车组研发的同时，国铁集团着力构建了时速400公里高速铁路线路基础设施关键技术体系，攻克了基础设施平顺性、振动、气动与噪声控制等核心技术难题，研发了时速400公里高铁扣件、道岔、声屏障等核心设备，将为时速400公里高速铁路建设运营提供坚实技术支持。国铁集团科技和信息化部装备技术处处长李永恒介绍，2018年，国铁集团开始探索时速400公里商业运营技术。",
+          "whyItMatters": "“世界最快列车完成设计定型——CR450动车组巩固高铁技术领跑优势”能帮助你判断这项能力是否已经进入工程、产品或商业场景，并据此调整技术选型、产品规划、学习重点或职业判断。",
+          "userRelevance": "如果你从事技术研发、教育研究，可以重点判断“世界最快列车完成设计定型——CR450动车组巩固高铁技术领跑优势”是否已经具备产品落地、技术选型或业务合作价值。",
+          "whatToWatch": "接下来要看“世界最快列车完成设计定型——CR450动车组巩固高铁技术领跑优势”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网科技",
+            "url": "https://www.news.cn/tech/20261221/630a1a5b5a294332b542e324228d7ba6/c.html",
+            "sourceId": "xinhua-tech",
+            "publishedAt": "2026-12-21T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-21T08:36:52.669Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-21T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-4fctyf",
+        "title": "丘成桐：2026，数学站在AI时代的十字路口",
+        "oneLine": "最新进展：丘成桐：2026，数学站在AI时代的十字路口。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "机器有了逻辑推理能力，数学家利用它，在短短的时间内证明了一系列百年悬而未决的难题，其中包括黎曼猜想、希尔伯特第十六问题等等。合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 数学，是科学的支柱，是文明的精粹，是数学家的乐园。从欧几里得、欧拉、高斯、黎曼到今天，无数猜想和难题风起云涌，经过一代又一代数学家的千淘万漉，最终留下精妙的证明和美丽的定理，那是人类在数与形之间解密宇宙而书就的华章。",
+          "keyProgress": "人工智能(AI)打破了数学数千年的发展模式。回顾历史，每一次科学转型，都是机遇与风险并存。我们要持续加大基础科学的投入，支持自主研发数学科学专用模型，让科学家与AI一同发挥所长，只有这样做，我们才能和西方一争短长。如果中国学者无法正常使用最先进的模型，就像望远镜时代的望远镜只有别人能用，我们就落后了。",
+          "whyItMatters": "“丘成桐：2026，数学站在AI时代的十字路口”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“丘成桐：2026，数学站在AI时代的十字路口”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“丘成桐：2026，数学站在AI时代的十字路口”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/xueshu/hui/202612/t20261221_2809489.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-21T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-21T08:36:59.617Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/xueshu/hui/202612/t20261221_2809489.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/xueshu/hui/202612/t20261221_2809489.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/xueshu/hui/202612/t20261221_2809489.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/xueshu/hui/202612/t20261221_2809489.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/xueshu/hui/202612/t20261221_2809489.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-21T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-1m114es",
+        "title": "中国工程院院士、哈尔滨工业大学教授李圭白逝世",
+        "oneLine": "政策变化：合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 12月21日，哈尔滨工业大学发布讣告： 中国共产党优秀党员、中国工程院院士、我国市政工程与水处理技术专家，哈尔滨工业大学环境学院教授李圭白同志，因病医治无效，于2026年12月20日12时57分在海南省三亚市逝世，享年95岁。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "李圭白同志是我国地下水除铁除锰技术和高浊度水处理技术的奠基人之一，在国内最早系统开展高浊度水处理技术研究。他坚持把论文写在祖国大地上，成果纳入国家设计规范和高校教材，广泛应用于各地水厂，为我国饮用水安全保障作出卓越贡献。据介绍，李圭白同志1931年9月25日生于沈阳，原籍河南偃师，1955年毕业于哈尔滨工业大学土木系给水排水专业研究生班并留校任教，1984年12月加入中国共产党。",
+          "keyProgress": "历任哈尔滨工业大学、哈尔滨建筑工程学院助教、讲师、副教授、教授，1995年当选中国工程院院士。研发的地下水除铁除锰工艺在全国推广，并在高锰酸盐除污染、流动电流混凝控制、第三代饮用水处理技术等方面取得国际领先成果。成果曾获全国科学大会奖、国家技术发明二等奖等国家科技奖励6项，获国家有突出贡献中青年专家、全国高校先进科技工作者等荣誉称号。曾任全国高校给水排水工程专业指导委员会主任，牵头获国家教学成果奖二等奖、全国优秀教材奖二等奖，培养研究生百余名。",
+          "whyItMatters": "“中国工程院院士、哈尔滨工业大学教授李圭白逝世”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“中国工程院院士、哈尔滨工业大学教授李圭白逝世”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“中国工程院院士、哈尔滨工业大学教授李圭白逝世”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/tech/dongtai/202612/t20261221_2809395.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-21T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-21T08:36:59.617Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/tech/dongtai/202612/t20261221_2809395.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/tech/dongtai/202612/t20261221_2809395.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/tech/dongtai/202612/t20261221_2809395.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/tech/dongtai/202612/t20261221_2809395.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/tech/dongtai/202612/t20261221_2809395.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-21T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-9zplgc",
+        "title": "电子科大永宁校区将于2027年9月迎首批师生入驻",
+        "oneLine": "政策变化：合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 据四川教育发布消息，位于电子科大科创谷(四川通信产业园)的电子科技大学永宁校区一号科研楼项目主楼红褐色外立面效果已完整呈现，总平施工进入收尾阶段，计划本月开展五方责任主体竣工验收。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "电子科技大学永宁校区位于温江区永宁街道天王社区，规划建筑面积约29万平方米，总投资约21亿元。项目分期建设，其中，一期为一、二号科研楼，二期为三号科研楼，三期及后续规划建设四号科研楼、体育综合馆及学生宿舍等。据悉，整个校区将于2027年9月，迎来首批师生入驻。",
+          "keyProgress": "作为温江深化校地合作、推动生物医药与电子信息产业融合发展的重要载体，项目建成投用后，将进一步集聚高端优质科创资源、完善产学研创新链条，为高等教育事业和科技创新发展提供重要支撑。▲电子科技大学永宁校区项目效果图 2018年11月，电子科技大学与成都市温江区人民政府共同签订战略合作框架协议，双方共同扩建电子科技大学清水河校区和新建“三医+人工智能”科技园——永宁园区。永宁园区占地面积约512.5亩(其中校方自建区域占地面积394.5亩，温江区政府代建区域占地面积118亩)。2023年3月，电子科大园区配套用房项目(永宁校区前期工程)开工建设。",
+          "whyItMatters": "“电子科大永宁校区将于2027年9月迎首批师生入驻”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“电子科大永宁校区将于2027年9月迎首批师生入驻”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“电子科大永宁校区将于2027年9月迎首批师生入驻”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/dongtai/202612/t20261221_2809324.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-21T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-21T08:36:59.617Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/dongtai/202612/t20261221_2809324.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/dongtai/202612/t20261221_2809324.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/dongtai/202612/t20261221_2809324.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/dongtai/202612/t20261221_2809324.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/dongtai/202612/t20261221_2809324.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-21T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-j759rg",
+        "title": "吴巨友任南京农业大学党委常委、副校长",
+        "oneLine": "政策变化：合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 南京农业大学官网近日更新显示，吴巨友已任该校党委常委、副校长。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "2004年本科毕业于南京农业大学园艺专业，2010年获南京农业大学果树学博士学位，其间2008-2009年赴英国伯明翰大学开展博士生联合培养。长期从事梨种质创新、成花受精机理与栽培管理研究，系统开展梨种质资源评价，在梨生殖发育分子机制及种质创新理论与技术研究上取得系列新突破。吴巨友，1981年12月生，江苏建湖人，中共党员，教授，博士生导师。",
+          "keyProgress": "2011-2012年在美国加州大学圣迭戈分校从事博士后研究。2012年2月起在南京农业大学园艺学院任教。2014年6月任南京农业大学园艺学院副院长，2017年5月任园艺学院院长，2019年1月任园艺学院院长、副书记，2022年6月任研究生院常务副院长、学位办公室主任，2023年10月任研究生院常务副院长、学位办公室主任、学科建设办公室主任，2025年5月任人力资源处处长、人才工作领导小组办公室主任，2026年12月任学校党委常委、副校长。先后主持国家自然科学基金优青、国家重点研发计划课题等多项国家级、省部级科研项目，在Plant Cell、Molecular Plant等期刊发表论文50余篇，授权发明专利6件，以主要完成人育成梨新品种5个。",
+          "whyItMatters": "“吴巨友任南京农业大学党委常委、副校长”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“吴巨友任南京农业大学党委常委、副校长”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“吴巨友任南京农业大学党委常委、副校长”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/dongtai/gxrs/202612/t20261221_2809313.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-21T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-21T08:36:59.617Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/dongtai/gxrs/202612/t20261221_2809313.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/dongtai/gxrs/202612/t20261221_2809313.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/dongtai/gxrs/202612/t20261221_2809313.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/dongtai/gxrs/202612/t20261221_2809313.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/dongtai/gxrs/202612/t20261221_2809313.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-21T02:00:00.000Z"
+      }
+    ],
+    "estimatedReadMinutes": 24,
+    "pageCount": 3,
+    "topCardId": "draft-real-xinhua-world-1os0y3k",
+    "generatedAt": "2026-12-21T02:00:00.000Z",
+    "pushSlots": [
+      "08:30",
+      "12:30",
+      "21:30"
+    ],
+    "edition": "morning",
+    "editionLabel": "晨报",
+    "coverageWindow": {
+      "start": "2026-12-20T00:00:00+08:00",
+      "end": "2026-12-21T10:00:00+08:00"
+    },
+    "editionCardIds": [
+      "draft-real-xinhua-world-1os0y3k",
+      "draft-real-xinhua-world-orjmsf",
+      "draft-real-xinhua-world-2a9xh9",
+      "draft-real-xinhua-world-1drt1xv",
+      "draft-real-xinhua-world-nz7ucb",
+      "draft-real-mem-cn-14aq2nu",
+      "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-10vxpaw",
+      "draft-real-xinhua-tech-af0eku",
+      "draft-real-xinhua-tech-jdhyg5",
+      "draft-real-cas-science-news-3l9qo8",
+      "draft-real-xinhua-tech-1mreen5",
+      "draft-real-eol-education-4fctyf",
+      "draft-real-eol-education-1m114es",
+      "draft-real-eol-education-9zplgc",
+      "draft-real-eol-education-j759rg"
+    ],
+    "carriedCardIds": []
+  }
+}

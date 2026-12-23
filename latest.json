@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "publishedAt": "2026-12-22T02:00:00.000Z",
+  "publishedAt": "2026-12-23T02:00:00.000Z",
   "issue": {
-    "id": "daily-public-2026-12-22",
-    "date": "2026-12-22",
+    "id": "daily-public-2026-12-23",
+    "date": "2026-12-23",
     "userId": "public",
     "cards": [
       {
-        "id": "draft-real-xinhua-world-183laqf",
-        "title": "俄对外情报局局长：英法正准备迈向对俄战争",
-        "oneLine": "最新进展：俄对外情报局局长：英法正准备迈向对俄战争。",
+        "id": "draft-real-xinhua-world-1dgkef9",
+        "title": "伊朗称三艘油轮在霍尔木兹海峡触雷起火",
+        "oneLine": "政策变化：据伊朗媒体23日凌晨报道，伊朗海军公共关系部门发表两份声明说，三艘油轮在霍尔木兹海峡触雷起火。",
         "importance": "S",
         "credibility": "主流媒体",
         "tags": [
@@ -27,33 +27,33 @@
         ],
         "section": "front",
         "body": {
-          "background": "据俄新社21日报道，俄罗斯对外情报局局长纳雷什金说，该机构获得的信息印证了此前网传英法领导人通话记录相关内容。纳雷什金对俄新社表示，俄对外情报局收到大量有关欧洲准备同俄罗斯发生全面冲突的信息。日前，一份据称是法国总统马克龙与英国首相伯纳姆的通话记录在社交媒体上流传。",
-          "keyProgress": "他认为，英法试图将“所有盟友”卷入对俄战争，“欧洲政客的轻率言行已将世界置于灾难边缘”。据俄外长拉夫罗夫转述，马克龙在网传通话中提出，应让乌克兰冲突至少持续至2029年；马克龙还提出，如果举行谈判，应拖延谈判进程，直至欧洲方面能够在谈判中设置条件，伯纳姆对此表示赞同。俄罗斯外交部4日就此事先后召见英国和法国驻俄大使。",
-          "whyItMatters": "“俄对外情报局局长：英法正准备迈向对俄战争”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
-          "userRelevance": "即使你不在事发地区，“俄对外情报局局长：英法正准备迈向对俄战争”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
-          "whatToWatch": "接下来要看“俄对外情报局局长：英法正准备迈向对俄战争”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+          "background": "第一份声明说，两艘违规油轮在隐藏自身位置并关闭导航系统的情况下进入霍尔木兹海峡以东限制区域，随后触碰水雷并起火，失去航行能力。声明没有说明这两艘油轮触雷起火时间。第二份声明说，第三艘违规油轮当天零时50分在霍尔木兹海峡以东的禁区触雷起火。",
+          "keyProgress": "伊朗海军强调，伊朗已在霍尔木兹海峡部署管控机制，所有船只安全通过该海峡须与伊朗武装部队协调并获得许可，任何违反公开规定的行为都将面临后果。",
+          "whyItMatters": "“霍尔木兹海峡局势”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在伊朗、霍尔木兹海峡，“霍尔木兹海峡局势”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看霍尔木兹海峡实际通航量、油价和保险成本是否继续变化，以及美伊双方是否出现新的正式行动。"
         },
         "sourceLinks": [
           {
             "title": "新华网国际",
-            "url": "https://www.news.cn/world/20261221/5d29e9cb851948de85d78ad6499356cd/c.html",
+            "url": "https://www.news.cn/world/20261223/6cdd9b70d3d5459eb85fc50cd08290f2/c.html",
             "sourceId": "xinhua-world",
-            "publishedAt": "2026-12-21T00:00:00+08:00",
+            "publishedAt": "2026-12-23T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-22T08:38:01.650Z",
+            "fetchedAt": "2026-12-23T08:31:49.243Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
         ],
         "images": [],
-        "generatedAt": "2026-12-22T02:00:00.000Z"
+        "generatedAt": "2026-12-23T02:00:00.000Z"
       },
       {
-        "id": "draft-real-xinhua-world-1vifqnf",
-        "title": "黎法官就贝鲁特港口爆炸案对前总理等人签发逮捕令",
-        "oneLine": "风险提醒：据黎巴嫩媒体21日报道，贝鲁特港口爆炸案司法调查法官塔里克·比塔尔当天对黎巴嫩前总理哈桑·迪亚卜以及包括黎巴嫩军队前总司令让·卡瓦吉在内的10名前军方和安全部门官员发出逮捕令。",
+        "id": "draft-real-xinhua-world-4ifkh7",
+        "title": "黎巴嫩总理：贝鲁特港口爆炸案追责不应有例外",
+        "oneLine": "风险提醒：这是12月22日在黎巴嫩贝鲁特港口拍摄的在2020年港口爆炸案中受损的粮仓。",
         "importance": "S",
         "credibility": "主流媒体",
         "tags": [
@@ -73,31 +73,93 @@
         ],
         "section": "risk",
         "body": {
-          "background": "2020年8月4日，贝鲁特港口仓库存放的近3000吨硝酸铵被引燃后发生剧烈爆炸，造成200多人死亡、6500多人受伤，数十万人因房屋损毁无家可归。近年来，贝鲁特港口爆炸案调查因政治分歧陷入停滞，此次司法进展受到关注。据黎巴嫩迈亚丁电视台报道，比塔尔当天对哈桑·迪亚卜发出了缺席逮捕令。",
-          "keyProgress": "另据黎巴嫩国家通讯社报道，比塔尔当天在法官办公室签发了对卡瓦吉和黎巴嫩军事情报局前局长卡米勒·达希尔等8人的逮捕令。此外，因黎巴嫩国家安全总局前局长阿巴斯·易卜拉欣和前检察长加桑·韦达特未出席当天的讯问，比塔尔对他们发出了缺席逮捕令。此外，有7名涉案人员获释，其中4人被禁止出境。时任总理迪亚卜在事发几天后宣布政府集体辞职。",
-          "whyItMatters": "“黎法官就贝鲁特港口爆炸案对前总理等人签发逮捕令”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
-          "userRelevance": "对于“黎法官就贝鲁特港口爆炸案对前总理等人签发逮捕令”，如果你近期计划前往事发地区或与当地有工作、家人联系，需要留意后续预警；没有直接联系时，可把它作为区域风险背景了解。",
-          "whatToWatch": "接下来要看“黎法官就贝鲁特港口爆炸案对前总理等人签发逮捕令”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
+          "background": "据黎巴嫩媒体12月21日报道，黎总理萨拉姆当天对贝鲁特港口爆炸案的最新司法进展表示欢迎，称这是查明真相、为受害者伸张正义的重要一步，强调不会以牺牲正义为代价达成和解，也不会为任何官员提供保护。新华社发（比拉尔·贾维希摄） pagebreak 这是12月22日在黎巴嫩贝鲁特拍摄的贝鲁特港口景象。",
+          "keyProgress": "黎巴嫩总理：贝鲁特港口爆炸案追责不应有例外。黎巴嫩总理：贝鲁特港口爆炸案追责不应有例外",
+          "whyItMatters": "“黎巴嫩总理：贝鲁特港口爆炸案追责不应有例外”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
+          "userRelevance": "对于“黎巴嫩总理：贝鲁特港口爆炸案追责不应有例外”，如果你近期计划前往事发地区或与当地有工作、家人联系，需要留意后续预警；没有直接联系时，可把它作为区域风险背景了解。",
+          "whatToWatch": "接下来要看“黎巴嫩总理：贝鲁特港口爆炸案追责不应有例外”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
         },
         "sourceLinks": [
           {
             "title": "新华网国际",
-            "url": "https://www.news.cn/world/20261221/9eb13b9841cb4cf2924b54d5bf8222b9/c.html",
+            "url": "https://www.news.cn/world/20261223/0621aa5bac8e43128f7b7e22223695b6/c.html",
             "sourceId": "xinhua-world",
-            "publishedAt": "2026-12-21T00:00:00+08:00",
+            "publishedAt": "2026-12-23T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-22T08:38:01.650Z",
+            "fetchedAt": "2026-12-23T08:31:49.243Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.news.cn/world/20261223/0621aa5bac8e43128f7b7e22223695b6/202612222af16bf302b848409960f87da8fa3ee5_202612229cb129b2dbae4d188e94d0a23feee49f.jpg",
+            "sourceUrl": "https://www.news.cn/world/20261223/0621aa5bac8e43128f7b7e22223695b6/c.html"
+          },
+          {
+            "url": "https://www.news.cn/world/20261223/0621aa5bac8e43128f7b7e22223695b6/202612222af16bf302b848409960f87da8fa3ee5_20261222a1d6ed1d80ec4b038f772f4f4808031b.jpg",
+            "sourceUrl": "https://www.news.cn/world/20261223/0621aa5bac8e43128f7b7e22223695b6/c.html"
+          },
+          {
+            "url": "https://www.news.cn/world/20261223/0621aa5bac8e43128f7b7e22223695b6/202612222af16bf302b848409960f87da8fa3ee5_20261222fdac06b8a5844b85ab89b62a50b33783.jpg",
+            "sourceUrl": "https://www.news.cn/world/20261223/0621aa5bac8e43128f7b7e22223695b6/c.html"
+          },
+          {
+            "url": "https://www.news.cn/world/20261223/0621aa5bac8e43128f7b7e22223695b6/202612222af16bf302b848409960f87da8fa3ee5_20261222beaffff575ff4ab39acf106ee4cd6f34.jpg",
+            "sourceUrl": "https://www.news.cn/world/20261223/0621aa5bac8e43128f7b7e22223695b6/c.html"
+          }
+        ],
+        "generatedAt": "2026-12-23T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-mofcom-trade-976atm",
+        "title": "商务部消费促进司负责人谈2026年1-11月我国消费市场情况",
+        "oneLine": "政策变化：1-11月，我国消费市场规模稳步扩大，提质升级步伐加快，社会消费商品和服务零售总额同比（下同）增长2.5%。",
+        "importance": "S",
+        "credibility": "官方来源",
+        "tags": [
+          "S",
+          "industry",
+          "world",
+          "china",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "ecommerceRetail",
+          "consumerBrand"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "1-11月，社会消费品零售总额46.1万亿元，增长1.0%，其中，除汽车以外的消费品零售额增长2.8%。基本生活类商品增势良好，粮油食品、饮料、服装分别增长5.8%、4.6%、3.5%。升级类商品保持较快增长，通讯器材、化妆品分别增长15.1%、4.6%。",
+          "keyProgress": "1-11月，消费品以旧换新带动相关商品销售超2.2万亿元，惠及超2.8亿人次。绿色、智能消费需求旺盛，高能效等级家电零售额增长超20%，智能眼镜等可穿戴智能设备零售额持续高速增长，新能源乘用车零售市场渗透率连续八个月突破60%，其中11月份达72.6%。1-11月，服务零售额增长4.9%，持续高于商品零售额增速。通讯信息服务类、旅游咨询租赁服务类、文体休闲服务类零售额保持快速增长。",
+          "whyItMatters": "“商务部消费促进司负责人谈2026年1-11月我国消费市场情况”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在事发地区，“商务部消费促进司负责人谈2026年1-11月我国消费市场情况”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“商务部消费促进司负责人谈2026年1-11月我国消费市场情况”是否出现更细的城市、行业、平台或企业数据，以及这一变化能否连续保持。"
+        },
+        "sourceLinks": [
+          {
+            "title": "商务部新闻发布",
+            "url": "https://www.mofcom.gov.cn/xwfb/sjfzrfb/art/2026/art_a41fc166e843467db60f9a66cb822e9a.html",
+            "sourceId": "mofcom-trade",
+            "publishedAt": "2026-12-23T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-23T08:31:52.033Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
         ],
         "images": [],
-        "generatedAt": "2026-12-22T02:00:00.000Z"
+        "generatedAt": "2026-12-23T02:00:00.000Z"
       },
       {
-        "id": "draft-real-mofcom-trade-145zc39",
+        "id": "draft-real-mofcom-trade-13vzqea",
         "title": "商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》答记者问",
         "oneLine": "最新进展：商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》答记者问。",
         "importance": "S",
@@ -133,18 +195,18 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-22T08:38:03.514Z",
+            "fetchedAt": "2026-12-23T08:31:52.033Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
         ],
         "images": [],
-        "generatedAt": "2026-12-22T02:00:00.000Z"
+        "generatedAt": "2026-12-23T02:00:00.000Z"
       },
       {
-        "id": "draft-real-xinhua-world-1yetq0b",
-        "title": "墨西哥总统：反对任何针对古巴的军事干预",
-        "oneLine": "政策变化：墨西哥总统辛鲍姆21日表示，反对任何针对古巴的军事干预，呼吁尊重古巴人民的主权和自决权，主张通过对话和多边机制解决分歧。",
+        "id": "draft-real-xinhua-world-1sfzyjp",
+        "title": "玻利维亚拉巴斯省洪灾致6人死亡、35名矿工被困",
+        "oneLine": "政策变化：拉巴斯消息：据玻利维亚媒体22日报道，玻利维亚拉巴斯省北部持续强降雨引发洪灾，已造成6人死亡、450多个家庭受灾，另有35名矿工被困在一座矿井内。",
         "importance": "A",
         "credibility": "主流媒体",
         "tags": [
@@ -162,37 +224,37 @@
         ],
         "section": "front",
         "body": {
-          "background": "辛鲍姆当天在墨西哥西部纳亚里特州特皮克市举行的新闻发布会上说：“不要对古巴进行军事干预。历史早已证明，干预从来不会带来任何好结果。如果存在问题，应依托联合国，通过对话解决，而非诉诸干预，更不能采取任何形式的军事干预。",
-          "keyProgress": "美国长期对古巴实施经济、金融封锁和贸易禁运。” 她表示，只有古巴人民有权决定自身的政治和社会未来，外部势力不应施压或强加意志。她说，墨西哥的立场是捍卫“人民自决权”，这是墨西哥宪法规定的外交政策原则之一。辛鲍姆同时呼吁解除对古巴的经济封锁，特别是解除针对能源供应的限制措施。",
-          "whyItMatters": "“墨西哥总统：反对任何针对古巴的军事干预”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
-          "userRelevance": "即使你不在事发地区，“墨西哥总统：反对任何针对古巴的军事干预”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
-          "whatToWatch": "接下来要看“墨西哥总统：反对任何针对古巴的军事干预”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+          "background": "玻利维亚国防部民防副部长罗伯托·里韦罗当天在新闻发布会上说，受灾地区包括蒂普阿尼、马皮里和索拉塔等市镇，其中索拉塔有4座桥梁受损。玻利维亚政府已成立应急指挥机构，协调救援和受灾地区援助工作，并安排直升机运送援助物资，目前已有60多名军人和专业潜水员参与失踪人员搜救工作。近期，强降雨导致拉巴斯省北部多地河流水位上涨、道路和桥梁受损，部分社区与外界交通中断。",
+          "keyProgress": "他表示，由于当地地理条件复杂，救援工作面临困难。据报道，由于河水上涨，马皮里附近一座矿井出口被树木等杂物堵塞，35名矿工被困，目前暂时停留在矿井内地势较高的区域。",
+          "whyItMatters": "“玻利维亚拉巴斯省洪灾致6人死亡、35名矿工被困”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在事发地区，“玻利维亚拉巴斯省洪灾致6人死亡、35名矿工被困”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“玻利维亚拉巴斯省洪灾致6人死亡、35名矿工被困”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
         },
         "sourceLinks": [
           {
             "title": "新华网国际",
-            "url": "https://www.news.cn/world/20261222/dfd55470c0164dcfb824c98f952a22aa/c.html",
+            "url": "https://www.news.cn/world/20261223/e8611506e07644d69855b5afdde087be/c.html",
             "sourceId": "xinhua-world",
-            "publishedAt": "2026-12-22T00:00:00+08:00",
+            "publishedAt": "2026-12-23T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-22T08:38:01.650Z",
+            "fetchedAt": "2026-12-23T08:31:49.243Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
         ],
         "images": [],
-        "generatedAt": "2026-12-22T02:00:00.000Z"
+        "generatedAt": "2026-12-23T02:00:00.000Z"
       },
       {
-        "id": "draft-real-xinhua-world-kx3o5",
-        "title": "厄瓜多尔洪灾死亡人数升至19人",
-        "oneLine": "政策变化：《厄瓜多尔洪灾死亡人数升至19人》受厄尔尼诺现象影响，厄瓜多尔最近频发洪灾。",
-        "importance": "B",
+        "id": "draft-cluster-real-xinhua-world-1eyynyj",
+        "title": "特朗普会见以色列新总理 称目前无对伊朗军事计划",
+        "oneLine": "政策变化：美国总统特朗普22日在佛罗里达州海湖庄园会见以色列新任总理艾森科特，这是艾森科特就任以总理后两人首次面对面会晤。",
+        "importance": "A",
         "credibility": "主流媒体",
         "tags": [
-          "B",
+          "A",
           "mustKnow",
           "industry",
           "world",
@@ -206,38 +268,89 @@
         ],
         "section": "front",
         "body": {
-          "background": "受厄尔尼诺现象影响，厄瓜多尔最近频发洪灾。这是12月6日在厄瓜多尔马纳维省圣维森特市拍摄的受暴雨和泥石流灾害影响的区域（无人机照片）。厄瓜多尔政府8月29日宣布，受厄尔尼诺现象影响，全国进入红色警报状态。",
-          "keyProgress": "据厄瓜多尔国家风险管理机构数据，自进入红色警报状态以来，恶劣天气已导致厄瓜多尔85人死亡。据法新社报道，厄瓜多尔西部沿海城市圣维森特18日遭遇强降雨，洪水冲走房屋和汽车，迄今已致9人死亡、1人下落不明。多地消防人员赶来增援，搜救人员使用无人机、热成像摄像机并派出搜救犬进行搜救。这是圣维森特半个月内第二次经历洪灾，5日强降雨引发的洪灾导致6人死亡。",
-          "whyItMatters": "“厄瓜多尔洪灾死亡人数升至19人”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
-          "userRelevance": "即使你不在事发地区，“厄瓜多尔洪灾死亡人数升至19人”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
-          "whatToWatch": "接下来要看“厄瓜多尔洪灾死亡人数升至19人”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+          "background": "艾森科特本月10日晚就任以色列新一任总理，接替此前任看守政府总理的利库德集团领导人内塔尼亚胡。特朗普在会见后对媒体说，目前没有立即针对伊朗采取新军事行动的计划。特朗普说，他和艾森科特讨论了贸易问题，也讨论了伊朗、巴勒斯坦伊斯兰抵抗运动（哈马斯）和黎巴嫩真主党等问题，讨论“非常有成效”。",
+          "keyProgress": "他说，艾森科特及其前任内塔尼亚胡都对伊朗“非常强硬”，他们均坚定认为伊朗绝不能拥有核武器，在这点上，“我们大家的看法完全一致”。在谈及解除哈马斯武装问题时，特朗普称，这是有可能的，如果哈马斯不解除武装，他将支持以色列再次对其发动军事行动。特朗普还说，他相信以色列会和叙利亚相处得很好，以色列会归还叙利亚的领土。此外，关于美国每年向以色列提供的约40亿美元援助，特朗普说，双方在会晤中讨论了这一问题。",
+          "whyItMatters": "“特朗普会见以色列新总理 称目前无对伊朗军事计划”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在伊朗、以色列，“特朗普会见以色列新总理 称目前无对伊朗军事计划”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“特朗普会见以色列新总理 称目前无对伊朗军事计划”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
         },
         "sourceLinks": [
           {
             "title": "新华网国际",
-            "url": "https://www.news.cn/world/20261221/31b857f737c64cd58108ad307f1c56f8/c.html",
+            "url": "https://www.news.cn/world/20261223/cf05a3fa8c6a4f5ab1dcccb247519036/c.html",
             "sourceId": "xinhua-world",
-            "publishedAt": "2026-12-21T00:00:00+08:00",
+            "publishedAt": "2026-12-23T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-22T08:38:01.650Z",
+            "fetchedAt": "2026-12-23T08:31:49.243Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          },
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261223/b6301146006d428d94a77f2b255388e9/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-23T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-23T08:31:49.243Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
         ],
-        "images": [
-          {
-            "url": "https://www.news.cn/world/20261221/31b857f737c64cd58108ad307f1c56f8/2026122131b857f737c64cd58108ad307f1c56f8_682bd61af4964faaafabfc9634bf8a6e.JPG",
-            "sourceUrl": "https://www.news.cn/world/20261221/31b857f737c64cd58108ad307f1c56f8/c.html"
-          }
-        ],
-        "generatedAt": "2026-12-22T02:00:00.000Z"
+        "images": [],
+        "generatedAt": "2026-12-23T02:00:00.000Z"
       },
       {
-        "id": "draft-real-mem-cn-14aq2nu",
-        "title": "财政部、应急管理部下达36.6亿元中央冬春临时生活困难救助资金 全力保障受灾群众安全温暖过冬",
-        "oneLine": "风险提醒：为加强受灾群众基本生活保障，确保受灾群众安全温暖过冬，财政部、应急管理部积极组织开展全国受灾群众冬春救助工作，近日，下达 36.6亿元中央冬春临时生活困难救助资金，重点向受灾严重、高寒寒冷等地区倾斜，受惠人数达2152万，切实解决受灾群众基本生活困难，保障受灾群众温暖过冬。",
+        "id": "draft-real-mem-cn-1hkf7cc",
+        "title": "地方新一轮应急预案制修订工作座谈会在天津召开",
+        "oneLine": "风险提醒：会议全面总结了地方新一轮应急预案制修订进展，分析面临的形势任务，研究推进下一步重点工作。",
+        "importance": "A",
+        "credibility": "官方来源",
+        "tags": [
+          "A",
+          "risk",
+          "industry",
+          "disaster",
+          "publicSafety",
+          "china"
+        ],
+        "industries": [
+          "generalPublic",
+          "localLife",
+          "operationsGrowth"
+        ],
+        "section": "risk",
+        "body": {
+          "background": "近日，地方新一轮应急预案制修订工作座谈会在天津市召开。会议期间，与会同志现场观摩了天津市 “1+60+16+N”预案体系、“三审两报”衔接审核机制、“一表通”数据管理等典型做法，8个省份作了现场交流、7个省份作了书面交流，并分组开展了交流研讨。会议指出，《国家突发事件总体应急预案》印发以来，各地立足实际强化统筹，推动完善制度机制、优化预案体系、提升预案质量，为有力有序开展应对处置提供基础支撑。",
+          "keyProgress": "会议强调，要主动识变、应变、求变，通过预案制修订补短板、堵漏洞、提能力。要强化系统思维，补全新领域新场景预案空白，加强防汛、地震、地质、低温雨雪冰冻、火灾、矿山、危化、烟花爆竹等重点领域预案编制实施；要强化实用导向，根据预案细化编制工作手册、行动方案，推动基层预案简明化；要强化数智赋能，强化法治意识，不断提升预案管理水平。",
+          "whyItMatters": "“地方新一轮应急预案制修订工作座谈会在天津召开”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
+          "userRelevance": "对于“地方新一轮应急预案制修订工作座谈会在天津召开”，如果你居住、出行或有家人在天津，应及时查看当地预警和交通变化；不在相关地区时，通常无需改变日常安排。",
+          "whatToWatch": "接下来要看“地方新一轮应急预案制修订工作座谈会在天津召开”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
+        },
+        "sourceLinks": [
+          {
+            "title": "应急管理部",
+            "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261223_743677.shtml",
+            "sourceId": "mem-cn",
+            "publishedAt": "2026-12-23T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-23T08:31:48.047Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-23T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-mem-cn-okemug",
+        "title": "国家防灾减灾救灾委员会办公室 应急管理部发布2026年11月全国自然灾害情况",
+        "oneLine": "风险概览：近日，国家防灾减灾救灾委员会办公室、应急管理部会同有关成员单位，对 2026 年 11 月全国自然灾害情况进行了会商分析。",
         "importance": "B",
         "credibility": "官方来源",
         "tags": [
@@ -255,31 +368,204 @@
         ],
         "section": "risk",
         "body": {
-          "background": "财政部、应急管理部要求地方有关部门充分认识做好冬春救助工作的重要意义，科学制定救助方案，细化完善分类分档救助标准，落实落细工作举措，强化资金监管，确保资金及时发放到位。",
-          "keyProgress": "财政部、应急管理部下达36.6亿元中央冬春临时生活困难救助资金 全力保障受灾群众安全温暖过冬。财政部、应急管理部下达36.6亿元中央冬春临时生活困难救助资金 全力保障受灾群众安全温暖过冬",
-          "whyItMatters": "“财政部、应急管理部下达36.6亿元中央冬春临时生活困难救助资金 全力保障受灾群众安全温暖过冬”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
-          "userRelevance": "对于“财政部、应急管理部下达36.6亿元中央冬春临时生活困难救助资金 全力保障受灾群众安全温暖过冬”，如果你所在地区出现同类预警，应优先确认当地通知、交通变化和避险要求；其他地区通常无需因此改变日常安排。",
-          "whatToWatch": "接下来要看“财政部、应急管理部下达36.6亿元中央冬春临时生活困难救助资金 全力保障受灾群众安全温暖过冬”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
+          "background": "11 月份，我国自然灾害以低温冷冻和雪灾、风雹灾害、洪涝灾害为主，干旱灾害、生物灾害等也有不同程度发生。据初步统计，各种自然灾害共造成全国 12.1 万人次不同程度受灾，死亡 1 人，紧急转移安置和需紧急生活救助 0.1 万人次，损坏房屋 120 余户 230 余间，农作物受灾面积 13.9 千公顷，直接经济损失 3.7 亿元。11 月份全国自然灾害主要特点有： 一、冷空气过程影响我国，河北云南等地遭受雪灾和风雹灾害 11 月份，共有 4 次冷空气过程影响我国，较常年同期偏少 0.3 次。",
+          "keyProgress": "6 日至 7 日，北方出现一次强冷空气过程，多地出现降雪或雨夹雪，河北承德、秦皇岛等局地出现大暴雪，积雪对部分种植大棚及农作物造成损坏；9 日至 10 日，强冷空气过程继续影响我国大部，其中，受冷空气和西南暖湿气流影响，云南昭通、楚雄等地出现中到大雪，造成部分经济作物受灾，农作物受灾面积 4.0 千公顷，农业设施以及电力、通信等基础设施受损，直接经济损失 1.4 亿元。低温冷冻和雪灾共造成全国 3.9 万人次不同程度受灾，紧急转移安置和需紧急生活救助 400 余人，损坏房屋 10 余间，农作物受灾面积 4.2 千公顷，直接经济损失 1.9 亿元。受冷空气影响，云南、贵州等部分地区遭受多轮大风、冰雹和短时强降雨袭击，造成部分农作物和房屋受损。",
+          "whyItMatters": "全国自然灾害月度统计用于看清灾害类型、受灾规模和区域分布，不代表今天仍有同等风险。它的价值是帮助你形成长期风险认知，而不是制造即时焦虑。",
+          "userRelevance": "作为中国居民，你可以用这份月度统计了解近期主要灾害类型；是否需要调整个人安排，仍应以你所在城市当天发布的预警和交通通知为准。",
+          "whatToWatch": "后续可对比下一月的受灾人数、直接经济损失和主要灾害类型，并单独查看居住城市发布的实时预警。"
         },
         "sourceLinks": [
           {
             "title": "应急管理部",
-            "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261221_743321.shtml",
+            "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261222_743565.shtml",
             "sourceId": "mem-cn",
-            "publishedAt": "2026-12-21T00:00:00+08:00",
+            "publishedAt": "2026-12-22T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-22T08:37:59.407Z",
+            "fetchedAt": "2026-12-23T08:31:48.047Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
         ],
         "images": [],
-        "generatedAt": "2026-12-22T02:00:00.000Z"
+        "generatedAt": "2026-12-23T02:00:00.000Z"
       },
       {
-        "id": "draft-cluster-real-xinhua-tech-kbhlxf",
+        "id": "draft-real-mem-cn-ot0atw",
+        "title": "预告 | 应急管理部12月23日上午10时举行政策吹风会",
+        "oneLine": "风险提醒：应急管理部定于 12 月 23 日（星期三）上午 10 时在国家应急指挥总部新闻发布厅举行政策吹风会，通报国务院安委办、国家防减救灾办、应急管理部岁末年初安全防范工作措施，解读《生产安全事故隐患排查治理条例》、国务院安委办加强“厂中厂”“园中园”安全管理、应急管理部和财政部等多部门推动企业加强安全生。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "risk",
+          "industry",
+          "disaster",
+          "publicSafety",
+          "china"
+        ],
+        "industries": [
+          "generalPublic",
+          "localLife",
+          "operationsGrowth"
+        ],
+        "section": "risk",
+        "body": {
+          "background": "应急管理部新闻发言人、新闻宣传司司长申展利主持，安全协调司司长汪崇鲜、政策法规司司长王宛生、安全生产监察专员余德旋、规划财务司副司长郑双忠出席。新华社、中国网、应急管理部官方网站、视频号、微博、抖音、快手等将全程直播，敬请关注！",
+          "keyProgress": "预告 | 应急管理部12月23日上午10时举行政策吹风会。预告 | 应急管理部12月23日上午10时举行政策吹风会",
+          "whyItMatters": "“预告 | 应急管理部12月23日上午10时举行政策吹风会”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
+          "userRelevance": "对于“预告 | 应急管理部12月23日上午10时举行政策吹风会”，如果你所在地区出现同类预警，应优先确认当地通知、交通变化和避险要求；其他地区通常无需因此改变日常安排。",
+          "whatToWatch": "接下来要看“预告 | 应急管理部12月23日上午10时举行政策吹风会”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
+        },
+        "sourceLinks": [
+          {
+            "title": "应急管理部",
+            "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261222_743513.shtml",
+            "sourceId": "mem-cn",
+            "publishedAt": "2026-12-22T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-23T08:31:48.047Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-23T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-tech-1pfmr7",
+        "title": "精品化是AI短剧下半场",
+        "oneLine": "趋势信号：时下，AI短剧依靠低成本快产出和流量变现，迅速做大了供给规模。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "industry",
+          "technology",
+          "ai",
+          "product"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch",
+          "aiProduct",
+          "aiTechnology",
+          "productManagement",
+          "operationsGrowth"
+        ],
+        "section": "ai",
+        "body": {
+          "background": "据国家广播电视总局数据，今年前10个月，全国上线短剧近55万部，是2025年全年的近17倍，其中超94%为AI生成。数据显示，以5000万播放量作为测算基线，上半年22.19万部AI新剧里，真正达到盈亏平衡线的只有1.3%。这说明行业已经走到由数量增长转向品质提升的关键阶段。",
+          "keyProgress": "AI大大降低了短剧的制作门槛，不少创作者把剧本、分镜、表演一股脑交给工具，追求的是生成快、铺得多。要真正把AI用对地方，应当用它来辅助剧本打磨、分镜预演、后期提效，把创作者从重复劳动里解放出来，把省下的时间还给故事和人物。前不久，广电总局召开短剧专项治理推进会，已经实施了相关限制和约束，应当把这种导向固定下来、持续下去，通过更加细致的规则，让口碑成为市场“硬通货”。但技术便利不等于内容过硬，同一套模板换个片名就能重新上线，一个题材火了很快冒出多个换皮版本，最终结果就是同质化。",
+          "whyItMatters": "“精品化是AI短剧下半场”能帮助你判断这项能力是否已经进入工程、产品或商业场景，并据此调整技术选型、产品规划、学习重点或职业判断。",
+          "userRelevance": "如果你从事技术研发、教育研究、AI 产品、AI 技术，可以重点判断“精品化是AI短剧下半场”是否已经具备产品落地、技术选型或业务合作价值。",
+          "whatToWatch": "接下来要看“精品化是AI短剧下半场”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网科技",
+            "url": "https://www.news.cn/tech/20261223/47e20dbe8595485191da2d18e0197763/c.html",
+            "sourceId": "xinhua-tech",
+            "publishedAt": "2026-12-23T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-23T08:31:49.539Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-23T02:00:00.000Z"
+      },
+      {
+        "id": "draft-cluster-real-xinhua-tech-gd1m82",
+        "title": "丘成桐撰文：2026，数学站在AI时代的十字路口",
+        "oneLine": "趋势信号：原标题：科学圆桌会·趣谈2026｜丘成桐：2026，数学站在AI时代的十字路口 数学，是科学的支柱，是文明的精粹，是数学家的乐园。",
+        "importance": "B",
+        "credibility": "多源确认",
+        "tags": [
+          "B",
+          "industry",
+          "light",
+          "technology",
+          "ai",
+          "product"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch",
+          "aiProduct",
+          "aiTechnology",
+          "productManagement",
+          "operationsGrowth",
+          "designUx",
+          "architectureBuiltEnvironment",
+          "contentCreator"
+        ],
+        "section": "ai",
+        "body": {
+          "background": "机器有了逻辑推理能力，数学家利用它，在短短的时间内证明了一系列百年悬而未决的难题，其中包括黎曼猜想、希尔伯特第十六问题等等。从欧几里得、欧拉、高斯、黎曼到今天，无数猜想和难题风起云涌，经过一代又一代数学家的千淘万漉，最终留下精妙的证明和美丽的定理，那是人类在数与形之间解密宇宙而书就的华章。人工智能（AI）打破了数学数千年的发展模式。",
+          "keyProgress": "回顾历史，每一次科学转型，都是机遇与风险并存。我们要持续加大基础科学的投入，支持自主研发数学科学专用模型，让科学家与AI一同发挥所长，只有这样做，我们才能和西方一争短长。如果中国学者无法正常使用最先进的模型，就像望远镜时代的望远镜只有别人能用，我们就落后了。我期待年轻学者能够在AI辅助下发展出自己的理论——这对中国学者是难得的机会。",
+          "whyItMatters": "“丘成桐撰文：2026，数学站在AI时代的十字路口”可能改变项目机会、技术标准、公共空间或居住体验。建筑、工程与规划从业者应重点看适用地区、实施范围和地方配套安排。",
+          "userRelevance": "如果你从事建筑、工程或城市规划，可以重点关注“丘成桐撰文：2026，数学站在AI时代的十字路口”带来的建设标准和城市更新机会；普通居民可留意它对居住环境和公共服务的影响。",
+          "whatToWatch": "接下来要看“丘成桐撰文：2026，数学站在AI时代的十字路口”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网科技",
+            "url": "https://www.news.cn/tech/20261222/e2d71ed6cf0042ec9c9cde035b4099fb/c.html",
+            "sourceId": "xinhua-tech",
+            "publishedAt": "2026-12-22T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-23T08:31:49.539Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          },
+          {
+            "title": "designboom RSS",
+            "url": "https://www.designboom.com/architecture/top-10-private-houses-2026/",
+            "sourceId": "designboom-rss",
+            "publishedAt": "2026-12-21T21:35:56.000Z",
+            "language": "en",
+            "originalLanguage": "en",
+            "translationStatus": "failed",
+            "fetchedAt": "2026-12-23T08:32:10.303Z",
+            "sourceMethod": "rss",
+            "verificationStatus": "pending"
+          },
+          {
+            "title": "designboom RSS",
+            "url": "https://www.designboom.com/technology/top-10-cars-of-2026/",
+            "sourceId": "designboom-rss",
+            "publishedAt": "2026-12-21T17:22:42.000Z",
+            "language": "en",
+            "originalLanguage": "en",
+            "translationStatus": "failed",
+            "fetchedAt": "2026-12-23T08:32:10.303Z",
+            "sourceMethod": "rss",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.designboom.com/wp-content/uploads/2026/12/fran-silvester-intersecting-cylinders-house-designboom-700-500x400-22b08q85r191.jpg",
+            "sourceUrl": "https://www.designboom.com/architecture/top-10-private-houses-2026/"
+          },
+          {
+            "url": "https://www.designboom.com/wp-content/uploads/2026/12/audi-zero-5-6a5622ebde9ee-500x400-22b08q85r997.jpg",
+            "sourceUrl": "https://www.designboom.com/technology/top-10-cars-of-2026/"
+          }
+        ],
+        "generatedAt": "2026-12-23T02:00:00.000Z"
+      },
+      {
+        "id": "draft-cluster-real-xinhua-tech-lzf839",
         "title": "北京人形中试平台实现“机器人造机器人”",
         "oneLine": "趋势信号：长期以来，人形机器人大多作为舞台上的表演样机进入公众视野，但要真正迈向批量制造，一直有个绕不开的难题——传统工业装配高度依赖定制固定工装，换线难、调试慢，不同批次产品的精度很难稳定一致。",
         "importance": "B",
@@ -316,7 +602,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-22T08:38:01.537Z",
+            "fetchedAt": "2026-12-23T08:31:49.539Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           },
@@ -328,71 +614,16 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-22T08:38:01.537Z",
+            "fetchedAt": "2026-12-23T08:31:49.539Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
         ],
         "images": [],
-        "generatedAt": "2026-12-22T02:00:00.000Z"
+        "generatedAt": "2026-12-23T02:00:00.000Z"
       },
       {
-        "id": "draft-real-xinhua-tech-ft2eu4",
-        "title": "丘成桐撰文：2026，数学站在AI时代的十字路口",
-        "oneLine": "趋势信号：原标题：科学圆桌会·趣谈2026｜丘成桐：2026，数学站在AI时代的十字路口 数学，是科学的支柱，是文明的精粹，是数学家的乐园。",
-        "importance": "B",
-        "credibility": "主流媒体",
-        "tags": [
-          "B",
-          "industry",
-          "technology",
-          "ai",
-          "product"
-        ],
-        "industries": [
-          "technologyEngineering",
-          "educationResearch",
-          "aiProduct",
-          "aiTechnology",
-          "productManagement",
-          "operationsGrowth"
-        ],
-        "section": "ai",
-        "body": {
-          "background": "机器有了逻辑推理能力，数学家利用它，在短短的时间内证明了一系列百年悬而未决的难题，其中包括黎曼猜想、希尔伯特第十六问题等等。从欧几里得、欧拉、高斯、黎曼到今天，无数猜想和难题风起云涌，经过一代又一代数学家的千淘万漉，最终留下精妙的证明和美丽的定理，那是人类在数与形之间解密宇宙而书就的华章。人工智能（AI）打破了数学数千年的发展模式。",
-          "keyProgress": "回顾历史，每一次科学转型，都是机遇与风险并存。我们要持续加大基础科学的投入，支持自主研发数学科学专用模型，让科学家与AI一同发挥所长，只有这样做，我们才能和西方一争短长。如果中国学者无法正常使用最先进的模型，就像望远镜时代的望远镜只有别人能用，我们就落后了。我期待年轻学者能够在AI辅助下发展出自己的理论——这对中国学者是难得的机会。",
-          "whyItMatters": "“丘成桐撰文：2026，数学站在AI时代的十字路口”能帮助你判断这项能力是否已经进入工程、产品或商业场景，并据此调整技术选型、产品规划、学习重点或职业判断。",
-          "userRelevance": "如果你从事技术研发、教育研究、AI 产品、AI 技术，可以重点判断“丘成桐撰文：2026，数学站在AI时代的十字路口”是否已经具备产品落地、技术选型或业务合作价值。",
-          "whatToWatch": "接下来要看“丘成桐撰文：2026，数学站在AI时代的十字路口”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
-        },
-        "sourceLinks": [
-          {
-            "title": "新华网科技",
-            "url": "https://www.news.cn/tech/20261222/e2d71ed6cf0042ec9c9cde035b4099fb/c.html",
-            "sourceId": "xinhua-tech",
-            "publishedAt": "2026-12-22T00:00:00+08:00",
-            "language": "zh",
-            "originalLanguage": "zh",
-            "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-22T08:38:01.537Z",
-            "sourceMethod": "web",
-            "verificationStatus": "confirmed"
-          }
-        ],
-        "images": [
-          {
-            "url": "https://www.news.cn/tech/20261222/e2d71ed6cf0042ec9c9cde035b4099fb/20261222e2d71ed6cf0042ec9c9cde035b4099fb_4774bf9ae9e74b98b8c44282dca28ceb.jpg",
-            "sourceUrl": "https://www.news.cn/tech/20261222/e2d71ed6cf0042ec9c9cde035b4099fb/c.html"
-          },
-          {
-            "url": "https://www.news.cn/tech/20261222/e2d71ed6cf0042ec9c9cde035b4099fb/20261222e2d71ed6cf0042ec9c9cde035b4099fb_e9d1ed2ae27b42fabdb7cb73d96ee442.jpg",
-            "sourceUrl": "https://www.news.cn/tech/20261222/e2d71ed6cf0042ec9c9cde035b4099fb/c.html"
-          }
-        ],
-        "generatedAt": "2026-12-22T02:00:00.000Z"
-      },
-      {
-        "id": "draft-real-xinhua-tech-cxqd6c",
+        "id": "draft-real-xinhua-tech-a5uc8m",
         "title": "大模型付费能解决盈利难题吗",
         "oneLine": "趋势信号：人们在浙江省杭州市文三数字生活街区的AI黑科技市集上体验人工智能大模型。",
         "importance": "B",
@@ -429,7 +660,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-22T08:38:01.537Z",
+            "fetchedAt": "2026-12-23T08:31:49.539Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -440,343 +671,64 @@
             "sourceUrl": "https://www.news.cn/tech/20261222/ab553281cb194fc095386c6e42ead719/c.html"
           }
         ],
-        "generatedAt": "2026-12-22T02:00:00.000Z"
+        "generatedAt": "2026-12-23T02:00:00.000Z"
       },
       {
-        "id": "draft-real-xinhua-tech-ma04nj",
-        "title": "研究显示仿蜘蛛网设计有望提升机器人的触觉感知能力",
-        "oneLine": "趋势信号：一个国际研究团队近日在学术期刊《先进科学》上发表论文说，他们从蜘蛛网的结构中获得灵感，开发出能更准确识别触碰位置的柔性传感器，有望提升机器人的触觉感知能力。",
-        "importance": "B",
-        "credibility": "主流媒体",
-        "tags": [
-          "B",
-          "industry",
-          "technology",
-          "ai",
-          "product"
-        ],
-        "industries": [
-          "technologyEngineering",
-          "educationResearch",
-          "aiProduct",
-          "aiTechnology",
-          "productManagement",
-          "operationsGrowth"
-        ],
-        "section": "ai",
-        "body": {
-          "background": "研究团队已据此研制出仿蛛网结构的机器人指尖以及可用于覆盖机械臂的感知皮肤，利用导电水凝胶制作的类似传感器还能感知局部湿度和温度变化。研究人员表示，基于相关成果的蛛网仿生设计有望广泛应用于需要复杂触觉感知的工程场景。据介绍，园蛛是全球最常见的结网蜘蛛之一，它们能通过蛛网传递的信息判断猎物被捕获的位置。",
-          "keyProgress": "研究人员在传感器不同位置施加压力，并利用机器学习模型根据传感器反馈的信号判断形变位置。相比其他一些蜘蛛，园蛛所织的圆形蛛网基本结构较为简单，便于研究人员分析蛛网的几何结构如何影响信息传递。来自瑞士、英国和德国的研究人员利用导电聚合物，通过3D打印技术制作了4种不同结构的柔性传感器。其中一种采用简单的网格结构，一种由同心圆和从圆心向外辐射的线条组成，另外两种则根据真实园蛛网的照片进行三维建模，保留了蛛网不规则、不对称的结构特征。",
-          "whyItMatters": "“研究显示仿蜘蛛网设计有望提升机器人的触觉感知能力”能帮助你判断这项能力是否已经进入工程、产品或商业场景，并据此调整技术选型、产品规划、学习重点或职业判断。",
-          "userRelevance": "如果你从事技术研发、教育研究、AI 产品、AI 技术，可以重点判断“研究显示仿蜘蛛网设计有望提升机器人的触觉感知能力”是否已经具备产品落地、技术选型或业务合作价值。",
-          "whatToWatch": "接下来要看“研究显示仿蜘蛛网设计有望提升机器人的触觉感知能力”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
-        },
-        "sourceLinks": [
-          {
-            "title": "新华网科技",
-            "url": "https://www.news.cn/tech/20261222/e67a91267db2418a90bc87c9a4b1a7f6/c.html",
-            "sourceId": "xinhua-tech",
-            "publishedAt": "2026-12-22T00:00:00+08:00",
-            "language": "zh",
-            "originalLanguage": "zh",
-            "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-22T08:38:01.537Z",
-            "sourceMethod": "web",
-            "verificationStatus": "confirmed"
-          }
-        ],
-        "images": [],
-        "generatedAt": "2026-12-22T02:00:00.000Z"
-      },
-      {
-        "id": "draft-real-eol-education-1v4vu1v",
-        "title": "清华大学2026届就业数据：重要领域重点单位就业率超80%",
-        "oneLine": "最新进展：清华大学2026届就业数据：重要领域重点单位就业率超80%。",
-        "importance": "B",
-        "credibility": "待确认",
-        "tags": [
-          "B",
-          "industry",
-          "education",
-          "policy",
-          "china"
-        ],
-        "industries": [
-          "teacher",
-          "educationResearch",
-          "generalPublic"
-        ],
-        "section": "industry",
-        "body": {
-          "background": "》，公布2026届毕业生最新就业数据(统计截至2026年12月9日)。2026届清华毕业生国内重要领域重点单位就业率超过80%，赴国防科技工业单位就业人数保持高位同比2025年显著增加，赴制造业、能源业就业人数同比增长12.8%，连续七年持续增长，创历史新高。数据显示，清华毕业生国内重要领域重点单位就业率已连续17年保持在80%以上，2017至2026届就业人数最多的行业是：信息传输、软件和信息技术服务业，教育，科学研究和技术服务业。",
-          "keyProgress": "就业地区方面，2026届清华毕业生京外就业率超过50%，连续12年超过50%，赴西部和东北地区就业人数，相较2022年增长21.0%，赴西藏、青海、新疆就业人数，同比增长24%。本届签约人数名列前茅的单位有：华为、字节跳动、腾讯、阿里巴巴、国家电网、中核集团、中国南方电网、长鑫存储、航天科技。在出国(境)深造方面，数据显示，2026届清华毕业生出国(境)深造比例为6.0%，其中本科生出国(境)深造比例为12.9%，硕士生出国(境)深造比例为4.3%。近十年，清华毕业生平均出国(境)深造比例为9.2%，毕业后出国(境)深造的清华人，大多数已经在完成学业后回到祖国。",
-          "whyItMatters": "“清华大学2026届就业数据：重要领域重点单位就业率超80%”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
-          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“清华大学2026届就业数据：重要领域重点单位就业率超80%”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
-          "whatToWatch": "接下来要看“清华大学2026届就业数据：重要领域重点单位就业率超80%”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
-        },
-        "sourceLinks": [
-          {
-            "title": "中国教育在线要闻",
-            "url": "https://www.eol.cn/news/dongtai/202612/t20261222_2809845.shtml",
-            "sourceId": "eol-education",
-            "publishedAt": "2026-12-22T00:00:00+08:00",
-            "language": "zh",
-            "originalLanguage": "zh",
-            "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-22T08:38:09.602Z",
-            "sourceMethod": "web",
-            "verificationStatus": "pending"
-          }
-        ],
-        "images": [
-          {
-            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
-            "sourceUrl": "https://www.eol.cn/news/dongtai/202612/t20261222_2809845.shtml"
-          },
-          {
-            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
-            "sourceUrl": "https://www.eol.cn/news/dongtai/202612/t20261222_2809845.shtml"
-          },
-          {
-            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
-            "sourceUrl": "https://www.eol.cn/news/dongtai/202612/t20261222_2809845.shtml"
-          },
-          {
-            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
-            "sourceUrl": "https://www.eol.cn/news/dongtai/202612/t20261222_2809845.shtml"
-          },
-          {
-            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
-            "sourceUrl": "https://www.eol.cn/news/dongtai/202612/t20261222_2809845.shtml"
-          }
-        ],
-        "generatedAt": "2026-12-22T02:00:00.000Z"
-      },
-      {
-        "id": "draft-real-eol-education-1ezd6r9",
-        "title": "教育部公布2025—2026学年度本专科生国家奖学金获奖学生名单",
-        "oneLine": "政策变化：合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 教育部关于2025—2026学年度本专科生国家奖学金获奖学生名单的公告 教财函〔2026〕65号 根据《财政部 教育部 人力资源社会保障部 退役军人部 中央军委国防动员部关于印发〈学生资助资金管理办法〉的通知》(财教〔2021〕。",
-        "importance": "B",
-        "credibility": "待确认",
-        "tags": [
-          "B",
-          "industry",
-          "education",
-          "policy",
-          "china"
-        ],
-        "industries": [
-          "teacher",
-          "educationResearch",
-          "generalPublic"
-        ],
-        "section": "industry",
-        "body": {
-          "background": "合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 教育部关于2025—2026学年度本专科生国家奖学金获奖学生名单的公告 教财函〔2026〕65号 根据《财政部 教育部 人力资源社会保障部 退役军人部 中央军委国防动员部关于印发〈学生资助资金管理办法〉的通知》(财教〔2021〕310号)、《教育部 财政部关于印发〈本专科生国家奖学金评审办法〉的通知》(教财函〔2019〕105号)和《关于调整高等教育阶段和高中阶段国家奖助学金政策的通知》(财教〔2024〕181号)的相关规定，教育部、财政部联合成立了国家奖学金评审领导小组，设立了国家奖学金评审委员会，按照客观、公平、公正的原则，对各省(区、市)、计划单列市及新疆生产建设兵团教育部门，中央有关部门(单位)教育司(局)和教育部直属各高等学校报送。",
-          "keyProgress": "这条信息的核心变化围绕“教育部公布2025—2026学年度本专科生国家奖学金获奖学生名单”展开，后续需要重点确认适用学校、教师或学生范围，以及地方执行节奏。",
-          "whyItMatters": "“教育部公布2025—2026学年度本专科生国家奖学金获奖学生名单”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
-          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“教育部公布2025—2026学年度本专科生国家奖学金获奖学生名单”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
-          "whatToWatch": "接下来要看“教育部公布2025—2026学年度本专科生国家奖学金获奖学生名单”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
-        },
-        "sourceLinks": [
-          {
-            "title": "中国教育在线要闻",
-            "url": "https://www.eol.cn/news/yaowen/202612/t20261222_2809663.shtml",
-            "sourceId": "eol-education",
-            "publishedAt": "2026-12-22T00:00:00+08:00",
-            "language": "zh",
-            "originalLanguage": "zh",
-            "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-22T08:38:09.602Z",
-            "sourceMethod": "web",
-            "verificationStatus": "pending"
-          }
-        ],
-        "images": [
-          {
-            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
-            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261222_2809663.shtml"
-          },
-          {
-            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
-            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261222_2809663.shtml"
-          },
-          {
-            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
-            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261222_2809663.shtml"
-          },
-          {
-            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
-            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261222_2809663.shtml"
-          },
-          {
-            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
-            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261222_2809663.shtml"
-          }
-        ],
-        "generatedAt": "2026-12-22T02:00:00.000Z"
-      },
-      {
-        "id": "draft-real-eol-education-16izusi",
-        "title": "教育部：把劳动教育纳入人才培养全过程",
-        "oneLine": "政策变化：会议要求，要发挥各级党委教育工作领导小组统筹协调作用，压实工作责任、深化改革攻坚、统筹发展安全、加强宣传引导，以钉钉子精神持之以恒抓好劳动教育各项决策部署落地见效。",
-        "importance": "B",
-        "credibility": "待确认",
-        "tags": [
-          "B",
-          "industry",
-          "education",
-          "policy",
-          "china"
-        ],
-        "industries": [
-          "teacher",
-          "educationResearch",
-          "generalPublic"
-        ],
-        "section": "industry",
-        "body": {
-          "background": "坚持发挥劳动教育的综合育人作用，通过多种途径开展劳动教育，为青少年学生终身发展、幸福生活奠基。会议强调，要认真总结成效、准确把握形势，突出导向性、讲究科学性、体现时代性、提升协同性，切实增强开展劳动教育的责任感和紧迫感，推动新时代大中小学劳动教育提质增效。因地制宜开好课程，大力推进实施劳动任务清单，经常性开展劳动教育活动，让青少年爱上劳动、养成习惯、受益终身。",
-          "keyProgress": "建强教师队伍，拓展劳动实践场所，加强经费投入保障，确保劳动教育有序开展。合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 12月21日，全国大中小学劳动教育现场推进会在重庆召开。会议强调，要从落实党的教育方针、加快建设教育强国的战略高度，深刻认识劳动教育的重要育人价值，大力加强和改进新时代劳动教育，培养德智体美劳全面发展的社会主义建设者和接班人。教育部党组书记、部长怀进鹏出席会议并讲话，教育部党组成员、副部长王嘉毅主持会议。",
-          "whyItMatters": "“教育部：把劳动教育纳入人才培养全过程”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
-          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“教育部：把劳动教育纳入人才培养全过程”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
-          "whatToWatch": "接下来要看“教育部：把劳动教育纳入人才培养全过程”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
-        },
-        "sourceLinks": [
-          {
-            "title": "中国教育在线要闻",
-            "url": "https://www.eol.cn/news/yaowen/202612/t20261222_2809636.shtml",
-            "sourceId": "eol-education",
-            "publishedAt": "2026-12-22T00:00:00+08:00",
-            "language": "zh",
-            "originalLanguage": "zh",
-            "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-22T08:38:09.602Z",
-            "sourceMethod": "web",
-            "verificationStatus": "pending"
-          }
-        ],
-        "images": [
-          {
-            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
-            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261222_2809636.shtml"
-          },
-          {
-            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
-            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261222_2809636.shtml"
-          },
-          {
-            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
-            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261222_2809636.shtml"
-          },
-          {
-            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
-            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261222_2809636.shtml"
-          },
-          {
-            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
-            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261222_2809636.shtml"
-          }
-        ],
-        "generatedAt": "2026-12-22T02:00:00.000Z"
-      },
-      {
-        "id": "draft-real-cas-science-news-lsaaki",
-        "title": "综合孔径微波辐射计三阶量化信号处理与干扰检测研究获进展",
-        "oneLine": "趋势信号：综合孔径辐射计工作在受保护的被动频段，但地面无线业务的非法发射、带外泄漏仍会进入视场，少量污染样本即可在亮温中留下条纹或亮斑。",
+        "id": "draft-real-moe-cn-1kiuckp",
+        "title": "国务院学位委员会办公室（教育部学位管理与研究生教育司）负责人就《博士硕士学位授予点合格评估办法》答记者问",
+        "oneLine": "最新进展：国务院学位委员会办公室（教育部学位管理与研究生教育司）负责人就《博士硕士学位授予点合格评估办法》答记者问。",
         "importance": "B",
         "credibility": "官方来源",
         "tags": [
           "B",
           "industry",
-          "technology",
-          "education"
+          "education",
+          "policy",
+          "china"
         ],
         "industries": [
-          "technologyEngineering",
+          "teacher",
           "educationResearch",
-          "communicationsResearch"
+          "generalPublic"
         ],
         "section": "industry",
         "body": {
-          "background": "而三阶量化仅保留三态信息，波形被截断，统计特性改变，这些方法或无法计算，或性能明显下降，此前缺少针对三阶量化的专用检测方法。在外部强干扰（a）与弱干扰（b）不同情境下，剔除TPC标记受干扰样本前后的数据误差统计分布特性对比 基于三阶量化的实时重建毫米波亮温图像与观测场景照片对比近期，中国科学院国家空间科学中心团队提出尾部概率一致性（TPC）检测方法。",
-          "keyProgress": "团队进一步给出有限样本下该统计量均值与方差的解析表达，证明其近似无偏，并明确脉冲射频干扰在特定占空比下的检测盲区。L波段样机海洋校飞观测试验显示，剔除TPC标记样本后，亮温相对海面正向模型的偏差由59.65K降至0.57K，误差标准差由115.39K降至3.49K，正常状态误判率约0.27%。二者共同推动三阶量化信号处理技术体系向星上智能化处理发展，为低成本、规模化星载综合孔径辐射计及其在轨处理提供可行路径。该方法只需信号功率与三阶量化样本，无需恢复高精度采样，也不涉及峰度检测所需的高阶矩运算，可直接嵌入星上现有三阶量化相关处理流程。",
-          "whyItMatters": "“综合孔径微波辐射计三阶量化信号处理与干扰检测研究获进展”提供了一个具体的研究进展信号。它是否重要，要看实验指标、可复现性、开源材料和真实应用，而不能只看论文标题。",
-          "userRelevance": "如果你是博士生、通信研究人员或工程师，可以重点查看“综合孔径微波辐射计三阶量化信号处理与干扰检测研究获进展”的方法、实验条件和指标是否可复现；其他用户无需把单篇研究直接理解为成熟产品。",
-          "whatToWatch": "接下来要看“综合孔径微波辐射计三阶量化信号处理与干扰检测研究获进展”是否公开论文全文、代码或完整实验条件，以及是否得到独立复现和实际应用。"
+          "background": "近日，国务院学位委员会印发了《博士硕士学位授予点合格评估办法》（以下简称《办法》）。1.问：此次修订印发《办法》的背景是什么？《办法》是国务院学位委员会、省级学位委员会开展学位授予点合格评估工作的重要依据。",
+          "keyProgress": "本次对《办法》进行修订，主要是出于三方面考虑。二是落实《中华人民共和国学位法》要求。2025年1月《中华人民共和国学位法》正式实施，在立法目的中明确提出“保障学位质量”，并设专章作出细化规定，全面构建学位质量保障体系，对学位授予单位质量保障主体责任和外部质量监督等提出了要求，《办法》需对相关内容进行修改完善。三是完善博士硕士学位授予点评估机制。",
+          "whyItMatters": "“国务院学位委员会办公室负责人就博士硕士学位授予点合格评估办法答记者问”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“国务院学位委员会办公室负责人就博士硕士学位授予点合格评估办法答记者问”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“国务院学位委员会办公室负责人就博士硕士学位授予点合格评估办法答记者问”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
         },
         "sourceLinks": [
           {
-            "title": "中国科学院科研动态",
-            "url": "https://www.cas.cn/syky/202612/t20261221_5126807.shtml",
-            "sourceId": "cas-science-news",
-            "publishedAt": "2026-12-21T00:00:00+08:00",
+            "title": "教育部",
+            "url": "https://www.moe.gov.cn/jyb_xwfb/s271/202612/t20261223_1463447.html",
+            "sourceId": "moe-cn",
+            "publishedAt": "2026-12-23T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-22T08:37:59.078Z",
+            "fetchedAt": "2026-12-23T08:31:58.142Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
         ],
         "images": [
           {
-            "url": "https://www.cas.cn/syky/202612/W020261221352163751598.png",
-            "sourceUrl": "https://www.cas.cn/syky/202612/t20261221_5126807.shtml"
+            "url": "https://www.moe.gov.cn/images/scy_jyb_lgo_03.png",
+            "sourceUrl": "https://www.moe.gov.cn/jyb_xwfb/s271/202612/t20261223_1463447.html"
+          },
+          {
+            "url": "https://www.moe.gov.cn/images/red.png",
+            "sourceUrl": "https://www.moe.gov.cn/jyb_xwfb/s271/202612/t20261223_1463447.html"
           }
         ],
-        "generatedAt": "2026-12-22T02:00:00.000Z"
+        "generatedAt": "2026-12-23T02:00:00.000Z"
       },
       {
-        "id": "draft-real-cas-science-news-16pq4qk",
-        "title": "科研人员在120特斯拉下发现笼目量子磁体5/9分数磁化平台",
-        "oneLine": "最新进展：科研人员在120特斯拉下发现笼目量子磁体5/9分数磁化平台。",
-        "importance": "B",
-        "credibility": "官方来源",
-        "tags": [
-          "B",
-          "industry",
-          "technology",
-          "education"
-        ],
-        "industries": [
-          "technologyEngineering",
-          "educationResearch"
-        ],
-        "section": "industry",
-        "body": {
-          "background": "此前研究已在笼目磁体中观测到1/9和1/3磁化平台，但更高分数平台的实验探索受到磁场强度和测量技术的限制。单匝线圈通过瞬间释放巨大电流产生极端强磁场，磁场仅持续数微秒，且线圈在放电过程中会发生破坏。如此快速变化的磁场会产生强于样品磁化信号的背景感应电压，加之强烈的电磁干扰，给精确磁化测量带来困难。",
-          "keyProgress": "为解释这一现象，团队结合量子多体计算方法，建立包含不同交换相互作用的有效自旋模型。研究团队利用120特斯拉的超强破坏型磁场，首次在笼目量子磁体中观测到5/9分数磁化平台，并结合量子多体理论计算揭示奇特量子态的磁振子晶体特征，预测了可能存在的自旋超固态。笼目晶格由共顶点的三角形构成，具有独特的六角星形结构。笼目反铁磁体是探索量子自旋液体、分数磁化平台等新奇量子物态的重要体系。",
-          "whyItMatters": "“科研人员在120特斯拉下发现笼目量子磁体5/9分数磁化平台”提供了一个具体的研究进展信号。它是否重要，要看实验指标、可复现性、开源材料和真实应用，而不能只看论文标题。",
-          "userRelevance": "如果你从事科研、工程或正在攻读相关学位，可以重点查看“科研人员在120特斯拉下发现笼目量子磁体5/9分数磁化平台”的实验条件、指标和可复现性；其他用户可把它作为技术趋势背景了解。",
-          "whatToWatch": "接下来要看“科研人员在120特斯拉下发现笼目量子磁体5/9分数磁化平台”是否公开论文全文、代码或完整实验条件，以及是否得到独立复现和实际应用。"
-        },
-        "sourceLinks": [
-          {
-            "title": "中国科学院科研动态",
-            "url": "https://www.cas.cn/syky/202612/t20261221_5126801.shtml",
-            "sourceId": "cas-science-news",
-            "publishedAt": "2026-12-21T00:00:00+08:00",
-            "language": "zh",
-            "originalLanguage": "zh",
-            "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-22T08:37:59.078Z",
-            "sourceMethod": "web",
-            "verificationStatus": "confirmed"
-          }
-        ],
-        "images": [
-          {
-            "url": "https://www.cas.cn/syky/202612/W020261221613422378918.png",
-            "sourceUrl": "https://www.cas.cn/syky/202612/t20261221_5126801.shtml"
-          }
-        ],
-        "generatedAt": "2026-12-22T02:00:00.000Z"
-      },
-      {
-        "id": "draft-real-eol-education-4pcfne",
-        "title": "丘成桐：2026，数学站在AI时代的十字路口",
-        "oneLine": "最新进展：丘成桐：2026，数学站在AI时代的十字路口。",
+        "id": "draft-real-eol-education-u661m2",
+        "title": "西安市通报一批违法违规涉教育领域账号",
+        "oneLine": "政策变化：合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 为规范涉网上教育领域信息传播秩序，持续深化“双减”政策落地见效，坚决整治“自媒体”炒作渲染教育内卷、恶意制造升学焦虑、变相违规推介学科类培训等乱象，2026年以来，西安市网信、教育、公安等部门常态化开展教育领域网络乱象专项整治行。",
         "importance": "B",
         "credibility": "待确认",
         "tags": [
@@ -793,22 +745,22 @@
         ],
         "section": "industry",
         "body": {
-          "background": "机器有了逻辑推理能力，数学家利用它，在短短的时间内证明了一系列百年悬而未决的难题，其中包括黎曼猜想、希尔伯特第十六问题等等。合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 数学，是科学的支柱，是文明的精粹，是数学家的乐园。从欧几里得、欧拉、高斯、黎曼到今天，无数猜想和难题风起云涌，经过一代又一代数学家的千淘万漉，最终留下精妙的证明和美丽的定理，那是人类在数与形之间解密宇宙而书就的华章。",
-          "keyProgress": "人工智能(AI)打破了数学数千年的发展模式。回顾历史，每一次科学转型，都是机遇与风险并存。我们要持续加大基础科学的投入，支持自主研发数学科学专用模型，让科学家与AI一同发挥所长，只有这样做，我们才能和西方一争短长。如果中国学者无法正常使用最先进的模型，就像望远镜时代的望远镜只有别人能用，我们就落后了。",
-          "whyItMatters": "“丘成桐：2026，数学站在AI时代的十字路口”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
-          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“丘成桐：2026，数学站在AI时代的十字路口”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
-          "whatToWatch": "接下来要看“丘成桐：2026，数学站在AI时代的十字路口”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+          "background": "1.抖音账号“懂老师西安XX咨询”通过账号作品和直播频繁发布“无学区房摇号上名校”“名校避坑指南”等误导性不实信息，并以家长群、课程顾问微信等为线下培训机构引流招生，违反“双减”政策，扰乱网络信息传播秩序。3.抖音账号“西安升学X”、微信视频号“X老师升学团队”通过账号作品和直播频繁炒作教育话题，发布“犹豫的家长已错失良机”“西安幼升小彻底变天，第一批出局家长已诞生”等误导性信息，通过设立家长群和点对点加好友等方式为线下违规机构引流，违反“双减”政策，扰乱网络信息传播秩序。",
+          "keyProgress": "碑林区网信、教育部门对账号持有人董某进行联合约谈，依据《中华人民共和国义务教育法》《网络信息内容生态治理规定》及教育相关政策法规，对其予以批评教育，签订《遵规守法承诺书》，涉事账号作注销处理，线下关联机构已被责令停办并处罚款。2.抖音账号“XX爸爸(X老师)”通过账号作品和直播散布“成绩越好的孩子补课更多”“小升初提分最快的方式肯定是刷卷子”等教育内卷观念，歪曲解读小升初择校政策、升学路径，渲染升学焦虑，并以此为营销噱头，推介培训教材，为线下教培机构引流，违反“双减”政策，扰乱网络信息传播秩序。莲湖区网信、教育部门对账号持有人高某进行联合约谈，依据《中华人民共和国义务教育法》《网络信息内容生态治理规定》及教育相关政策法规，对其予以批评教育，签订《遵规守法承诺书》，责令清除全部违规信息，解散引流群。碑林区教育部门已责令线下关联机构停办并处罚款。",
+          "whyItMatters": "“西安市通报一批违法违规涉教育领域账号”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“西安市通报一批违法违规涉教育领域账号”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“西安市通报一批违法违规涉教育领域账号”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
         },
         "sourceLinks": [
           {
             "title": "中国教育在线要闻",
-            "url": "https://www.eol.cn/news/xueshu/hui/202612/t20261221_2809489.shtml",
+            "url": "https://www.eol.cn/news/yaowen/202612/t20261223_2810291.shtml",
             "sourceId": "eol-education",
-            "publishedAt": "2026-12-21T00:00:00+08:00",
+            "publishedAt": "2026-12-23T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-22T08:38:09.602Z",
+            "fetchedAt": "2026-12-23T08:31:58.089Z",
             "sourceMethod": "web",
             "verificationStatus": "pending"
           }
@@ -816,32 +768,280 @@
         "images": [
           {
             "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
-            "sourceUrl": "https://www.eol.cn/news/xueshu/hui/202612/t20261221_2809489.shtml"
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261223_2810291.shtml"
           },
           {
             "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
-            "sourceUrl": "https://www.eol.cn/news/xueshu/hui/202612/t20261221_2809489.shtml"
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261223_2810291.shtml"
           },
           {
             "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
-            "sourceUrl": "https://www.eol.cn/news/xueshu/hui/202612/t20261221_2809489.shtml"
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261223_2810291.shtml"
           },
           {
             "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
-            "sourceUrl": "https://www.eol.cn/news/xueshu/hui/202612/t20261221_2809489.shtml"
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261223_2810291.shtml"
           },
           {
             "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
-            "sourceUrl": "https://www.eol.cn/news/xueshu/hui/202612/t20261221_2809489.shtml"
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261223_2810291.shtml"
           }
         ],
-        "generatedAt": "2026-12-22T02:00:00.000Z"
+        "generatedAt": "2026-12-23T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-zfvvy5",
+        "title": "“2026中国教师队伍建设十大进展”发布",
+        "oneLine": "政策变化：《“2026中国教师队伍建设十大进展”发布》文件提出，强化教育家精神引领，实施教师发展行动计划。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "三、中办、国办印发基础教育高质量发展意见，“锻造高水平教师队伍”列入重点任务 12月，中共中央办公厅、国务院办公厅印发《关于深入推进基础教育高质量发展的意见》，将“锻造高水平教师队伍”列为5个方面重点任务之一。教育部深入落实全国教育大会精神，深刻研判教师队伍在层次、结构、能力等方面亟待破解的深层次问题，扎实开展教师队伍建设深度调研，摸清真实情况、找准真实问题，系统谋划实施教师发展行动计划，围绕教师发展体系建设与教师发展能力提升，提出构建教育家精神引领体系、高水平教师培养体系、教师终身发展支持体系、教师资源配置体系、教师职业保障体系的重要政策举措和重大工程项目，一体推进教师培养、培训、配置、保障全链条建设改革，加快教师队伍层次提级、结构优化、质量跃升、保障有力，培养造就新时代高水平教师队伍，为教育强国建设提供有力。",
+          "keyProgress": "合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 一年来，教师队伍建设在铸魂强师、培养培训、法治保障、待遇权益等方面取得系统性进展。为展现年度教师队伍建设成果，在教育部教师工作司指导下，中国教师报选出“2026中国教师队伍建设十大进展”，习近平总书记教师节前向全国广大教师和教育工作者致以节日祝贺和诚挚问候、教师法修订草案获国务院常务会议原则通过等十大事件入选。一年来，教师队伍建设在铸魂强师、培养培训、法治保障、待遇权益等方面取得系统性进展。习近平指出，长期以来，全国广大教师认真贯彻党的教育方针，躬耕教坛、传道授业，为党和国家事业发展作出了重要贡献。",
+          "whyItMatters": "“2026中国教师队伍建设十大进展发布”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“2026中国教师队伍建设十大进展发布”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“2026中国教师队伍建设十大进展发布”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/yaowen/202612/t20261223_2810237.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-23T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-23T08:31:58.089Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261223_2810237.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261223_2810237.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261223_2810237.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261223_2810237.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261223_2810237.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-23T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-1tv72p0",
+        "title": "学位授予点合格评估新规出台：评估结果与“双一流 建设、招生计划直接挂钩",
+        "oneLine": "政策变化：学位授予点评估标准和关键指标不低于最近一次周期性审核新增学位授予点申请基本条件，学位授予标准不低于学科评议组、专业学位教指委制定的学位基本要求。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 国务院学位委员会近日印发《博士硕士学位授予点合格评估办法》(学位〔2026〕25号)，自发布之日起实施，2020年11月印发的《学位授权点合格评估办法》同时废止。新增学位授予点获得资格满3年接受专项评估；党建思政、师德师风、考试招生、学术诚信等方面出现较大问题，受\"红黄牌\"提示，学位论文或实践成果抽检问题较多等情形，将加大核查力度并全部纳入抽评。",
+          "keyProgress": "新增的即时合格评估依托国家人才供需对接大数据平台等已有数据，对在师资队伍、师德师风、招生就业、培养过程、学术诚信、学位授予、学位论文或实践成果等方面存在严重问题的学位授予点\"触发式\"启动评估，不增加单位填报负担。国务院学位委员会关于印发《博士硕士学位授予点合格评估办法》的通知 各省、自治区、直辖市学位委员会，新疆生产建设兵团学位委员会，军队学位委员会： 现将第九届国务院学位委员会第4次全体会议审议通过的《博士硕士学位授予点合格评估办法》印发给你们，请遵照执行。博士硕士学位授予点合格评估办法 第一条为保证学位与研究生教育质量，做好博士硕士学位授予点合格评估(以下简称合格评估)工作，加快建立科技发展、国家战略需求牵引的学科专业设置调整机制和人才培养模式，依据《中华人民共和国高等教育法》、《中华人民共和国学位法》，制定本办法。第四条博士学位授予点合格评估由国务院教育行政部门组织实施。",
+          "whyItMatters": "“学位授予点合格评估新规出台：评估结果与双一流 建设、招生计划直接挂钩”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“学位授予点合格评估新规出台：评估结果与双一流 建设、招生计划直接挂钩”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“学位授予点合格评估新规出台：评估结果与双一流 建设、招生计划直接挂钩”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/yaowen/202612/t20261223_2810097.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-23T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-23T08:31:58.089Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261223_2810097.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261223_2810097.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261223_2810097.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261223_2810097.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261223_2810097.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-23T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-zvtted",
+        "title": "教育部党组学习贯彻习近平总书记对高校思想政治工作重要指示和全国高校思想政治工作会议精神，研究部署贯彻落实工作",
+        "oneLine": "政策变化：全国高校思想政治工作会议对学习贯彻习近平总书记重要指示精神提出要求，对加强和改进高校思想政治工作作出部署。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 12月22日，教育部党组书记、部长怀进鹏主持召开党组会，传达学习习近平总书记对高校思想政治工作的重要指示精神和全国高校思想政治工作会议精神，就学习宣传贯彻落实工作进行部署。会议指出，习近平总书记的重要指示，高屋建瓴、精辟深邃，具有很强的政治性、指导性、针对性，对党的十八大以来高校思想政治工作取得明显成效给予肯定，为新征程上做好高校思想政治工作指明了前进方向、提供了根本遵循。教育系统要认真学习领会，切实把思想和行动统一到习近平总书记重要指示和党中央决策部署上来。",
+          "keyProgress": "要提高政治站位，深入学习宣传贯彻习近平总书记重要指示精神，与习近平总书记关于教育的重要论述特别是在2016年全国高校思想政治工作会议上的重要讲话一体学习领会，加强宣传阐释，推动入脑入心。要强化责任落实，坚持任务清单化、责任具体化、进度节点化，加强协同联动，健全学校家庭社会协同育人机制，持续跟踪问效，形成部署、推进、督查、反馈工作闭环。会议要求，各地各高校要迅速掀起学习宣传热潮，学深悟透、融会贯通，从聚焦主题主线、拓展工作格局、筑牢安全底线、建强教师队伍、夯实基层基础等五个方面重点着力，以“钉钉子”精神抓好落实，努力开创高校思想政治工作新局面，推动高等教育高质量创新发展。会议强调，学习宣传贯彻习近平总书记关于高校思想政治工作的重要指示精神和全国高校思想政治工作会议精神，是当前和今后一个时期的重要政治任务。",
+          "whyItMatters": "“教育部党组学习贯彻习近平总书记对高校思想政治工作重要指示和全国高校思想政治工作会议精神”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“教育部党组学习贯彻习近平总书记对高校思想政治工作重要指示和全国高校思想政治工作会议精神”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“教育部党组学习贯彻习近平总书记对高校思想政治工作重要指示和全国高校思想政治工作会议精神”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/yaowen/202612/t20261223_2810074.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-23T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-23T08:31:58.089Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261223_2810074.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261223_2810074.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261223_2810074.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261223_2810074.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261223_2810074.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-23T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-v3s7a0",
+        "title": "把思想政治工作贯穿高校办学治校全过程",
+        "oneLine": "政策变化：以改革试点为牵引 加快塑造立德树人新格局 上海市委教育工作领导小组 2016年全国高校思想政治工作会议召开以来，上海深入落实习近平总书记坚持把立德树人作为中心环节，把思想政治工作贯穿教育教学全过程的重要指示要求，全面学习贯彻习近平总书记关于教育的重要论述以及考察上海重要讲话精神，开展“三全育人”“大。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "打造教学研究体系和集体教研制度，开展示范课程、教学名师、骨干团队建设，推动校校有精品、课课有特色。加快构建数智思政体系，发布高校通用思政教育智能体，推动“易班”网络社区向智能化思政枢纽迭代升级，深化全市高校人工智能赋能思政探索。将思政课教师、辅导员、心理健康教师队伍建设要求纳入高校分类评价体系、民办高校年检指标，依托市级基地滚动开展思政骨干研训。",
+          "keyProgress": "实施上海高校思政课建设内涵式发展工程，建强以习近平新时代中国特色社会主义思想为核心内容的思政课课程体系，建成一批“概论课”金课，开设95门“专论课”、65门“个论课”。一体推进教案优化、教师赋能、教法精进改革，创新打造1200余个理实融合的高质量思政课教学案例。聚焦党的诞生地等主题，建立跨学段集体备课机制，推动高校马克思主义学院与区教育部门全面共建。强化心理健康教育，依托市委教育工作领导小组设立专项工作机制，15家委办局协同推动10项重点攻关任务落地见效。",
+          "whyItMatters": "“把思想政治工作贯穿高校办学治校全过程”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“把思想政治工作贯穿高校办学治校全过程”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“把思想政治工作贯穿高校办学治校全过程”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202612/t20261223_2111556794.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2026-12-23T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-23T08:32:00.111Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261223_2111556794.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261223_2111556794.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202612/t20261223_2111556794.html"
+          }
+        ],
+        "generatedAt": "2026-12-23T02:00:00.000Z"
       }
     ],
-    "estimatedReadMinutes": 25,
+    "estimatedReadMinutes": 31,
     "pageCount": 3,
-    "topCardId": "draft-real-xinhua-world-183laqf",
-    "generatedAt": "2026-12-22T02:00:00.000Z",
+    "topCardId": "draft-real-xinhua-world-1dgkef9",
+    "generatedAt": "2026-12-23T02:00:00.000Z",
     "pushSlots": [
       "08:30",
       "12:30",
@@ -850,26 +1050,29 @@
     "edition": "morning",
     "editionLabel": "晨报",
     "coverageWindow": {
-      "start": "2026-12-21T00:00:00+08:00",
-      "end": "2026-12-22T10:00:00+08:00"
+      "start": "2026-12-22T00:00:00+08:00",
+      "end": "2026-12-23T10:00:00+08:00"
     },
     "editionCardIds": [
-      "draft-real-xinhua-world-183laqf",
-      "draft-real-xinhua-world-1vifqnf",
-      "draft-real-mofcom-trade-145zc39",
-      "draft-real-xinhua-world-1yetq0b",
-      "draft-real-xinhua-world-kx3o5",
-      "draft-real-mem-cn-14aq2nu",
-      "draft-cluster-real-xinhua-tech-kbhlxf",
-      "draft-real-xinhua-tech-ft2eu4",
-      "draft-real-xinhua-tech-cxqd6c",
-      "draft-real-xinhua-tech-ma04nj",
-      "draft-real-eol-education-1v4vu1v",
-      "draft-real-eol-education-1ezd6r9",
-      "draft-real-eol-education-16izusi",
-      "draft-real-cas-science-news-lsaaki",
-      "draft-real-cas-science-news-16pq4qk",
-      "draft-real-eol-education-4pcfne"
+      "draft-real-xinhua-world-1dgkef9",
+      "draft-real-xinhua-world-4ifkh7",
+      "draft-real-mofcom-trade-976atm",
+      "draft-real-mofcom-trade-13vzqea",
+      "draft-real-xinhua-world-1sfzyjp",
+      "draft-cluster-real-xinhua-world-1eyynyj",
+      "draft-real-mem-cn-1hkf7cc",
+      "draft-real-mem-cn-okemug",
+      "draft-real-mem-cn-ot0atw",
+      "draft-real-xinhua-tech-1pfmr7",
+      "draft-cluster-real-xinhua-tech-gd1m82",
+      "draft-cluster-real-xinhua-tech-lzf839",
+      "draft-real-xinhua-tech-a5uc8m",
+      "draft-real-moe-cn-1kiuckp",
+      "draft-real-eol-education-u661m2",
+      "draft-real-eol-education-zfvvy5",
+      "draft-real-eol-education-1tv72p0",
+      "draft-real-eol-education-zvtted",
+      "draft-real-jyb-education-v3s7a0"
     ],
     "carriedCardIds": []
   }

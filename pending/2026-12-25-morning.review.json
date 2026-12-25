@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T09:17:36.167Z",
+  "status": "review",
+  "reviewMode": "generated",
+  "candidateSha256": "949a36509a88c7a4d2f89d7c0f63ce68444a519a5ab2831bf80a704781053c64",
+  "counts": {
+    "cards": 17,
+    "pages": 3,
+    "rawItems": 189,
+    "freshCandidates": 85,
+    "publishableCards": 27,
+    "reviewableCards": 8,
+    "rejectedCards": 46,
+    "blockers": 0,
+    "warnings": 10
+  },
+  "findings": [
+    {
+      "level": "warning",
+      "code": "translation-failures",
+      "message": "有 142 条英文或多语言候选没有完成中文化，当前翻译通道为 openai-compatible；这些候选已从最终日报排除。"
+    },
+    {
+      "level": "warning",
+      "code": "source-fetch-failures",
+      "message": "有 12 个来源抓取失败，需要确认是否影响当天覆盖面。"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "官方或主流媒体正文较短，但来源和事实可追溯，需要人工确认是否保留。",
+      "cardId": "draft-real-xinhua-world-183igv2",
+      "cardTitle": "巴基斯坦总理下令对自杀式爆炸袭击展开调查"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文信息量有限，需要确认是否足以支持卡片结论。",
+      "cardId": "draft-real-xinhua-world-1x8nwl5",
+      "cardTitle": "伊朗革命卫队称两艘油轮在霍尔木兹海峡触雷爆炸"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文信息量有限，需要确认是否足以支持卡片结论。",
+      "cardId": "draft-real-xinhua-world-mml912",
+      "cardTitle": "伊拉克领海内油轮连遭无人机袭击 损失数亿美元"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文信息量有限，需要确认是否足以支持卡片结论。",
+      "cardId": "draft-real-xinhua-world-1ysdigw",
+      "cardTitle": "外交部：美方应立即停止对古巴的武力威胁"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文信息量有限，需要确认是否足以支持卡片结论。",
+      "cardId": "draft-real-xinhua-world-qbwzq5",
+      "cardTitle": "外交部：欢迎南非重返G20合作并继续发挥建设性作用"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "官方或主流媒体正文较短，但来源和事实可追溯，需要人工确认是否保留。",
+      "cardId": "draft-real-xinhua-tech-9r4zq3",
+      "cardTitle": "创意微视频｜中国机器人2026：这一年有多忙？"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "官方或主流媒体正文较短，但来源和事实可追溯，需要人工确认是否保留。",
+      "cardId": "draft-real-xinhua-tech-1nqc2hf",
+      "cardTitle": "人形机器人有了全国标准化技术组织"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文信息量有限，需要确认是否足以支持卡片结论。",
+      "cardId": "draft-real-eol-education-1kzkf6i",
+      "cardTitle": "北京16所高校获批学位授予资格自主审核单位"
+    }
+  ]
+}

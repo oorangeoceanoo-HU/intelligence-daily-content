@@ -1,0 +1,364 @@
+{
+  "schemaVersion": 2,
+  "publishedAt": "2026-12-27T02:00:00.000Z",
+  "issue": {
+    "id": "daily-public-2026-12-27",
+    "date": "2026-12-27",
+    "userId": "public",
+    "cards": [
+      {
+        "id": "draft-real-xinhua-world-750aw7",
+        "title": "伊朗称数艘油轮在霍尔木兹海峡触雷起火",
+        "oneLine": "政策变化：视台报道，伊朗海军26日发表声明说，一艘“违规”油轮当天凌晨在霍尔木兹海峡东部水域触雷起火。",
+        "importance": "S",
+        "credibility": "主流媒体",
+        "tags": [
+          "S",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "伊朗海军的声明说，涉事油轮无视伊方此前发出的警告和有关规定，在进入霍尔木兹海峡东部“禁区”后触雷起火。伊朗伊斯兰革命卫队海军同日发表声明说，两艘“违规”油轮当天上午在海峡西部水域触雷爆炸起火。声明还说，25日晚至26日凌晨，共有3艘“违规”油轮触雷起火。",
+          "keyProgress": "声明警告，任何企图破坏霍尔木兹海峡安全的行为都将造成“无法挽回的后果”。革命卫队海军的声明说，两艘油轮试图在美军战机掩护下经霍尔木兹海峡走私石油，在海峡西部水域触雷爆炸起火。声明警告，霍尔木兹海峡全域处于革命卫队海军管控之下。",
+          "whyItMatters": "“霍尔木兹海峡局势”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在伊朗、霍尔木兹海峡，“霍尔木兹海峡局势”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看霍尔木兹海峡实际通航量、油价和保险成本是否继续变化，以及美伊双方是否出现新的正式行动。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261226/32efa91bd8764d67bc6716b54c7d156e/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-26T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-27T08:29:14.371Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-27T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-1cxvwz8",
+        "title": "古巴各界反对美国对古军事威胁",
+        "oneLine": "政策变化：《古巴各界反对美国对古军事威胁》声明要求尊重古巴人民不受威胁、有尊严地安宁生活的权利。",
+        "importance": "A",
+        "credibility": "主流媒体",
+        "tags": [
+          "A",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "古巴保卫革命委员会、古巴工人中央工会和古巴共产主义青年联盟近日分别发表声明，反对美国对古巴军事威胁。声明说，数十年来，古巴人民一直承受着美国的经济和政治压力，日常生活受到影响，国家发展也受到阻碍。与此同时，古巴有权在遭受侵略时自卫。",
+          "keyProgress": "古巴共产主义青年联盟25日在社交媒体发表声明，谴责美国对古巴实施多维度战争。声明说，美国对古巴家庭实施集体惩罚，包括能源封锁、心理战和持续不断的军事干预威胁。美国长期对古巴实施经济、金融封锁和贸易禁运。据美国媒体近日披露，美国政府正加紧谋划对古巴实施军事打击或秘密袭击。",
+          "whyItMatters": "“古巴各界反对美国对古军事威胁”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在美国，“古巴各界反对美国对古军事威胁”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“古巴各界反对美国对古军事威胁”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261227/fafbdf1ec7334bc59326421c73f0cfa3/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-27T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-27T08:29:14.371Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-27T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-ehook0",
+        "title": "丹麦国防部：将组建新巡逻部队加强格陵兰岛防务",
+        "oneLine": "政策变化：哥本哈根消息：丹麦国防部26日说，丹麦与其自治领地格陵兰岛达成协议，将组建一支新的巡逻部队，以加强格陵兰岛的防务和应急保障能力。",
+        "importance": "A",
+        "credibility": "主流媒体",
+        "tags": [
+          "A",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "据丹麦国防部网站消息，这支巡逻部队将首先在格陵兰岛东部塔西拉克地区开展试点，主要承担侦查、报告、巡逻、搜救、维护主权以及基础设施维护和应急物资储备等任务。进行后续评估后，这支部队可能转为常设部队，其部署范围或将扩大至格陵兰岛其他地区。丹麦国防大臣耶珀·布鲁斯表示，这支新部队将充分发挥当地人员熟悉地理环境和自然条件的优势，担当“耳目”，增强偏远地区的防务和应急保障能力。",
+          "keyProgress": "该协议修订了美国与丹麦1951年签署的防务协定，允许美国在格陵兰岛设立新的防务区域，以及升级相关设施和扩大军事行动。美国总统特朗普2025年重返白宫以来，多次扬言要得到格陵兰岛。这导致美国与丹麦等欧洲国家关系进一步紧张。今年9月22日，美国、丹麦及格陵兰岛在纽约联合国总部签署协议。",
+          "whyItMatters": "“丹麦国防部：将组建新巡逻部队加强格陵兰岛防务”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在事发地区，“丹麦国防部：将组建新巡逻部队加强格陵兰岛防务”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“丹麦国防部：将组建新巡逻部队加强格陵兰岛防务”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261227/33cb0ec9aaf24d8a939199241b685aad/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-27T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-27T08:29:14.371Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-27T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-u5ev87",
+        "title": "也门政府军与胡塞武装激战致数十人死亡",
+        "oneLine": "政策变化：亚丁消息：也门政府官员25日说，也门政府军与也门胡塞武装当天在该国西南部塔伊兹市外围地区持续激战，已造成双方数十人死亡。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "这名不愿公开姓名的当地政府官员告诉新华社记者，政府军与胡塞武装当天在塔伊兹省首府塔伊兹市东南部山区的多个地点爆发激烈战斗，目前交火仍在持续，自当天早晨以来已造成双方数十人死亡。该官员说，双方在部分地区使用轻武器展开近距离交火。此外，胡塞武装还对一些居民区和村庄实施了猛烈炮击。",
+          "keyProgress": "当地居民告诉新华社记者，由于胡塞武装炮击塔伊兹市东南部多个街区，已有数十户家庭开始逃离家园。此外，也门政府军塔伊兹军区当天发表声明说，战机对塔伊兹市西部和东部战线的胡塞武装军事目标发动多轮空袭。据也门政府方面消息，胡塞武装自今年10月以来持续围困塔伊兹市，从该市外围多个地区发动猛烈攻势，企图夺取这座由政府军控制的城市。2014年，也门胡塞武装夺取首都萨那，也门政府被迫迁至南部城市亚丁。",
+          "whyItMatters": "“也门政府军与胡塞武装激战致数十人死亡”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在也门，“也门政府军与胡塞武装激战致数十人死亡”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“也门政府军与胡塞武装激战致数十人死亡”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261226/ad3d781d56dc49fa9eb301c013b1100c/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-26T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-27T08:29:14.371Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-27T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-vm1e84",
+        "title": "防卫预算激增 日本扩军路线愈加清晰",
+        "oneLine": "政策变化：就在新年度预算案出台一周前的18日，日本政府刚刚通过了新版“安保三文件”，提出进一步强化远程攻击能力、持续作战能力，强调“新型作战方式”，鼓动经济界、学界等参与防卫建设，被指反映出推动构建“总体战体制”的意图。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "其中，重要的武器采购包括，为强化情报收集及警戒监视能力采购大型无人机，开始采购最大射程据称可达1500公里的“能力加强型12式地对舰导弹”的空射版本等。装备研发方面的主要项目包括，为强化所谓“反击能力”即“对敌基地攻击能力”，列入219亿日元用于开发可从潜艇发射的高超音速导弹；为建造搭载导弹垂直发射系统的潜艇，列入433亿日元用于相关设施的调研和建设；",
+          "keyProgress": "此外，预算案为试制使用人工智能技术的“战术AI卫星”列入85亿日元，为打造以人工智能技术帮助指挥人员快速决策的系统列入290亿日元等，以适配所谓“新型作战方式”。日本首相高市早苗在25日的记者会上声称，新年度预算案通过刺激经济增长确保实施政策所需的财源，维持了“财政的可持续性”。日本《朝日新闻》社论批评，高市政权大幅增加防卫费及增长型投资，却将资金来源的希望寄托在不确定的税收收入上，“这种预算编制方式十分鲁莽”。分析人士指出，高市政权此番大幅增加防卫费，推动军力朝着进攻性、实战性、扩张性方向发展，或导致国内经济和财政面临更加严峻的局面，与此同时严重威胁地区和平稳定，终将害己害人。",
+          "whyItMatters": "“防卫预算激增 日本扩军路线愈加清晰”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在日本，“防卫预算激增 日本扩军路线愈加清晰”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“防卫预算激增 日本扩军路线愈加清晰”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261226/1392695c53a14b5885dd692c1b8f5d30/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-26T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-27T08:29:14.371Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.news.cn/world/20261226/1392695c53a14b5885dd692c1b8f5d30/202612261392695c53a14b5885dd692c1b8f5d30_57e1952605c041a9a785abf1cf462f00.JPG",
+            "sourceUrl": "https://www.news.cn/world/20261226/1392695c53a14b5885dd692c1b8f5d30/c.html"
+          },
+          {
+            "url": "https://www.news.cn/world/20261226/1392695c53a14b5885dd692c1b8f5d30/202612261392695c53a14b5885dd692c1b8f5d30_dc5d9779d3464fbb941bc5fdadf32362.JPG",
+            "sourceUrl": "https://www.news.cn/world/20261226/1392695c53a14b5885dd692c1b8f5d30/c.html"
+          }
+        ],
+        "generatedAt": "2026-12-27T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-1e00w6z",
+        "title": "韩国启动核潜艇建造程序",
+        "oneLine": "政策变化：韩国总统李在明26日在社交媒体上宣布，韩国已启动核动力潜艇建造程序，将通过落实相关预算，着手展开详细的设计工作。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "根据此前韩美两国元首达成的协议，美方已同意韩国将核材料用于潜艇建造。李在明称，韩国可以凭借自主技术建造核动力潜艇。目前，韩美双方正就从美国引进潜艇燃料用浓缩铀的相关程序进行协商。",
+          "keyProgress": "2025年11月，李在明宣布韩美敲定两国关税和国家安全磋商成果文件“联合事实清单”。根据该清单，韩美通过协商，就共同推进韩国建造核动力潜艇事宜达成一致。",
+          "whyItMatters": "“韩国启动核潜艇建造程序”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在韩国，“韩国启动核潜艇建造程序”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“韩国启动核潜艇建造程序”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261226/4fe03115dc004c9baaa123c7a49e5f31/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-26T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-27T08:29:14.371Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-27T02:00:00.000Z"
+      },
+      {
+        "id": "draft-cluster-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-kok5sp",
+        "title": "对比全球重要城市和10年消费数据 如何突破消费增长瓶颈——创造更多“必须来上海”的理由 2026-12-27 今日上海",
+        "oneLine": "政策变化：2015年到2024年的10年间，上海居民消费年均支出中，这一类的占比出现了明显增长，增幅达26.9%，在相关统计类目中位于前列，且增长较为稳定。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "local",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "localLife",
+          "generalPublic",
+          "operationsGrowth"
+        ],
+        "section": "local",
+        "body": {
+          "background": "上海市统计局近日公布了最新消费数据。11月，上海社会消费品零售总额1427.92亿元，同比增长4.8%，结束此前连续7个月的同比下降，明显高于全国同期0.5%的增速。11月底，英国都市生活媒体《Time Out》首次发布&ldquo;全球20个最佳购物城市&rdquo;榜单，上海排在第一，力压伦敦、东京、纽约。",
+          "keyProgress": "一座常住人口近2500万、人均地区生产总值超过3万美元的超大型城市，未来还有多少消费潜力可挖？根据国家统计局相关标准，&ldquo;其他用品及服务&rdquo;涵盖未被其他消费类别单独归纳的多种商品和服务，其中包括美容、婚介等与个性化需求、生活品质相关的细分消费场景。这一现象并非上海独有，部分成熟国际大都市的实际消费增长面临压力，商品零售与服务消费的表现也出现了明显分化。纽约州审计长办公室数据显示，2025&mdash;2026销售税年度，纽约市零售业应税销售额较疫情前的2019&mdash;2020年度名义增长23.3%，但扣除通胀后仍低约1%；",
+          "whyItMatters": "“对比全球重要城市和10年消费数据 如何突破消费增长瓶颈——创造更多必须来上海的理由 2026”可能改变个人办事、出行、公共服务或行业规则。提前确认适用范围和生效时间，可以减少信息滞后带来的判断偏差。",
+          "userRelevance": "作为中国居民，你需要留意“对比全球重要城市和10年消费数据 如何突破消费增长瓶颈——创造更多必须来上海的理由 2026”是否改变办事、出行或公共服务规则；如果你从事本地生活、运营增长，还应关注行业执行细则。",
+          "whatToWatch": "接下来要看“对比全球重要城市和10年消费数据 如何突破消费增长瓶颈——创造更多必须来上海的理由 2026”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "直辖市·上海本地公开信息",
+            "url": "https://www.shanghai.gov.cn/nw4411/20261227/f11896b7e4fb40b29cbb7f799411eaef.html",
+            "sourceId": "city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7",
+            "publishedAt": "2026-12-27T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-27T08:32:02.417Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          },
+          {
+            "title": "直辖市·上海本地公开信息",
+            "url": "https://www.shanghai.gov.cn/nw4411/20261227/2aa17bf3a0c242e2960f8299a625955c.html",
+            "sourceId": "city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7",
+            "publishedAt": "2026-12-27T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-27T08:32:02.417Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-27T02:00:00.000Z"
+      }
+    ],
+    "estimatedReadMinutes": 10,
+    "pageCount": 1,
+    "topCardId": "draft-real-xinhua-world-750aw7",
+    "generatedAt": "2026-12-27T02:00:00.000Z",
+    "pushSlots": [
+      "08:30",
+      "12:30",
+      "21:30"
+    ],
+    "edition": "morning",
+    "editionLabel": "晨报",
+    "coverageWindow": {
+      "start": "2026-12-26T00:00:00+08:00",
+      "end": "2026-12-27T10:00:00+08:00"
+    },
+    "editionCardIds": [
+      "draft-real-xinhua-world-750aw7",
+      "draft-real-xinhua-world-1cxvwz8",
+      "draft-real-xinhua-world-ehook0",
+      "draft-real-xinhua-world-u5ev87",
+      "draft-real-xinhua-world-vm1e84",
+      "draft-real-xinhua-world-1e00w6z",
+      "draft-cluster-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-kok5sp"
+    ],
+    "carriedCardIds": []
+  }
+}

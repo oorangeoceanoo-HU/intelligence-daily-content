@@ -42,7 +42,52 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-27T09:00:15.088Z",
+            "fetchedAt": "2026-12-27T09:41:11.529Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-27T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-mofcom-trade-198q9eq",
+        "title": "商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问",
+        "oneLine": "政策变化：问：我们注意到，商务部于今年3月27日对美国“破坏全球产供链”和“阻碍绿色产品贸易”发起两起贸易壁垒调查，请问目前两案调查情况如何？",
+        "importance": "S",
+        "credibility": "官方来源",
+        "tags": [
+          "S",
+          "industry",
+          "world",
+          "china",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "ecommerceRetail",
+          "consumerBrand"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "立案后，商务部依照有关法律规定，公平、公正、公开地开展调查。截至目前，两案调查已如期完成，商务部已依法得出最终调查结论，将适时公布。答：依据《中华人民共和国对外贸易法》和《对外贸易壁垒调查规则》有关规定，针对美相关对华两起301调查，商务部于今年3月27日宣布对等发起两起贸易壁垒调查，并于9月27日延期3个月至12月27日。",
+          "keyProgress": "学习宣传贯彻党的二十大精神 国家层面海外综合服务平台 提振消费专项行动 政策集成和综合解读专栏 优化营商环境-国际贸易专题 外资企业问题诉求收集办理 国际消费中心城市培育建设 丝路电商——电子商务国际合作 《区域全面经济伙伴关系协定》（RCEP） 市场运行与流通发展服务平台 2025年度网站工作年度报表",
+          "whyItMatters": "“商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在事发地区，“商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问”是否出现更细的城市、行业、平台或企业数据，以及这一变化能否连续保持。"
+        },
+        "sourceLinks": [
+          {
+            "title": "商务部新闻发布",
+            "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_71915829fd744129b16e8ee9f9dd8a51.html",
+            "sourceId": "mofcom-trade",
+            "publishedAt": "2026-12-27T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-27T09:41:14.035Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -86,7 +131,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-27T09:00:15.088Z",
+            "fetchedAt": "2026-12-27T09:41:11.529Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -130,7 +175,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-27T09:00:15.088Z",
+            "fetchedAt": "2026-12-27T09:41:11.529Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -174,7 +219,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-27T09:00:15.088Z",
+            "fetchedAt": "2026-12-27T09:41:11.529Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -218,7 +263,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-27T09:00:15.088Z",
+            "fetchedAt": "2026-12-27T09:41:11.529Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -271,7 +316,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-27T09:00:15.088Z",
+            "fetchedAt": "2026-12-27T09:41:11.529Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -314,7 +359,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-27T09:02:28.304Z",
+            "fetchedAt": "2026-12-27T09:43:26.617Z",
             "sourceMethod": "web",
             "verificationStatus": "pending"
           },
@@ -326,16 +371,74 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2026-12-27T09:02:28.304Z",
+            "fetchedAt": "2026-12-27T09:43:26.617Z",
             "sourceMethod": "web",
             "verificationStatus": "pending"
           }
         ],
         "images": [],
         "generatedAt": "2026-12-27T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-stats-cn-data-1jq4urn",
+        "title": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
+        "oneLine": "经营环境信号：1 — 11 月份，全国规模以上工业企业实现利润总额 74548.5 亿元，同比增长 14.8% （按可比口径计算，详见附注二）。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "industry",
+          "china",
+          "consumer",
+          "operations"
+        ],
+        "industries": [
+          "operationsGrowth",
+          "consumerBrand",
+          "financeInvestment",
+          "ecommerceRetail",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "发生营业成本 111.69 万亿元，增长 6.2% ；3. 营业成本：指企业从事销售商品、提供劳务和让渡资产使用权等生产经营活动发生的实际成本。以及外购或委托加工完成验收入库用于销售的各种商品。",
+          "keyProgress": "1 — 11 月份，规模以上工业企业中，国有控股企业实现利润总额 22676.9 亿元，同比增长 12.1% ；股份制企业实现利润总额 57958.6 亿元，增长 19.6% ；外商及港澳台投资企业实现利润总额 16289.6 亿元，增长 0.6% ；私营企业实现利润总额 19825.7 亿元，增长 8.8% 。",
+          "whyItMatters": "“2026年1—11月份全国规模以上工业企业利润增长14.8%”反映了需求、成本或市场节奏的一次变化。它不一定马上改变日常生活，但会影响选品、定价、投放、库存和内容方向。",
+          "userRelevance": "如果你从事运营增长、消费品牌、金融投资、电商零售，“2026年1—11月份全国规模以上工业企业利润增长14.8%”可用于观察需求和成本变化，并辅助定价、选品、投放或经营节奏判断。",
+          "whatToWatch": "接下来要看“2026年1—11月份全国规模以上工业企业利润增长14.8%”是否出现更细的城市、行业、平台或企业数据，以及这一变化能否连续保持。"
+        },
+        "sourceLinks": [
+          {
+            "title": "国家统计局数据发布",
+            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
+            "sourceId": "stats-cn-data",
+            "publishedAt": "2026-12-27T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-27T09:41:31.780Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.stats.gov.cn/sj/zxfb/202612/W020261227313787562476_ORIGIN.png",
+            "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html"
+          },
+          {
+            "url": "https://www.stats.gov.cn/sj/zxfb/202612/W020261227313787788362_ORIGIN.png",
+            "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html"
+          },
+          {
+            "url": "https://www.stats.gov.cn/sj/zxfb/202612/W020261227313787941016_ORIGIN.png",
+            "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html"
+          }
+        ],
+        "generatedAt": "2026-12-27T02:00:00.000Z"
       }
     ],
-    "estimatedReadMinutes": 10,
+    "estimatedReadMinutes": 13,
     "pageCount": 1,
     "topCardId": "draft-real-xinhua-world-750aw7",
     "generatedAt": "2026-12-27T02:00:00.000Z",
@@ -352,12 +455,14 @@
     },
     "editionCardIds": [
       "draft-real-xinhua-world-750aw7",
+      "draft-real-mofcom-trade-198q9eq",
       "draft-real-xinhua-world-1cxvwz8",
       "draft-real-xinhua-world-ehook0",
       "draft-real-xinhua-world-u5ev87",
       "draft-real-xinhua-world-vm1e84",
       "draft-real-xinhua-world-1e00w6z",
-      "draft-cluster-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-kok5sp"
+      "draft-cluster-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-kok5sp",
+      "draft-real-stats-cn-data-1jq4urn"
     ],
     "carriedCardIds": []
   }

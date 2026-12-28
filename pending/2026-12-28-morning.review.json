@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T09:47:40.337Z",
+  "status": "review",
+  "reviewMode": "generated",
+  "candidateSha256": "f9c87f7a30ffac48d74557dc4cd5e594a3138526c032ba62fb6c00903b7085aa",
+  "counts": {
+    "cards": 15,
+    "pages": 3,
+    "rawItems": 95,
+    "freshCandidates": 54,
+    "publishableCards": 15,
+    "reviewableCards": 9,
+    "rejectedCards": 30,
+    "blockers": 0,
+    "warnings": 11
+  },
+  "findings": [
+    {
+      "level": "warning",
+      "code": "translation-failures",
+      "message": "有 62 条英文或多语言候选没有完成中文化，当前翻译通道为 openai-compatible；这些候选已从最终日报排除。"
+    },
+    {
+      "level": "warning",
+      "code": "source-fetch-failures",
+      "message": "有 10 个来源抓取失败，需要确认是否影响当天覆盖面。"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "官方或主流媒体正文较短，但来源和事实可追溯，需要人工确认是否保留。",
+      "cardId": "draft-real-xinhua-world-158n1gl",
+      "cardTitle": "美国加州枪击已造成6人受伤"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文信息量有限，需要确认是否足以支持卡片结论。",
+      "cardId": "draft-cluster-real-xinhua-world-1i6hebs",
+      "cardTitle": "美媒称特朗普在海湖庄园指挥对古巴军事打击"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "官方或主流媒体正文较短，但来源和事实可追溯，需要人工确认是否保留。",
+      "cardId": "draft-cluster-real-xinhua-world-9cvms",
+      "cardTitle": "新华图讯丨媒体称美国军方已对古巴发动军事打击"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文信息量有限，需要确认是否足以支持卡片结论。",
+      "cardId": "draft-cluster-real-xinhua-world-1ryxmep",
+      "cardTitle": "塞尔维亚“学生再次获胜”公民团体宣布萨伊契奇赢得总统选举"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文信息量有限，需要确认是否足以支持卡片结论。",
+      "cardId": "draft-real-xinhua-world-jypyrp",
+      "cardTitle": "外交部：敦促美方认真倾听各方合理诉求"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "官方或主流媒体正文较短，但来源和事实可追溯，需要人工确认是否保留。",
+      "cardId": "draft-real-xinhua-world-gld5xi",
+      "cardTitle": "沙特主导联军称吉达一输电站遭也门胡塞武装袭击"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "官方或主流媒体正文较短，但来源和事实可追溯，需要人工确认是否保留。",
+      "cardId": "draft-real-xinhua-tech-12ozuq",
+      "cardTitle": "广西柳州：第5000台工业人形机器人下线"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "原文篇幅较短且不是官方或主流来源，需要发布前复核。",
+      "cardId": "draft-cluster-real-eol-education-hvm649",
+      "cardTitle": "教师法修订草案提请全国人大常委会初次审议"
+    },
+    {
+      "level": "warning",
+      "code": "card-needs-human-review",
+      "message": "一句话导读偏短，可能没有讲清楚核心事实。",
+      "cardId": "draft-real-eol-education-8uoevu",
+      "cardTitle": "中国矿业大学成立“太空采矿研究院”"
+    }
+  ]
+}

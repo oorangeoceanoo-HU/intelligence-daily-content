@@ -1,0 +1,864 @@
+{
+  "schemaVersion": 2,
+  "publishedAt": "2026-12-31T02:00:00.000Z",
+  "issue": {
+    "id": "daily-public-2026-12-31",
+    "date": "2026-12-31",
+    "userId": "public",
+    "cards": [
+      {
+        "id": "draft-real-xinhua-world-oyimmb",
+        "title": "伊朗革命卫队称两艘油轮在霍尔木兹海峡爆炸起火",
+        "oneLine": "风险提醒：伊朗伊斯兰革命卫队海军30日发表声明说，当天凌晨以来，两艘“违规”油轮在霍尔木兹海峡水域爆炸起火。",
+        "importance": "S",
+        "credibility": "主流媒体",
+        "tags": [
+          "S",
+          "mustKnow",
+          "risk",
+          "industry",
+          "world",
+          "policy",
+          "disaster"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "risk",
+        "body": {
+          "background": "声明说，两艘油轮试图经霍尔木兹海峡南部未经许可的航线走私石油，其中一艘在海峡东部靠近阿曼穆桑代姆半岛的水域发生爆炸，另一艘在海峡西部水域发生爆炸。任何与美军合作、经霍尔木兹海峡走私石油的行为都将承担后果，且不限于违规行为发生地。声明警告油轮所有者及航运公司，该海峡仍处于革命卫队控制之下。",
+          "keyProgress": "伊朗革命卫队称两艘油轮在霍尔木兹海峡爆炸起火。伊朗革命卫队称两艘油轮在霍尔木兹海峡爆炸起火",
+          "whyItMatters": "“霍尔木兹海峡局势”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
+          "userRelevance": "对于“霍尔木兹海峡局势”，如果你近期计划前往事发地区或与当地有工作、家人联系，需要留意后续预警；没有直接联系时，可把它作为区域风险背景了解。",
+          "whatToWatch": "接下来要看“霍尔木兹海峡局势”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261230/0e4e817e4193477a80891647c4ed4e8f/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-30T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-31T09:05:14.093Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-31T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-47wzog",
+        "title": "俄国防部宣布新年期间特别军事行动全线临时停火",
+        "oneLine": "政策变化：特别军事行动区域内的俄联合部队集群指挥部已下达命令，要求在上述时间段内确保整条接触线全面停火，并停止对乌克兰领土纵深的打击。",
+        "importance": "A",
+        "credibility": "主流媒体",
+        "tags": [
+          "A",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "俄国防部此前宣布，三轮节日停火时间分别为莫斯科时间2026年12月24日零时1分至26日零时1分、2026年12月31日零时1分至2027年1月2日零时1分、2027年1月6日零时1分至8日零时1分。俄罗斯国防部12月31日凌晨通报说，自当天零时1分至2027年1月2日零时1分，俄军在特别军事行动的整条交火线上实施临时停火。通报说，俄武装力量最高统帅决定，俄方将在对乌特别军事行动区域实施停火，停火时间为莫斯科时间2026年12月31日零时1分至2027年1月2日零时1分（北京时间2026年12月31日5时1分至2027年1月2日5时1分）。",
+          "keyProgress": "停火期间，俄武装力量将在乌克兰全境停止一切炮击、导弹袭击、空袭，停止使用各类远程高精度武器和无人机。通报还说，如果乌克兰武装力量在特别军事行动区域内违反停火规定，或试图攻击俄方居民区与设施，俄武装力量将予以回应。俄乌在首轮节日停火期间互指对方破坏停火。",
+          "whyItMatters": "“俄国防部宣布新年期间特别军事行动全线临时停火”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在事发地区，“俄国防部宣布新年期间特别军事行动全线临时停火”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“俄国防部宣布新年期间特别军事行动全线临时停火”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261231/b4a57845f32443e6bf527070a7de56bb/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-31T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-31T09:05:14.093Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-31T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-1vj2n9t",
+        "title": "几内亚比绍改组过渡政府 现总理留任",
+        "oneLine": "政策变化：比绍消息：几内亚比绍总统府30日发布通报说，过渡总统奥尔塔·因塔阿当天颁布总统令，对过渡政府内阁进行改组，免去14名部长职务，现任总理伊利迪奥·维埃拉·特留任。",
+        "importance": "A",
+        "credibility": "主流媒体",
+        "tags": [
+          "A",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "根据总统令，此前担任几内亚比绍驻冈比亚大使的路易斯·多明戈斯·卡马拉·德巴罗斯出任外交、国际合作与侨务部长。同月26日，在选举结果公布前，几比军方宣布“全面掌控”国家权力，解除时任总统乌马罗·西索科·恩巴洛的职务。司法与人权部长、自然资源部长、能源部长、农业与农村发展部长等也被更换。",
+          "keyProgress": "国防部长、内政与公共秩序部长以及经济、计划与区域一体化部长等留任。总统令说，此次内阁改组旨在维护政府稳定，增强政治包容性，提高政府落实过渡时期各项重点任务的能力。举行自由、公正、透明、包容和可信的总统和议会选举，是国家政治过渡的重要目标，也是恢复正常宪政和民主秩序的必要条件。2025年11月23日，几内亚比绍举行总统和议会选举。",
+          "whyItMatters": "“几内亚比绍改组过渡政府 现总理留任”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在事发地区，“几内亚比绍改组过渡政府 现总理留任”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“几内亚比绍改组过渡政府 现总理留任”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261231/d2ebfaa3b2064b7ab057e68c9ac88e8d/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-31T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-31T09:05:14.093Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-31T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-13ve82e",
+        "title": "年终报道丨亚欧：冲突下寻和平 变局中拓合作",
+        "oneLine": "最新进展：年终报道丨亚欧：冲突下寻和平 变局中拓合作。",
+        "importance": "A",
+        "credibility": "主流媒体",
+        "tags": [
+          "A",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "在百年变局加速演进的背景下，求和平、促合作、谋发展是亚欧地区国家的共同愿望，加强区域联通、务实协作的步伐不会停歇。黑海发生多起商船遇袭事件，两国的港口设施都遭到破坏，导致粮食和能源出口受阻，冲突外溢效应持续显现。新华社发 俄乌邻国白俄罗斯多次表示，白方并非冲突参与方，致力于推动停火，但在波罗的海和加里宁格勒局势趋紧背景下不得不加强备战。",
+          "keyProgress": "在乌克兰危机和西方加大对俄制裁的背景下，跨里海国际运输走廊货运量急剧上升，但外高加索三国卷入大国博弈的风险也明显增大。今年前11个月，中俄贸易额达2717.96亿美元，超过去年全年规模，同比增长33.4%。新华社记者郝建伟摄 初秋时分，上合组织峰会在吉尔吉斯斯坦首都比什凯克举行，中方宣布成立中国－上合组织口岸经济合作中心、基础教育合作中心，未来3年联合实施100个科技合作项目等务实倡议。中国已成为中亚各国第一大贸易伙伴，今年前10个月贸易额达964亿美元，同比增长9%。",
+          "whyItMatters": "“年终报道丨亚欧：冲突下寻和平 变局中拓合作”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在事发地区，“年终报道丨亚欧：冲突下寻和平 变局中拓合作”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“年终报道丨亚欧：冲突下寻和平 变局中拓合作”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20261231/b654c20cad384e2a92179032a9e9db9b/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2026-12-31T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-31T09:05:14.093Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.news.cn/world/20261231/b654c20cad384e2a92179032a9e9db9b/20261231b654c20cad384e2a92179032a9e9db9b_f48232f4a0d0415095a4b9a260486f9d.JPG",
+            "sourceUrl": "https://www.news.cn/world/20261231/b654c20cad384e2a92179032a9e9db9b/c.html"
+          },
+          {
+            "url": "https://www.news.cn/world/20261231/b654c20cad384e2a92179032a9e9db9b/20261231b654c20cad384e2a92179032a9e9db9b_a5df4929dbd0493cb60262cd7a4f5858.JPG",
+            "sourceUrl": "https://www.news.cn/world/20261231/b654c20cad384e2a92179032a9e9db9b/c.html"
+          },
+          {
+            "url": "https://www.news.cn/world/20261231/b654c20cad384e2a92179032a9e9db9b/20261231b654c20cad384e2a92179032a9e9db9b_c05e239bc42a4f71a1037ba79a056334.JPG",
+            "sourceUrl": "https://www.news.cn/world/20261231/b654c20cad384e2a92179032a9e9db9b/c.html"
+          },
+          {
+            "url": "https://www.news.cn/world/20261231/b654c20cad384e2a92179032a9e9db9b/20261231b654c20cad384e2a92179032a9e9db9b_762c51dc8d044786bdb0eaeb98b015b8.JPG",
+            "sourceUrl": "https://www.news.cn/world/20261231/b654c20cad384e2a92179032a9e9db9b/c.html"
+          }
+        ],
+        "generatedAt": "2026-12-31T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-tech-1pnzai0",
+        "title": "正视AI陪伴玩具的痛点",
+        "oneLine": "趋势信号：近来，生成式人工智能推动AI陪伴玩具加速发展。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "industry",
+          "technology",
+          "ai",
+          "product"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch",
+          "aiProduct",
+          "aiTechnology",
+          "productManagement",
+          "operationsGrowth"
+        ],
+        "section": "ai",
+        "body": {
+          "background": "不过，也有研究指出，若过度使用AI陪伴玩具，儿童的情感认知会发生错位，疏离真实人际交往。完善数据隐私监管，明确儿童对话记录的采集边界，禁止将其用于商业画像或精准营销。此类产品以大模型为支撑，能持续对话、记住用户信息，也能根据儿童的情绪状态和交流习惯作出回应。",
+          "keyProgress": "推动AI陪伴玩具产业健康发展，不仅关乎儿童与未成年人的身心健康，也关乎产业自身的可持续未来。AI陪伴玩具经历了从“功能消费”到“情感伙伴”的产品转型。随着大模型落地，行业进入“AI智能体时代”，企业将智能硬件、人格化AI、情绪服务与社群体系深度融合，打造可养成、有记忆、有温度的数字互动生命体。情感陪伴是AI陪伴玩具的核心功能，主要体现在两方面。",
+          "whyItMatters": "“正视AI陪伴玩具的痛点”能帮助你判断这项能力是否已经进入工程、产品或商业场景，并据此调整技术选型、产品规划、学习重点或职业判断。",
+          "userRelevance": "如果你从事技术研发、教育研究、AI 产品、AI 技术，可以重点判断“正视AI陪伴玩具的痛点”是否已经具备产品落地、技术选型或业务合作价值。",
+          "whatToWatch": "接下来要看“正视AI陪伴玩具的痛点”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网科技",
+            "url": "https://www.news.cn/tech/20261231/db6f079a92ef4a588ea7866c79d0040a/c.html",
+            "sourceId": "xinhua-tech",
+            "publishedAt": "2026-12-31T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-31T09:05:14.768Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-31T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-tech-k3hm0t",
+        "title": "推动模型与芯片协同进化",
+        "oneLine": "最新进展：推动模型与芯片协同进化。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "industry",
+          "technology",
+          "ai",
+          "product"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch",
+          "aiProduct",
+          "aiTechnology",
+          "productManagement",
+          "operationsGrowth"
+        ],
+        "section": "ai",
+        "body": {
+          "background": "“人工智能+”能否快速普及，很大程度上取决于现有算力能否以可承受的成本支撑海量场景持续运行。智能密度是指模型在单位计算开销下所能达到的智能水平，可以理解为“每一分算力换来多少智能”。当前，国内开源模型团队正与多家国产芯片企业建立联合适配机制，围绕算子优化、精度适配和软件协同开展工作。",
+          "keyProgress": "模型技术的进步为破解这一难题提供了新的思路。一方面，通过压缩模型、优化算法和改进软件适配，可让同一块芯片承载更多任务。另一方面，利用人工智能辅助芯片设计和性能优化，能推动芯片更好适应模型需求。模型与芯片由单向适配走向双向促进，正在成为“模芯云用”协同创新的重要内容，也为夯实“人工智能+”基础支撑开辟了新路径。",
+          "whyItMatters": "“推动模型与芯片协同进化”能帮助你判断这项能力是否已经进入工程、产品或商业场景，并据此调整技术选型、产品规划、学习重点或职业判断。",
+          "userRelevance": "如果你从事技术研发、教育研究、AI 产品、AI 技术，可以重点判断“推动模型与芯片协同进化”是否已经具备产品落地、技术选型或业务合作价值。",
+          "whatToWatch": "接下来要看“推动模型与芯片协同进化”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网科技",
+            "url": "https://www.news.cn/tech/20261231/4cb176f8094c4f20b72ace761792aecf/c.html",
+            "sourceId": "xinhua-tech",
+            "publishedAt": "2026-12-31T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-31T09:05:14.768Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-31T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-tech-1lb01nl",
+        "title": "AI产业强劲拉动全球投资贸易",
+        "oneLine": "最新进展：AI产业强劲拉动全球投资贸易。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "industry",
+          "technology",
+          "ai",
+          "product"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch",
+          "aiProduct",
+          "aiTechnology",
+          "productManagement",
+          "operationsGrowth"
+        ],
+        "section": "ai",
+        "body": {
+          "background": "国际货币基金组织10月发布《世界经济展望报告》估算，若AI加快普及，配套投资相应跟进，短期内全球经济增速最多可比基准预测高出0.3个百分点。而且，中国主张AI应秉持以人为本、向上向善理念，让AI成为促进共同繁荣、维护共同安全的重要动力源，赋能千行百业，广泛开展国际合作，帮助全球南方国家加强能力建设、弥合数智鸿沟，促进可持续发展，携手构建公正合理的全球人工智能治理体系。今年11月，工业和信息化部等6部门正式公布第二批领航级智能工厂培育名单，34家工厂入选，这34家工厂全员劳动生产率平均提升34.4%。",
+          "keyProgress": "（新华社发） 当前，新一轮科技革命和产业变革加速演进，人工智能（AI）成为引领未来的战略性技术。放眼全球，如何把AI的技术突破转化为各行各业生产率的持续提升，已成为关系世界经济中长期增长的重要课题。2026年，AI产业已成为拉动全球投资和贸易增长的重要力量，其影响正从科技前沿走向经济主战场。英伟达、美国开放人工智能研究中心（OpenAI）、深度求索（DeepSeek）等企业正是这一轮增长最集中的体现。",
+          "whyItMatters": "“AI产业强劲拉动全球投资贸易”能帮助你判断这项能力是否已经进入工程、产品或商业场景，并据此调整技术选型、产品规划、学习重点或职业判断。",
+          "userRelevance": "如果你从事技术研发、教育研究、AI 产品、AI 技术，可以重点判断“AI产业强劲拉动全球投资贸易”是否已经具备产品落地、技术选型或业务合作价值。",
+          "whatToWatch": "接下来要看“AI产业强劲拉动全球投资贸易”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网科技",
+            "url": "https://www.news.cn/tech/20261230/e6f6f9c56c7b49bc8dd5172e5743e297/c.html",
+            "sourceId": "xinhua-tech",
+            "publishedAt": "2026-12-30T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-31T09:05:14.768Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.news.cn/tech/20261230/e6f6f9c56c7b49bc8dd5172e5743e297/20261230e6f6f9c56c7b49bc8dd5172e5743e297_202612309c10fd76acf24d3eac4ce1fe6b3e3990.png",
+            "sourceUrl": "https://www.news.cn/tech/20261230/e6f6f9c56c7b49bc8dd5172e5743e297/c.html"
+          }
+        ],
+        "generatedAt": "2026-12-31T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-tech-10plypj",
+        "title": "2027年，人工智能将走向何方",
+        "oneLine": "趋势信号：2026年，人工智能（AI）不断拓展能力边界，攻克多个长期悬而未决的数学难题，自主执行复杂任务的能力显著增强。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "industry",
+          "technology",
+          "ai",
+          "product"
+        ],
+        "industries": [
+          "technologyEngineering",
+          "educationResearch",
+          "aiProduct",
+          "aiTechnology",
+          "productManagement",
+          "operationsGrowth"
+        ],
+        "section": "ai",
+        "body": {
+          "background": "与此同时，网络安全、就业冲击、训练数据短缺等问题也日益受到关注。英国《自然》杂志近日刊文，列出了多位研究人员对未来一年AI发展趋势作出的预测。多家国际媒体和研究机构近期也相继发布相关报道和前瞻报告。",
+          "keyProgress": "在即将到来的2027年，AI将走向何方？AI有望在机器人、理论物理学等领域取得新进展，甚至实现模型的自主迭代升级，但其发展面临的风险与挑战也不容忽视。过去几年，AI的应用主要集中在聊天机器人和软件层面。美国斯坦福大学计算机科学家萨扬·德布·萨卡尔认为，2027年将是AI进一步应用于机器人的一年。",
+          "whyItMatters": "“2027年，人工智能将走向何方”能帮助你判断这项能力是否已经进入工程、产品或商业场景，并据此调整技术选型、产品规划、学习重点或职业判断。",
+          "userRelevance": "如果你从事技术研发、教育研究、AI 产品、AI 技术，可以重点判断“2027年，人工智能将走向何方”是否已经具备产品落地、技术选型或业务合作价值。",
+          "whatToWatch": "接下来要看“2027年，人工智能将走向何方”是否有更多可靠来源、量产或应用进展，以及它会不会从单点消息发展成持续趋势。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网科技",
+            "url": "https://www.news.cn/tech/20261230/15d49fb173a048a3aaffa5635d5077f1/c.html",
+            "sourceId": "xinhua-tech",
+            "publishedAt": "2026-12-30T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-31T09:05:14.768Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2026-12-31T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-16z9bi8",
+        "title": "这一年，习近平总书记多次对教育工作作出重要指示，鼓舞激励教育战线奋力建设教育强国",
+        "oneLine": "政策变化：习近平总书记的期许，生动诠释了促进学生全面发展、落实立德树人根本任务的实践要求，彰显出对育人大势的深邃考量。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "3月23日，习近平总书记走进校园，来到初一(2)班，同一线师生亲切交谈，了解课堂教学开展情况。6月，《教育发展“十五五”规划》印发，“落实战略任务”的第一部分即“塑造立德树人新格局”，部署5项重点任务。”广东省东莞市松山湖实验中学附属东坑镇第三小学学生张毅晨非常享受课间时长增加5分钟的欢乐，“我很喜欢投篮和攀岩，15分钟的课间，给我很多新的体验和挑战。",
+          "keyProgress": "对高校思想政治工作，强调实施新时代立德树人工程，努力培养合格的社会主义建设者和接班人。围绕铸魂育人，各地依托大中小学思政课一体化建设，推出一批“时政微课”、红色研学实践线路，推动党的创新理论进教材、进课堂、进头脑，把思政小课堂同社会大课堂结合起来，引导青少年树立正确价值取向。教育部持续推进义务教育优质均衡、县中振兴，面向随迁子女、留守儿童、残疾儿童健全入学保障，推动各地着力缩小城乡、区域、校际差距，牢牢守住教育公平底线。紧扣这一部署，教育部持续推动基础学科、新兴学科、交叉学科建设走深走实。",
+          "whyItMatters": "“这一年，习近平总书记多次对教育工作作出重要指示，鼓舞激励教育战线奋力建设教育强国”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“这一年，习近平总书记多次对教育工作作出重要指示，鼓舞激励教育战线奋力建设教育强国”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“这一年，习近平总书记多次对教育工作作出重要指示，鼓舞激励教育战线奋力建设教育强国”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/yaowen/202612/t20261231_2812698.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-31T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-31T09:05:21.606Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261231_2812698.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261231_2812698.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261231_2812698.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261231_2812698.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261231_2812698.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-31T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-nyp9uo",
+        "title": "郑庆华同志任北京理工大学党委书记",
+        "oneLine": "政策变化：《郑庆华同志任北京理工大学党委书记》12月31日，北京理工大学召开教师干部会议。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 日前，中央批准：郑庆华同志任北京理工大学党委书记，不再担任同济大学党委书记职务。受中央组织部领导同志委派，中央组织部有关干部局负责同志到会宣布中央决定并讲话，工业和信息化部党组成员、副部长谢远生同志，北京市委常委、组织部部长李成林同志出席会议并讲话。郑庆华，1969年1月出生，研究生，工学博士，中共党员，教授、中国工程院院士。",
+          "keyProgress": "曾任西安交通大学副校长、常务副校长(正局级)，同济大学校长(副部长级)、党委副书记，同济大学党委书记(副部长级)。② 本站注明稿件来源为其他媒体的文/图等稿件均为转载稿，本站转载出于非商业性的教育和科研之目的，并不意味着赞同其观点或证实其内容的真实性。如转载稿涉及版权等问题，请作者在两周内速来电或来函联系。",
+          "whyItMatters": "“郑庆华同志任北京理工大学党委书记”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“郑庆华同志任北京理工大学党委书记”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“郑庆华同志任北京理工大学党委书记”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/dongtai/gxrs/202612/t20261231_2812590.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-31T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-31T09:05:21.606Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/dongtai/gxrs/202612/t20261231_2812590.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/dongtai/gxrs/202612/t20261231_2812590.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/dongtai/gxrs/202612/t20261231_2812590.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/dongtai/gxrs/202612/t20261231_2812590.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/dongtai/gxrs/202612/t20261231_2812590.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-31T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-1hvy52a",
+        "title": "《大学与学科》入编《中文核心期刊要目总览》2026年版",
+        "oneLine": "政策变化：合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 近日，北京大学图书馆发布《中文核心期刊要目总览》2026年版(即第11版)。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "《大学与学科》入编《中文核心期刊要目总览》之高等教育类的核心期刊。《大学与学科》(季刊)创刊于2020年，是由教育部主管，教育部学位与研究生教育发展中心、北京大学联合主办的综合性教育类学术期刊。杂志坚持学术性、政策性、实践性和国际性的办刊定位，关注我国大学发展与学科建设的理论、政策与实践问题，积极推动学术发展与创新。",
+          "keyProgress": "杂志常设理论研究、学科建设、治理与发展、人才培养、评估与监测、典型案例、比较与借鉴等栏目。同时，聚焦重点议题，适时开设专栏、出版专刊。② 本站注明稿件来源为其他媒体的文/图等稿件均为转载稿，本站转载出于非商业性的教育和科研之目的，并不意味着赞同其观点或证实其内容的真实性。如转载稿涉及版权等问题，请作者在两周内速来电或来函联系。",
+          "whyItMatters": "“大学与学科入编中文核心期刊要目总览2026年版”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“大学与学科入编中文核心期刊要目总览2026年版”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“大学与学科入编中文核心期刊要目总览2026年版”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/yaowen/202612/t20261231_2812544.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-31T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-31T09:05:21.606Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261231_2812544.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261231_2812544.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261231_2812544.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261231_2812544.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261231_2812544.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-31T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-moe-cn-1k969j4",
+        "title": "人工智能赋能高等教育变革创新主题活动举行",
+        "oneLine": "政策变化：怀进鹏要求，要结合国家高等教育智慧教育平台深化应用，积极拥抱人工智能，同时开展负责任的人工智能应用、研发和政策规范建设，促进人工智能向上向善。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "怀进鹏指出，在教育转型发展的关键时期，要深入推进国家教育数字化战略行动，建强用好国家智慧教育公共服务平台，扩大优质教育资源受益面，运用人工智能助力教育变革。活动正式发布国家高等教育智慧教育平台2.0。教育部第四季度教育数字化活动暨人工智能赋能高等教育变革创新主题活动在京举行，围绕深入实施国家教育数字化战略行动、建强用好国家高等教育智慧教育平台、推动人工智能赋能高等教育变革创新进行部署。",
+          "keyProgress": "要深入思考未来课堂、未来学习和未来创新，通过实践探索不断提高认知，推动人工智能更好赋能教育。要加强人工智能赋能高校科学研究和工程技术创新，探索科学智能中心建设，推动教育教学、科技创新和服务社会有机集成，在交叉学科发展、知识成果转化等方面发挥更大作用。要推动教育工作者、应用开发者和企业共同研究负责任的人工智能应用机制，引导学生提出真问题、思考真问题、研究真问题，培养学生独立思考、独立判断和独立解决问题的能力。教育部党组书记、部长怀进鹏出席活动并讲话。",
+          "whyItMatters": "“人工智能赋能高等教育变革创新主题活动举行”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“人工智能赋能高等教育变革创新主题活动举行”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“人工智能赋能高等教育变革创新主题活动举行”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "教育部",
+            "url": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202612/t20261230_1464518.html",
+            "sourceId": "moe-cn",
+            "publishedAt": "2026-12-30T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-31T09:05:26.296Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.moe.gov.cn/images/scy_jyb_lgo_03.png",
+            "sourceUrl": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202612/t20261230_1464518.html"
+          },
+          {
+            "url": "http://www.moe.gov.cn/images/red.png",
+            "sourceUrl": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202612/t20261230_1464518.html"
+          }
+        ],
+        "generatedAt": "2026-12-31T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-eol-education-glzzjh",
+        "title": "2026年度中国高等教育改革十大标识性概念发布",
+        "oneLine": "政策变化：政策深意：2026年6月，国务院依据《中华人民共和国国民经济和社会发展第十五个五年规划纲要》和《教育强国建设规划纲要(2024—2035年)》，印发《教育发展“十五五”规划》(国发〔2026〕19号，以下简称《规划》)，明确2030年教育强国建设取得显著成效、高质量教育体系基本建成的目标。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "12月28日，中国人民大学评价研究中心在中国人民大学文化大厦举办“2026年高等教育强国监测指数及高等教育改革标识性概念研讨会”，发布“2026年度中国高等教育改革十大标识性概念”。评价研究中心研究员蒋玲、杜嫱分别介绍研究进展、发布遴选结果。在现代化步伐稳步加快、人口结构急剧变化、人工智能深度发展以及教育综合改革持续推进的时代背景下，“十五五”教育规划须以中国教育现代化为引领，紧扣高质量发展主题，以综合改革为根本动力，着力突破观念、体制、能力、资源等多重瓶颈，全面提升我国教育的综合实力、国际竞争力和全球影响力。",
+          "keyProgress": "合作邮箱：bianji@eol.cn 官方微信ID：eoleoleol 2026年是“十五五”规划开局之年，也是加快建设教育强国、推动高等教育高质量发展的关键一年。随后，与会专家围绕高等教育强国监测指数及高等教育改革标识性概念展开深入研讨。中国人民大学评价研究中心执行主任、教育学院院长周光礼作总结发言。《规划》围绕塑造立德树人新格局、强化教育对科技和人才的支撑作用、全面提升教育公共服务质量和水平、培养造就高水平教师队伍、扩大高水平教育对外开放等5个方面，部署23项重点任务。",
+          "whyItMatters": "“2026年度中国高等教育改革十大标识性概念发布”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“2026年度中国高等教育改革十大标识性概念发布”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“2026年度中国高等教育改革十大标识性概念发布”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育在线要闻",
+            "url": "https://www.eol.cn/news/yaowen/202612/t20261230_2812262.shtml",
+            "sourceId": "eol-education",
+            "publishedAt": "2026-12-30T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-31T09:05:21.606Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/arrow.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261230_2812262.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/images/ad/2017_img/phone.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261230_2812262.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2020/newzsgk.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261230_2812262.shtml"
+          },
+          {
+            "url": "https://img.eol.cn/e_images/gk/2023/zsky2023.jpg",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261230_2812262.shtml"
+          },
+          {
+            "url": "https://www.eol.cn/e_images/index/2018/acabridge.png",
+            "sourceUrl": "https://www.eol.cn/news/yaowen/202612/t20261230_2812262.shtml"
+          }
+        ],
+        "generatedAt": "2026-12-31T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E5%B9%BF%E5%B7%9E-8ryyss",
+        "title": "国务院办公厅发函同意《广州南沙深化粤港澳全面合作发展规划》",
+        "oneLine": "政策变化：手机端 关注 · 手机版 微信 关注 · 广州政府网 12月30日，国务院办公厅发布关于同意《广州南沙深化粤港澳全面合作发展规划》的函。",
+        "importance": "C",
+        "credibility": "待确认",
+        "tags": [
+          "C",
+          "industry",
+          "local",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "localLife",
+          "generalPublic",
+          "operationsGrowth"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "国务院办公厅关于同意《广州南沙深化粤港澳全面合作发展规划》的函指出，广东省人民政府、国家发展改革委关于广州南沙发展规划的请示收悉。国务院原则同意《广州南沙深化粤港澳全面合作发展规划》（以下简称《规划》），请认真组织实施。《规划》实施要坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，完整准确全面贯彻新发展理念，加快构建新发展格局，扎实推动高质量发展，坚持稳中求进工作总基调，全面准确、坚定不移贯彻“一国两制”方针，进一步深化粤港澳全面合作，强化科技协同创新，扩大高水平对外开放，推进与港澳规则衔接、机制对接，拓展港澳青年创业就业空间，建设宜居宜业宜游优质生活圈，努力将广州南沙打造成为立足湾区、协同港澳、面向世界的重大战略性平台，更好推动珠江口东西两岸融合发展，支持港澳更好融入和服。",
+          "keyProgress": "广东省要切实承担主体责任，加强对《规划》实施的组织领导，压实工作责任，细化政策措施，深化与有关部门和香港、澳门特别行政区政府的协调合作，强化对广州市及南沙区的指导支持，集中资源要素予以保障，高标准、高质量推进广州南沙建设发展，确保《规划》各项任务落实落地。国务院有关部门要结合各自职能抓好任务落实，在重要政策实施、重大项目安排、体制机制创新等方面加强指导支持。《规划》实施涉及的重要政策、重大工程、重点项目要按程序报批。国家发展改革委要加强协调督促、监测评估，及时研究解决广州南沙建设发展中遇到的困难和问题，推动《规划》各项任务落地见效。",
+          "whyItMatters": "“国务院办公厅发函同意广州南沙深化粤港澳全面合作发展规划”可能改变个人办事、出行、公共服务或行业规则。提前确认适用范围和生效时间，可以减少信息滞后带来的判断偏差。",
+          "userRelevance": "作为中国居民，你需要留意“国务院办公厅发函同意广州南沙深化粤港澳全面合作发展规划”是否改变办事、出行或公共服务规则；如果你从事本地生活、运营增长，还应关注行业执行细则。",
+          "whatToWatch": "接下来要看“国务院办公厅发函同意广州南沙深化粤港澳全面合作发展规划”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "广东·广州本地公开信息",
+            "url": "https://www.gz.gov.cn/zt/nsygahzfa/ztfa/content/post_11180730.html",
+            "sourceId": "city-news-rss:%E4%B8%AD%E5%9B%BD-%E5%B9%BF%E5%B7%9E",
+            "publishedAt": "2026-12-31T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-31T09:08:08.722Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.gz.gov.cn/global/ewm_mobile.jpg",
+            "sourceUrl": "https://www.gz.gov.cn/zt/nsygahzfa/ztfa/content/post_11180730.html"
+          },
+          {
+            "url": "https://www.gz.gov.cn/global/ewm_wx.jpg",
+            "sourceUrl": "https://www.gz.gov.cn/zt/nsygahzfa/ztfa/content/post_11180730.html"
+          },
+          {
+            "url": "https://www.gz.gov.cn/global/wzsyx.png",
+            "sourceUrl": "https://www.gz.gov.cn/zt/nsygahzfa/ztfa/content/post_11180730.html"
+          },
+          {
+            "url": "https://www.gz.gov.cn/global/27f6f788a35c4661a43aa7ce1ae91e7f.png",
+            "sourceUrl": "https://www.gz.gov.cn/zt/nsygahzfa/ztfa/content/post_11180730.html"
+          },
+          {
+            "url": "https://www.gz.gov.cn/global/easy_shb_gzh.jpg",
+            "sourceUrl": "https://www.gz.gov.cn/zt/nsygahzfa/ztfa/content/post_11180730.html"
+          }
+        ],
+        "generatedAt": "2026-12-31T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E5%B9%BF%E5%B7%9E-klg9p0",
+        "title": "广州市卫生健康委员会 广州市工业和信息化局关于征集“广州创新药械真实世界研究‘揭榜挂帅’项目”（第二期）发榜需求的通知",
+        "oneLine": "政策变化：本项目采用“揭榜挂帅”模式，由企业提出研究需求（发榜），医疗机构承接实施（揭榜），政府搭建平台促进对接，推动创新药械的临床价值评估、适应证拓展、卫生经济学评价等，产出高质量真实世界证据，为临床诊疗、医保准入、产品迭代、产业发展等提供参考，进一步促进创新药械更好地应用于临床，提升居民用药用械水平。",
+        "importance": "C",
+        "credibility": "待确认",
+        "tags": [
+          "C",
+          "industry",
+          "local",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "localLife",
+          "generalPublic",
+          "operationsGrowth"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "手机端 关注 · 手机版 微信 关注 · 广州政府网 为深入贯彻国家、省、市关于推动生物医药产业高质量发展的战略部署，加快构建以临床价值为导向的创新药械评价与应用体系，推动我市卫生健康事业与生物医药产业双向赋能、协同发展，根据《广州市卫生健康委员会广州市科学技术局广州市工业和信息化局广州市市场监督管理局广州市医疗保障局关于印发广州创新药械真实世界研究“揭榜挂帅”项目实施方案的通知》（穗卫函〔2026〕114号），我市于2026年启动广州创新药械真实世界研究“揭榜挂帅”项目。在广州设有研发、产业布局或其创新产品拟在本市医疗机构开展真实世界研究的相关医药企业。",
+          "keyProgress": "为进一步扩大项目覆盖面，支持更多创新药械加快临床验证和产业化应用，市卫生健康委、市工业和信息化局联合启动第二期发榜需求征集，面向社会公开征集发榜需求。现将有关事项通知如下： 真实世界研究是基于真实临床环境数据评价药械安全有效性等的重要方法之一。申报企业应能提供研究所需资金及相关必要条件，并确保研究产品具备合规性证明。1.《国家基本医疗保险药品目录》中协议期内谈判药品；",
+          "whyItMatters": "“广州市卫生健康委员会 广州市工业和信息化局关于征集广州创新药械真实世界研究‘揭榜挂帅’项目发”可能改变个人办事、出行、公共服务或行业规则。提前确认适用范围和生效时间，可以减少信息滞后带来的判断偏差。",
+          "userRelevance": "作为中国居民，你需要留意“广州市卫生健康委员会 广州市工业和信息化局关于征集广州创新药械真实世界研究‘揭榜挂帅’项目发”是否改变办事、出行或公共服务规则；如果你从事本地生活、运营增长，还应关注行业执行细则。",
+          "whatToWatch": "接下来要看“广州市卫生健康委员会 广州市工业和信息化局关于征集广州创新药械真实世界研究‘揭榜挂帅’项目发”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "广东·广州本地公开信息",
+            "url": "https://www.gz.gov.cn/xw/tzgg/content/post_11181206.html",
+            "sourceId": "city-news-rss:%E4%B8%AD%E5%9B%BD-%E5%B9%BF%E5%B7%9E",
+            "publishedAt": "2026-12-31T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2026-12-31T09:08:07.989Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "https://www.gz.gov.cn/global/ewm_mobile.jpg",
+            "sourceUrl": "https://www.gz.gov.cn/xw/tzgg/content/post_11181206.html"
+          },
+          {
+            "url": "https://www.gz.gov.cn/global/ewm_wx.jpg",
+            "sourceUrl": "https://www.gz.gov.cn/xw/tzgg/content/post_11181206.html"
+          },
+          {
+            "url": "https://www.gz.gov.cn/global/wzsyx.png",
+            "sourceUrl": "https://www.gz.gov.cn/xw/tzgg/content/post_11181206.html"
+          },
+          {
+            "url": "https://www.gz.gov.cn/global/27f6f788a35c4661a43aa7ce1ae91e7f.png",
+            "sourceUrl": "https://www.gz.gov.cn/xw/tzgg/content/post_11181206.html"
+          },
+          {
+            "url": "https://www.gz.gov.cn/global/easy_shb_gzh.jpg",
+            "sourceUrl": "https://www.gz.gov.cn/xw/tzgg/content/post_11181206.html"
+          }
+        ],
+        "generatedAt": "2026-12-31T02:00:00.000Z"
+      }
+    ],
+    "estimatedReadMinutes": 23,
+    "pageCount": 3,
+    "topCardId": "draft-real-xinhua-world-oyimmb",
+    "generatedAt": "2026-12-31T02:00:00.000Z",
+    "pushSlots": [
+      "08:30",
+      "12:30",
+      "21:30"
+    ],
+    "edition": "morning",
+    "editionLabel": "晨报",
+    "coverageWindow": {
+      "start": "2026-12-30T00:00:00+08:00",
+      "end": "2026-12-31T10:00:00+08:00"
+    },
+    "editionCardIds": [
+      "draft-real-xinhua-world-oyimmb",
+      "draft-real-xinhua-world-47wzog",
+      "draft-real-xinhua-world-1vj2n9t",
+      "draft-real-xinhua-world-13ve82e",
+      "draft-real-xinhua-tech-1pnzai0",
+      "draft-real-xinhua-tech-k3hm0t",
+      "draft-real-xinhua-tech-1lb01nl",
+      "draft-real-xinhua-tech-10plypj",
+      "draft-real-eol-education-16z9bi8",
+      "draft-real-eol-education-nyp9uo",
+      "draft-real-eol-education-1hvy52a",
+      "draft-real-moe-cn-1k969j4",
+      "draft-real-eol-education-glzzjh",
+      "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E5%B9%BF%E5%B7%9E-8ryyss",
+      "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E5%B9%BF%E5%B7%9E-klg9p0"
+    ],
+    "carriedCardIds": []
+  }
+}

@@ -1,18 +1,18 @@
 {
   "version": 1,
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T09:16:21.258Z",
+  "generatedAt": "2027-01-02T09:42:00.088Z",
   "status": "blocked",
   "reviewMode": "generated",
-  "candidateSha256": "95b4a6dda20c17c73dd4429a5791ba0b0a9d6e9e5409607253980862323d26ae",
+  "candidateSha256": "b244062f7baa8fbbb0e541efb9dfeab0961c417e37d4f3a49676f996529c7151",
   "counts": {
     "cards": 12,
     "pages": 2,
-    "rawItems": 112,
-    "freshCandidates": 46,
+    "rawItems": 111,
+    "freshCandidates": 45,
     "publishableCards": 8,
     "reviewableCards": 4,
-    "rejectedCards": 34,
+    "rejectedCards": 33,
     "blockers": 1,
     "warnings": 7
   },
@@ -35,7 +35,7 @@
     {
       "level": "warning",
       "code": "source-fetch-failures",
-      "message": "有 9 个来源抓取失败，需要确认是否影响当天覆盖面。"
+      "message": "有 7 个来源抓取失败，需要确认是否影响当天覆盖面。"
     },
     {
       "level": "warning",

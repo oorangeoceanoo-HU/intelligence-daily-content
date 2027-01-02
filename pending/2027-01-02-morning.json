@@ -44,7 +44,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2027-01-02T09:20:56.564Z",
+            "fetchedAt": "2027-01-02T09:47:07.214Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -88,7 +88,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2027-01-02T09:20:56.564Z",
+            "fetchedAt": "2027-01-02T09:47:07.214Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -132,7 +132,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2027-01-02T09:20:56.564Z",
+            "fetchedAt": "2027-01-02T09:47:07.214Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -176,7 +176,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2027-01-02T09:20:56.564Z",
+            "fetchedAt": "2027-01-02T09:47:07.214Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -220,7 +220,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2027-01-02T09:20:56.564Z",
+            "fetchedAt": "2027-01-02T09:47:07.214Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -264,51 +264,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2027-01-02T09:20:56.564Z",
-            "sourceMethod": "web",
-            "verificationStatus": "confirmed"
-          }
-        ],
-        "images": [],
-        "generatedAt": "2027-01-02T02:00:00.000Z"
-      },
-      {
-        "id": "draft-real-xinhua-world-10xrgpm",
-        "title": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问",
-        "oneLine": "政策变化：问：美东时间12月31日，白宫网站发布新闻稿，宣布美国总统特朗普已于12月30日签署《2026年网联汽车安全法案》，请问中方对此有何评论？",
-        "importance": "B",
-        "credibility": "主流媒体",
-        "tags": [
-          "B",
-          "mustKnow",
-          "industry",
-          "world",
-          "policy"
-        ],
-        "industries": [
-          "generalPublic",
-          "financeInvestment",
-          "operationsGrowth",
-          "contentCreator"
-        ],
-        "section": "front",
-        "body": {
-          "background": "此前中方已多次充分表达对该法案的严正立场。中方重申，美方做法是典型的单边主义、保护主义措施，严重违反世贸组织最惠国待遇、国民待遇等基本原则，性质极其恶劣。对美国国会执意推动出台相关法案我们坚决反对，将坚决采取反制措施，坚定维护国家主权、安全、发展利益，切实保护中国企业的正当权益。",
-          "keyProgress": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问。商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问",
-          "whyItMatters": "“商务部新闻发言人就美2026年网联汽车安全法案成法答记者问”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
-          "userRelevance": "即使你不在事发地区，“商务部新闻发言人就美2026年网联汽车安全法案成法答记者问”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
-          "whatToWatch": "接下来要看“商务部新闻发言人就美2026年网联汽车安全法案成法答记者问”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
-        },
-        "sourceLinks": [
-          {
-            "title": "新华网国际",
-            "url": "https://www.news.cn/world/20270101/9640f2b0e1e84c4b945b8f9a3f7f2f1d/c.html",
-            "sourceId": "xinhua-world",
-            "publishedAt": "2027-01-01T00:00:00+08:00",
-            "language": "zh",
-            "originalLanguage": "zh",
-            "translationStatus": "not-needed",
-            "fetchedAt": "2027-01-02T09:20:56.564Z",
+            "fetchedAt": "2027-01-02T09:47:07.214Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -352,7 +308,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2027-01-02T09:20:55.504Z",
+            "fetchedAt": "2027-01-02T09:47:04.980Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -396,7 +352,7 @@
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2027-01-02T09:20:55.504Z",
+            "fetchedAt": "2027-01-02T09:47:04.980Z",
             "sourceMethod": "web",
             "verificationStatus": "confirmed"
           }
@@ -405,13 +361,13 @@
         "generatedAt": "2027-01-02T02:00:00.000Z"
       },
       {
-        "id": "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E5%B9%BF%E5%B7%9E-18jiujv",
-        "title": "2026年最后一天总客运量1415.23万人次 广州地铁再创全国地铁单日客流新高",
-        "oneLine": "政策变化：手机端 关注 · 手机版 微信 关注 · 广州政府网 记者1月1日从广州地铁获悉，2026年12月31日，广州地铁线网总客运量达1415.23万人次，刷新全国地铁单日客运量历史纪录。",
-        "importance": "C",
+        "id": "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-1m9t69i",
+        "title": "2026年上海边检机关累计查验出入境人员超4395.7万人次 “邮轮游上海”拓展消费空间 2027-01-02 今日上海",
+        "oneLine": "政策变化：根据国家移民管理局的要求，自2027年1月1日零时起，全国口岸启用新一代出入境边防检查验讫章，停用旧版验讫章。",
+        "importance": "B",
         "credibility": "待确认",
         "tags": [
-          "C",
+          "B",
           "industry",
           "local",
           "policy",
@@ -422,163 +378,370 @@
           "generalPublic",
           "operationsGrowth"
         ],
-        "section": "industry",
+        "section": "local",
         "body": {
-          "background": "此前，全国地铁最高客运量纪录也是由广州地铁创造，是2025年12月31日的1409.32万人次。其中，广清城际发送旅客4.85万人次，较此前最高纪录（2026年4月30日3.89万人次）增长24.68%；穗深城际发送旅客5.87万人次，较此前的最高纪录（2026年9月25日5.61万人次）增长4.63%。",
-          "keyProgress": "作为节前开通的新线，十二号线中段、十三号线二期西段进一步完善了线网换乘结构，串联起沿线商圈、居住区和交通枢纽，为市民节前出行提供了更多选择。在广州地铁嘉禾望岗站，工作人员正在疏导客流。广州地铁黄村站客流巨大，图为客流疏导现场。此外，昨日广东城际客运量为33.23万人次，有轨电车客运量为3.07万人次。",
-          "whyItMatters": "“2026年最后一天总客运量1415.23万人次 广州地铁再创全国地铁单日客流新高”可能改变个人办事、出行、公共服务或行业规则。提前确认适用范围和生效时间，可以减少信息滞后带来的判断偏差。",
-          "userRelevance": "作为中国居民，你需要留意“2026年最后一天总客运量1415.23万人次 广州地铁再创全国地铁单日客流新高”是否改变办事、出行或公共服务规则；如果你从事本地生活、运营增长，还应关注行业执行细则。",
-          "whatToWatch": "接下来要看“2026年最后一天总客运量1415.23万人次 广州地铁再创全国地铁单日客流新高”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+          "background": "其中，享受各类免签政策入境的外籍人员达501.3万人次，占入境外籍人员总量的近七成。记者 周昱帆 通讯员 曹乃文 2026年，上海口岸人员和货物跨境流动持续活跃，上海边检机关累计查验出入境人员超4395.7万人次，同比增长2.4%；查验出入境（港）交通运输工具29.8万架（艘）次。",
+          "keyProgress": "外籍人员来华热度持续攀升，过去一年，上海边检机关累计查验出入境外籍人员超1509万人次，同比增长19.5%。邮轮口岸成为上海入境旅游市场新的增长点。2026年6月和12月，上海先后迎来&ldquo;无目的地海上游&rdquo;试点航次，旅客既可以凭护照办理登轮，也可以通过申办一次性出入境通行证查验通行，为邮轮旅游市场拓展了新的消费空间。其中，出入境外籍人员达1340万人次，同比增长21%，外籍人员占比创口岸历史新高。",
+          "whyItMatters": "“2026年上海边检机关累计查验出入境人员超4395.7万人次 邮轮游上海拓展消费空间 202”可能改变个人办事、出行、公共服务或行业规则。提前确认适用范围和生效时间，可以减少信息滞后带来的判断偏差。",
+          "userRelevance": "作为中国居民，你需要留意“2026年上海边检机关累计查验出入境人员超4395.7万人次 邮轮游上海拓展消费空间 202”是否改变办事、出行或公共服务规则；如果你从事本地生活、运营增长，还应关注行业执行细则。",
+          "whatToWatch": "接下来要看“2026年上海边检机关累计查验出入境人员超4395.7万人次 邮轮游上海拓展消费空间 202”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
         },
         "sourceLinks": [
           {
-            "title": "广东·广州本地公开信息",
-            "url": "https://www.gz.gov.cn/zwgk/sjfb/sjkd/content/post_11183781.html",
-            "sourceId": "city-news-rss:%E4%B8%AD%E5%9B%BD-%E5%B9%BF%E5%B7%9E",
+            "title": "直辖市·上海本地公开信息",
+            "url": "https://www.shanghai.gov.cn/nw4411/20270102/a9ec1fab7c734189865807dce8aa1ca2.html",
+            "sourceId": "city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7",
             "publishedAt": "2027-01-02T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2027-01-02T09:23:16.124Z",
+            "fetchedAt": "2027-01-02T09:49:22.073Z",
             "sourceMethod": "web",
             "verificationStatus": "pending"
           }
         ],
-        "images": [
-          {
-            "url": "https://www.gz.gov.cn/global/ewm_mobile.jpg",
-            "sourceUrl": "https://www.gz.gov.cn/zwgk/sjfb/sjkd/content/post_11183781.html"
-          },
-          {
-            "url": "https://www.gz.gov.cn/global/ewm_wx.jpg",
-            "sourceUrl": "https://www.gz.gov.cn/zwgk/sjfb/sjkd/content/post_11183781.html"
-          },
-          {
-            "url": "https://www.gz.gov.cn/global/wzsyx.png",
-            "sourceUrl": "https://www.gz.gov.cn/zwgk/sjfb/sjkd/content/post_11183781.html"
-          },
-          {
-            "url": "https://www.gz.gov.cn/img/1/1746/1746631/11183781.jpg",
-            "sourceUrl": "https://www.gz.gov.cn/zwgk/sjfb/sjkd/content/post_11183781.html"
-          },
-          {
-            "url": "https://www.gz.gov.cn/img/1/1746/1746632/11183781.jpg",
-            "sourceUrl": "https://www.gz.gov.cn/zwgk/sjfb/sjkd/content/post_11183781.html"
-          }
-        ],
+        "images": [],
         "generatedAt": "2027-01-02T02:00:00.000Z"
       },
       {
-        "id": "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E5%B9%BF%E5%B7%9E-1n8zakx",
-        "title": "国家发展改革委印发《广州南沙深化粤港澳全面合作发展规划》",
-        "oneLine": "最新进展：国家发展改革委印发《广州南沙深化粤港澳全面合作发展规划》。",
-        "importance": "C",
+        "id": "draft-real-jyb-education-j9iq8x",
+        "title": "长春大冬会火炬传递活动举行",
+        "oneLine": "政策变化：admin | 退出 用户中心 0 本报长春1月1日讯（记者 李莹）今天，以“逐梦冰雪 长驻青春”为主题的长春2027第33届世界大学生冬季运动会（长春大冬会）火炬传递活动，在长春、吉林两市举行。",
+        "importance": "B",
         "credibility": "待确认",
         "tags": [
-          "C",
+          "B",
           "industry",
-          "local",
+          "education",
           "policy",
           "china"
         ],
         "industries": [
-          "localLife",
-          "generalPublic",
-          "operationsGrowth"
+          "teacher",
+          "educationResearch",
+          "generalPublic"
         ],
         "section": "industry",
         "body": {
-          "background": "手机端 关注 · 手机版 微信 关注 · 广州政府网 为深入贯彻落实《粤港澳大湾区发展规划纲要》《广州南沙深化面向世界的粤港澳全面合作总体方案》，高质量推进广州南沙建设发展，在粤港澳大湾区建设中更好发挥引领带动作用，经国务院同意，近日，国家发展改革委印发《广州南沙深化粤港澳全面合作发展规划》（以下简称《规划》）。《规划》围绕进一步深化粤港澳全面合作，从加强与港澳科技创新和产业协作、共建高水平对外开放门户、推进与港澳规则衔接机制对接、营造便利港澳青年创业就业环境、建设宜居宜游优质生活圈、深化改革创新等六方面提出21条措施，努力将南沙打造成为立足湾区、协同港澳、面向世界的重大战略性平台，更好推动珠江口东西两岸融合发展。",
-          "keyProgress": "下一步，国家发展改革委将会同有关部门加强协调督促、监测评估，积极支持广州南沙建设发展，推动《规划》各项任务落地见效。对外开放水平进一步提高，国际航运物流枢纽能级显著增强，协同港澳参与“一带一路” 建设取得更大成效；与港澳规则衔接、机制对接更加深入，要素跨境流动便捷高效，区域内港澳居民数量超1.3万人；港澳青年创新创业基地提质增效，入驻港澳青年创新创业团队超1800个，粤港澳青少年交流交往更加密切，南沙对港澳更好融入和服务国家发展大局的支持作用显著增强。",
-          "whyItMatters": "“国家发展改革委印发广州南沙深化粤港澳全面合作发展规划”可能改变个人办事、出行、公共服务或行业规则。提前确认适用范围和生效时间，可以减少信息滞后带来的判断偏差。",
-          "userRelevance": "作为中国居民，你需要留意“国家发展改革委印发广州南沙深化粤港澳全面合作发展规划”是否改变办事、出行或公共服务规则；如果你从事本地生活、运营增长，还应关注行业执行细则。",
-          "whatToWatch": "接下来要看“国家发展改革委印发广州南沙深化粤港澳全面合作发展规划”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+          "background": "本次传递以火炬“吉翔”为载体，承载国际大体联“知识之火”的精神内核，立足大冬会青春特质与吉林冰雪产业发展根基，串联两市16个标志性点位，由120棒火炬手接力完成。8时30分，长春大冬会火炬传递启动仪式在吉林大学地质宫门前广场举行。8时45分，随着首棒火炬手武大靖迈步向前，这场跨越长吉双城的冰雪接力正式开跑。",
+          "keyProgress": "据了解，长春大冬会共选拔120棒火炬手，覆盖多元群体，饱含时代温度。其中，有赓续红色血脉、传承精神根脉的先辈后人。东北抗日先驱杨靖宇曾孙马铖明、赵一曼曾外孙女朱文娟、罗登贤孙子罗超等英烈家属接力前行，让革命薪火在新时代接续传递；王大珩外孙女王奇真、匡亚明孙子匡鹏举、饶斌孙女饶平、黄大年女儿黄潇等长春科教与实业发展奠基先辈的后人踏上赛道，延续科教兴城、实业报国的精神脉络；",
+          "whyItMatters": "“长春大冬会火炬传递活动举行”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“长春大冬会火炬传递活动举行”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“长春大冬会火炬传递活动举行”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
         },
         "sourceLinks": [
           {
-            "title": "广东·广州本地公开信息",
-            "url": "https://www.gz.gov.cn/zt/nsygahzfa/ztfa/content/post_11183669.html",
-            "sourceId": "city-news-rss:%E4%B8%AD%E5%9B%BD-%E5%B9%BF%E5%B7%9E",
-            "publishedAt": "2027-01-01T00:00:00+08:00",
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561418.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2027-01-02T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2027-01-02T09:23:17.051Z",
+            "fetchedAt": "2027-01-02T09:47:16.028Z",
             "sourceMethod": "web",
             "verificationStatus": "pending"
           }
         ],
         "images": [
           {
-            "url": "https://www.gz.gov.cn/global/ewm_mobile.jpg",
-            "sourceUrl": "https://www.gz.gov.cn/zt/nsygahzfa/ztfa/content/post_11183669.html"
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561418.html"
           },
           {
-            "url": "https://www.gz.gov.cn/global/ewm_wx.jpg",
-            "sourceUrl": "https://www.gz.gov.cn/zt/nsygahzfa/ztfa/content/post_11183669.html"
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561418.html"
           },
           {
-            "url": "https://www.gz.gov.cn/global/wzsyx.png",
-            "sourceUrl": "https://www.gz.gov.cn/zt/nsygahzfa/ztfa/content/post_11183669.html"
-          },
-          {
-            "url": "https://www.gz.gov.cn/global/27f6f788a35c4661a43aa7ce1ae91e7f.png",
-            "sourceUrl": "https://www.gz.gov.cn/zt/nsygahzfa/ztfa/content/post_11183669.html"
-          },
-          {
-            "url": "https://www.gz.gov.cn/global/easy_shb_gzh.jpg",
-            "sourceUrl": "https://www.gz.gov.cn/zt/nsygahzfa/ztfa/content/post_11183669.html"
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561418.html"
           }
         ],
         "generatedAt": "2027-01-02T02:00:00.000Z"
       },
       {
-        "id": "draft-real-xinhua-world-13e5rod",
-        "title": "习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电",
-        "oneLine": "核心信息：习近平指出，中国和乌兹别克斯坦是友好近邻，传统友谊源远流长、历久弥新。",
-        "importance": "C",
-        "credibility": "主流媒体",
+        "id": "draft-real-jyb-education-1scmwpd",
+        "title": "加快构建新时代立德树人新格局",
+        "oneLine": "政策变化：全国教育工作会议将“深入落实立德树人根本任务”列为八项重大任务之首，《教育发展“十五五”规划》落实战略任务第一部分即“塑造立德树人新格局”，要求高质量实施新时代立德树人工程。",
+        "importance": "B",
+        "credibility": "待确认",
         "tags": [
-          "C",
+          "B",
           "industry",
-          "light",
-          "world",
-          "lightTrend"
+          "education",
+          "policy",
+          "china"
         ],
         "industries": [
-          "generalPublic",
-          "financeInvestment",
-          "operationsGrowth",
-          "contentCreator"
+          "teacher",
+          "educationResearch",
+          "generalPublic"
         ],
-        "section": "light",
+        "section": "industry",
         "body": {
-          "background": "建交35年来，两国始终秉持互尊、互信、互利、互助的理念推进双边关系，政治互信日益巩固，全方位合作硕果累累，人文交流更加密切。近年来，中乌新时代全天候全面战略伙伴关系稳步向前发展，双方在推进各自现代化进程中携手前行，给两国人民带来实实在在的福祉。习近平强调，我高度重视中乌关系发展，愿同米尔济约耶夫总统一道努力，以两国建交35周年为新起点，弘扬“中国－中亚精神”，推动共建“一带一路”，引领构建更加紧密的中乌命运共同体，为地区稳定和发展作出更大贡献。",
-          "keyProgress": "米尔济约耶夫表示，建交35年来，两国共同走过伟大而光荣的道路，乌中新时代全天候全面战略伙伴关系达到全新高度。在元首外交引领下，两国各领域合作呈现前所未有的活跃态势，双方在联合国、上海合作组织、中国－中亚机制等多边框架内保持建设性协作，共同促进地区和平稳定与繁荣。我期待同习近平主席擘画双方合作新蓝图，为持续深化两国关系注入强劲动力。",
-          "whyItMatters": "“习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电”提供的是历史与公共记忆背景。它的价值在于理解战争遗产、和平议题和文化保护，不需要被当成即时风险或行动信号。",
-          "userRelevance": "“习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电”更适合作为低压力的历史背景阅读。如果你关注东南亚旅行、二战史或世界遗产，可以继续阅读；否则无需据此调整生活安排。",
-          "whatToWatch": "接下来可关注“习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电”申报世界遗产的进展，以及相关国家是否公布新的保护、纪念或开放安排。"
+          "background": "铸魂，用党的创新理论筑牢育人根本 新时代新征程，学校育人环境、学生特点发生显著变化，迫切需要坚持守正创新推动思政课建设内涵式发展，强化高校党组织政治功能和组织功能。一组数据、一系列举措，聚焦重点：接续开展新时代高校党建示范创建和质量创优工作，创建培育示范高校47个、标杆院系487个、样板党支部4510个；教师党支部书记“双带头人”培育工程深入实施，5.9万名“双带头人”党支部书记围绕党建联建、科技赋能开展“强国行”专项行动；",
+          "keyProgress": "admin | 退出 用户中心 0 2026年“六一”前夕，习近平总书记给中共一大纪念馆、南湖革命纪念馆少先队红领巾讲解员回信，勉励孩子们“传承红色基因，增长知识本领，磨练意志品质，做党和人民的红孩子，在新征程上跑好历史接力赛”；教师节前夕，总书记勉励全国广大教师“落实立德树人根本任务，大力弘扬教育家精神”；年末，总书记对高校思想政治工作作出重要指示，强调实施新时代立德树人工程，努力培养合格的社会主义建设者和接班人。讲好新时代思政课，要求课程建设与时代同行、与发展同行、与青春同行—— 这一年，教育部开设“习近平总书记足迹”专题实践页面，组织师生到实践基地上好“行走的思政课”“场馆里的思政课”；",
+          "whyItMatters": "“加快构建新时代立德树人新格局”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“加快构建新时代立德树人新格局”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“加快构建新时代立德树人新格局”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
         },
         "sourceLinks": [
           {
-            "title": "新华网国际",
-            "url": "https://www.news.cn/world/20270102/6754ee3b90a240378ed4ebb505edcc90/c.html",
-            "sourceId": "xinhua-world",
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561415.html",
+            "sourceId": "jyb-education",
             "publishedAt": "2027-01-02T00:00:00+08:00",
             "language": "zh",
             "originalLanguage": "zh",
             "translationStatus": "not-needed",
-            "fetchedAt": "2027-01-02T09:20:56.564Z",
+            "fetchedAt": "2027-01-02T09:47:16.028Z",
             "sourceMethod": "web",
-            "verificationStatus": "confirmed"
+            "verificationStatus": "pending"
           }
         ],
-        "images": [],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561415.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561415.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561415.html"
+          }
+        ],
+        "generatedAt": "2027-01-02T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-l1uqcg",
+        "title": "20所试点校推进学科美育改革",
+        "oneLine": "政策变化：会议解读了《西城区学科美育教学改革工作推进方案》，明确西城区将以“首善之首，大美西城”为追求，发挥历史文化、红色文化、戏曲非遗和科技教育资源优势，推动学科美育走向常态课堂，形成全员、全学科、全过程美育格局，打造可复制、可推广的学科美育“西城范本”。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "admin | 退出 用户中心 0 本报讯（记者 施剑松）日前，北京市西城区学科美育教学改革工作推进会召开。2026年，西城区被确定为教育部学科美育教学改革试点单位。西城区教委随即成立工作组，制定改革方案、推选试点校、确定先行学科。",
+          "keyProgress": "西城区教委副主任芦乃静说，西城区将树立“大美育、全育人”理念，推动学科美育从“有形覆盖”转向“有效浸润”，赋能全区教育高质量发展。会上，西城区教委副主任陈海东宣布了西城区首批20所学科美育教学改革试点校名单；西城区教委体卫艺科科长毕正勇作解读；北京小学党委副书记、校长李明新作交流发言；",
+          "whyItMatters": "“20所试点校推进学科美育改革”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“20所试点校推进学科美育改革”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“20所试点校推进学科美育改革”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561428.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2027-01-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2027-01-02T09:47:16.028Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561428.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561428.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561428.html"
+          }
+        ],
+        "generatedAt": "2027-01-02T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-1d5xaz0",
+        "title": "着力推进教材体系建设高质量发展",
+        "oneLine": "政策变化：2026年11月，《教材管理条例（征求意见稿）》公开征求意见，推动长期分散在各领域、各学段的规范要求整合汇聚，以统一立法明晰各方权责、划定质量底线、健全退出与动态管理机制，把成熟治理经验上升为刚性制度安排，为体系化建设提供稳定法治依托。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "全国教材工作会议指出，新时代以来教材工作“取得历史性成就、发生格局性变化”，加快构建中国特色高质量教材体系是当前和今后一个时期的重点任务。持续深化习近平总书记地方重大实践与重要论述进课程教材，开展6场巡回指导活动，遴选培育39个地方和学校典型经验、47个课堂教学课例，设计11条实践研学线路。面向基础学科和关键核心技术领域，“101计划”持续拓展布局、推出高水平本科核心教材：公共卫生与预防医学等领域在2026年举行核心教材发布活动，多个学科持续把重大科研突破、前沿进展转化进教学内容；",
+          "keyProgress": "2026年9月召开的全国教材工作会议系统总结了教材建设的主要成就和基本经验，并对教材体系建设高质量发展提出更高要求。这一重要判断，充分肯定了新时代教材工作在思想引领、制度完善和体系建设上的深刻变化，极大增强了广大教材工作者的信心，也表明教材工作已从夯基垒台、立柱架梁转入更加注重质量提升的新阶段。面对多线重点任务交汇推进的现实格局，会议突出系统谋划，要求教材建设更好把握教育的政治属性、人民属性、战略属性，紧紧围绕立德树人根本任务，加快构建中国特色高质量教材体系。深入推进大中小学思政课教材一体化改革创新，加快编写修订习近平总书记分领域思想概论教材，及时推进习近平党建思想和党的二十届五中全会精神进大中小学教材。",
+          "whyItMatters": "“着力推进教材体系建设高质量发展”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“着力推进教材体系建设高质量发展”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“着力推进教材体系建设高质量发展”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561417.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2027-01-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2027-01-02T09:47:16.028Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561417.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561417.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561417.html"
+          }
+        ],
+        "generatedAt": "2027-01-02T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-1r4d83k",
+        "title": "六方面发力，抢抓春招等关键窗口期！",
+        "oneLine": "最新进展：六方面发力，抢抓春招等关键窗口期。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "据了解，在开展2026届高校毕业生就业工作过程中，北京各高校探索形成了一批务实管用的做法。北京部署2027届高校毕业生就业工作，着力抓好六方面工作。强化“投资于人”导向，推动资源投入向人才培养倾斜，充分发挥中小微企业和服务业吸纳就业的重要作用，加大就业政策宣传力度。",
+          "keyProgress": "要打破传统校园边界，重构“大学校”育人空间，深入实施“双千”计划，校企共建“微专业”，健全就业形势研判和数据核查机制。北京信息科技大学书记校长常态化召开“招生—培养—就业”工作会，推动人才供给与社会需求精准适配等。多办“小而精、专而优”的专场，落实“备会制度”，引导毕业生投身新职业，培育更多“超级个体”，支持创业带动就业。推进就业公共服务进校园，深化校地供需对接，创新人工智能赋能就业，建强教研阵地，做实生涯教育，扩大全国大学生职业规划大赛参与覆盖面。",
+          "whyItMatters": "“六方面发力，抢抓春招等关键窗口期”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“六方面发力，抢抓春招等关键窗口期”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“六方面发力，抢抓春招等关键窗口期”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561419.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2027-01-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2027-01-02T09:47:16.028Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561419.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561419.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561419.html"
+          }
+        ],
+        "generatedAt": "2027-01-02T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-1fx7stb",
+        "title": "干部成“能手” 共富有“帮手”",
+        "oneLine": "最新进展：干部成“能手” 共富有“帮手”。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "围绕当地主导产业苔藓微景观制作，针对产品单一、量少、质劣等问题，先后两期组织89名镇村干部、村民开展苔藓艺术创新应用及赏析、园林植物造景设计等课程培训。培训结束后一个月、半年、一年3个节点，学院配合市委组织部组织开展技能项目落地演练，建立干部“一人一档”技能档案，乡村干部“学了什么、干了什么、干成什么”一目了然。“金叶子”技能团导师吴丽芳正带着干部、茶农打磨“荒野茶”加工技艺。",
+          "keyProgress": "在丽水职业技术学院党委书记周一红看来，干部技能学院不是办几期培训班，而是要补齐山区干部“懂行政也要懂产业、懂业务还要懂市场”的能力短板。刚参加丽水“农三师”乡村振兴实训营的青田县冯源村书记陈吾军告诉记者，“青田稻鱼共生”传统农耕模式已传承1300多年，学习新课程后，又学到了种质保护、产业链延伸及农遗文化推广等内容，上课采取“理论+研讨+现场教学”模式，既实用又增长了知识。师资分高层专家、专业教师、一线实操能手3类，并大量吸纳优秀乡镇书记、村支书等一线人员作为指导师，“昨天还在田埂上直播，今天就可能登台开讲”。有了这些基础资源，基层干部的学习不仅接上了市场，更接了“地气”。",
+          "whyItMatters": "“干部成能手 共富有帮手”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“干部成能手 共富有帮手”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“干部成能手 共富有帮手”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561420.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2027-01-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2027-01-02T09:47:16.028Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561420.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561420.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561420.html"
+          }
+        ],
         "generatedAt": "2027-01-02T02:00:00.000Z"
       }
     ],
-    "estimatedReadMinutes": 18,
-    "pageCount": 2,
+    "estimatedReadMinutes": 23,
+    "pageCount": 3,
     "topCardId": "draft-real-xinhua-world-15fma1o",
     "generatedAt": "2027-01-02T02:00:00.000Z",
     "pushSlots": [
@@ -599,12 +762,15 @@
       "draft-real-xinhua-world-1f3zbqo",
       "draft-real-xinhua-world-1liporh",
       "draft-real-xinhua-world-1j8qo1z",
-      "draft-real-xinhua-world-10xrgpm",
       "draft-real-mem-cn-1xg1am3",
       "draft-real-mem-cn-y13gfg",
-      "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E5%B9%BF%E5%B7%9E-18jiujv",
-      "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E5%B9%BF%E5%B7%9E-1n8zakx",
-      "draft-real-xinhua-world-13e5rod"
+      "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-1m9t69i",
+      "draft-real-jyb-education-j9iq8x",
+      "draft-real-jyb-education-1scmwpd",
+      "draft-real-jyb-education-l1uqcg",
+      "draft-real-jyb-education-1d5xaz0",
+      "draft-real-jyb-education-1r4d83k",
+      "draft-real-jyb-education-1fx7stb"
     ],
     "carriedCardIds": []
   }

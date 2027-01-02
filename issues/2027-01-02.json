@@ -1,0 +1,777 @@
+{
+  "schemaVersion": 2,
+  "publishedAt": "2027-01-02T02:00:00.000Z",
+  "issue": {
+    "id": "daily-public-2027-01-02",
+    "date": "2027-01-02",
+    "userId": "public",
+    "cards": [
+      {
+        "id": "draft-real-xinhua-world-15fma1o",
+        "title": "美国对伊朗发动新一轮军事打击 伊朗多地听见爆炸声",
+        "oneLine": "风险提醒：美国总统特朗普当地时间1月1日在社交媒体发文宣布，美国对伊朗发动了新一轮导弹和无人机打击。",
+        "importance": "S",
+        "credibility": "主流媒体",
+        "tags": [
+          "S",
+          "mustKnow",
+          "risk",
+          "industry",
+          "world",
+          "policy",
+          "disaster"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "risk",
+        "body": {
+          "background": "报道说，此次空袭发生在美国总统特朗普当天与其国家安全团队会面之后。声明称，以美已重启对伊朗的打击行动，首轮目标是伊朗境内的军事资产，包括军事指挥官、导弹发射阵地以及位于伊朗中部和西部的防空系统。新华社记者当地时间2日凌晨在伊朗首都德黑兰听到数声爆炸声。",
+          "keyProgress": "伊朗伊斯兰共和国广播电视台等多家伊朗媒体报道说，德黑兰以及马什哈德、伊斯法罕等多地均传出爆炸声。据美国阿克西奥斯新闻网站1日报道，美国和以色列官员称，美以军队当天对伊朗境内多个目标发动了袭击。一名美国官员透露，特朗普于2026年12月31日晚间决定恢复对伊朗的军事打击。当天稍早时，阿克西奥斯新闻网站报道说，特朗普12月31日同以色列总理艾森科特通话，讨论了伊朗相关议题。",
+          "whyItMatters": "“美国对伊朗发动新一轮军事打击 伊朗多地听见爆炸声”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
+          "userRelevance": "对于“美国对伊朗发动新一轮军事打击 伊朗多地听见爆炸声”，如果你近期计划前往事发地区或与当地有工作、家人联系，需要留意后续预警；没有直接联系时，可把它作为区域风险背景了解。",
+          "whatToWatch": "接下来要看“美国对伊朗发动新一轮军事打击 伊朗多地听见爆炸声”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20270102/cfdb1ef705a04c8b982ce60fa991699d/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2027-01-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2027-01-02T09:47:07.214Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2027-01-02T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-lxecn5",
+        "title": "美以军事行动持续 伊朗称将展开毁灭性回击",
+        "oneLine": "政策变化：综合新华社驻外记者报道：伊朗总统佩泽希齐扬2日表示，美国在以色列煽动和支持下，再次开始对伊朗的侵略，伊朗将进行毁灭性回击。",
+        "importance": "A",
+        "credibility": "主流媒体",
+        "tags": [
+          "A",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "据伊朗媒体报道，截至当地时间2日9时，美国和以色列的袭击已造成至少14人死亡、25人受伤。伊朗伊斯兰革命卫队2日发表声明称，美以袭击目标包括科学界和政界多名人士，以及桥梁和发电站等民用基础设施。国际原子能机构注意到伊朗原子能组织发表的公开声明，该声明称福尔多核设施遭到袭击，但附近居民没有受到放射性污染的风险。",
+          "keyProgress": "据以色列媒体报道，以色列国防军总参谋长扎米尔当天与美军中央司令部司令库珀讨论了未来24小时内针对伊朗的联合行动。佩泽希齐扬说，伊朗勇敢的战士们将像过去一样，在战场上展现出坚定不移的意志，进行毁灭性回击，让敌人蒙羞、后悔。以色列媒体报道称，扎米尔与库珀对联合作战情况进行评估，并讨论了未来24小时内针对伊朗的联合行动。评估显示，自行动开始以来，数十枚伊朗导弹射向以色列，其中大部分被以色列防空系统拦截。",
+          "whyItMatters": "“美以军事行动持续 伊朗称将展开毁灭性回击”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在伊朗，“美以军事行动持续 伊朗称将展开毁灭性回击”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“美以军事行动持续 伊朗称将展开毁灭性回击”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20270102/986bae890b8c42ab820243dc37fe54f9/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2027-01-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2027-01-02T09:47:07.214Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2027-01-02T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-13xhwlo",
+        "title": "美上调中东7国旅行建议 要求外交人员“就地避难”",
+        "oneLine": "政策变化：报道说，根据最新安全警示，美驻以色列、阿联酋、巴林、科威特、卡塔尔和约旦的外交人员已被要求“就地避难”。",
+        "importance": "A",
+        "credibility": "主流媒体",
+        "tags": [
+          "A",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "视新闻网1日报道，在美国和以色列恢复对伊朗的打击行动后，美国驻中东地区的外交人员已接到“就地避难”指令。美国国务院还将该地区7个国家的旅行建议提升至最高级别。在巴林和卡塔尔的美国公民也被建议采取同样做法，“直至另行通知”。",
+          "keyProgress": "在阿联酋的美国公民被要求“尽快并安全返回家中，待在室内直至另行通知”。美国务院还将巴林、约旦、科威特、阿曼、卡塔尔、沙特阿拉伯和阿联酋的旅行建议均提升至第4级，要求美国公民“切勿前往”。",
+          "whyItMatters": "“美上调中东7国旅行建议 要求外交人员就地避难”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在事发地区，“美上调中东7国旅行建议 要求外交人员就地避难”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“美上调中东7国旅行建议 要求外交人员就地避难”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20270102/385126aaa3b749a589f3937d33adc258/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2027-01-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2027-01-02T09:47:07.214Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2027-01-02T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-1f3zbqo",
+        "title": "英国外交部：撤离在伊朗工作人员 大使馆远程运行",
+        "oneLine": "政策变化：英国外交部1月1日发表声明说，出于对当前安全形势考虑，在伊朗的英国工作人员暂时撤离，英国驻伊朗大使馆将通过远程方式运行。",
+        "importance": "A",
+        "credibility": "主流媒体",
+        "tags": [
+          "A",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "新华网国际用于补充中文主流媒体对国际局势、外交、战争冲突、能源和重大公共事件的报道。",
+          "keyProgress": "英国外交部：撤离在伊朗工作人员 大使馆远程运行。英国外交部：撤离在伊朗工作人员 大使馆远程运行",
+          "whyItMatters": "“英国外交部：撤离在伊朗工作人员 大使馆远程运行”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在伊朗、英国，“英国外交部：撤离在伊朗工作人员 大使馆远程运行”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“英国外交部：撤离在伊朗工作人员 大使馆远程运行”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20270102/6dc4d5ebb30c4813930c57080ca12a5e/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2027-01-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2027-01-02T09:47:07.214Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2027-01-02T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-1liporh",
+        "title": "黎巴嫩总理呼吁黎各方保持冷静 避免卷入地区冲突",
+        "oneLine": "政策变化：黎巴嫩总理萨拉姆2日在社交媒体发文，呼吁黎各方保持理性与团结，避免国家卷入地区冲突，以保护民众和维护国家安全。",
+        "importance": "A",
+        "credibility": "主流媒体",
+        "tags": [
+          "A",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "萨拉姆表示，黎巴嫩此前因被迫卷入战争付出了沉重代价。在地区局势升级之际，黎各方应将国家及民众利益置于其他一切考量之上。美国和以色列官员1日称，美以军队当天对伊朗境内多个目标发动袭击。",
+          "keyProgress": "2026年2月28日，美国和以色列联手对伊朗发动军事打击后，作为伊朗的主要地区盟友，黎巴嫩真主党随后向以色列北部发射火箭弹，以色列则对黎南部、东部和首都贝鲁特等地发起猛烈空袭，并在黎南部展开地面行动。",
+          "whyItMatters": "“黎巴嫩总理呼吁黎各方保持冷静 避免卷入地区冲突”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在事发地区，“黎巴嫩总理呼吁黎各方保持冷静 避免卷入地区冲突”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“黎巴嫩总理呼吁黎各方保持冷静 避免卷入地区冲突”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20270102/518db0d0227c480882c5100f79ae5a52/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2027-01-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2027-01-02T09:47:07.214Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2027-01-02T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-xinhua-world-1j8qo1z",
+        "title": "刚果（金）政府与反政府联盟同意人道主义停火",
+        "oneLine": "政策变化：刚果（金）政府12月31日发布声明说，刚政府与反政府政治军事联盟“国家重建阵线”同意实施为期一个月的人道主义停火。",
+        "importance": "B",
+        "credibility": "主流媒体",
+        "tags": [
+          "B",
+          "mustKnow",
+          "industry",
+          "world",
+          "policy"
+        ],
+        "industries": [
+          "generalPublic",
+          "financeInvestment",
+          "operationsGrowth",
+          "contentCreator"
+        ],
+        "section": "front",
+        "body": {
+          "background": "停火期间，双方将为受冲突影响地区的人道主义援助提供便利，保障人员及物资自由通行。近期，该国东部南基伍省多地武装冲突升级，政府军与“国家重建阵线”武装人员持续交火，造成大量民众流离失所，人道主义援助受到阻碍。据联合国人道主义事务协调厅24日发布的报告，南基伍省多地武装冲突已造成超过60万人流离失所。",
+          "keyProgress": "当年11月，双方在多哈签署框架协议，承诺通过对话建立互信，分阶段推进稳定进程，解决冲突根源。声明说，停火将于刚果（金）东部时间31日22时生效，为期一个月，经双方同意可延长。刚果（金）前总统卡比拉2026年10月宣布组建“国家重建阵线”，其领导层包括反政府武装“M23运动”多名高层成员。2025年1月以来，刚果（金）东部地区紧张局势急剧升级，“M23运动”在北基伍省、南基伍省等地不断发起攻势，冲突造成大量平民伤亡和流离失所。",
+          "whyItMatters": "“刚果政府与反政府联盟同意人道主义停火”如果继续发展，可能通过能源价格、航运、贸易、汇率或市场预期传导到国内。了解它的意义在于判断后续风险，而不只停留在事件本身。",
+          "userRelevance": "即使你不在事发地区，“刚果政府与反政府联盟同意人道主义停火”也可能通过能源价格、国际航运、贸易成本和市场预期间接影响国内生活与工作判断。",
+          "whatToWatch": "接下来要看“刚果政府与反政府联盟同意人道主义停火”是否出现新的官方信息、后续行动，以及它与中国出行、贸易或公共判断的关联是否扩大。"
+        },
+        "sourceLinks": [
+          {
+            "title": "新华网国际",
+            "url": "https://www.news.cn/world/20270101/62abdb3963684d6b91e7480931fc6b34/c.html",
+            "sourceId": "xinhua-world",
+            "publishedAt": "2027-01-01T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2027-01-02T09:47:07.214Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2027-01-02T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-mem-cn-1xg1am3",
+        "title": "国家防灾减灾救灾委员会办公室 应急管理部发布2027年1月全国自然灾害风险形势",
+        "oneLine": "风险提醒：近日，国家防灾减灾救灾委员会办公室、应急管理部会同自然资源部、水利部、农业农村部、中国气象局、国家能源局、国家林草局等部门召开会商会，对 2027年1月全国自然灾害风险形势进行会商研判。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "risk",
+          "industry",
+          "disaster",
+          "publicSafety",
+          "china"
+        ],
+        "industries": [
+          "generalPublic",
+          "localLife",
+          "operationsGrowth"
+        ],
+        "section": "risk",
+        "body": {
+          "background": "内蒙古东部和西北部、黑龙江、甘肃西部、新疆北部等地发生阶段性雪灾风险高。上海、江苏南部、浙江、安徽中南部、湖北东部、湖南大部、福建、江西、广东大部、广西东北部、贵州东部局部发生阶段性低温雨雪冰冻风险较高。预计 1月份，安徽南部、湖北西南部、湖南中部和西北部、广西北部、重庆东部、四川东南部、云南东北部、西藏东南部、甘肃中部、宁夏南部、青海东北部等部分地区发生地质灾害的风险较高。",
+          "keyProgress": "综合分析认为， 1月份，东北、西北和内蒙古等部分地区阶段性雪灾风险高，华东、华中、西南、华南等部分地区阶段性低温雨雪冰冻灾害风险较高；华东、中南、西南、西北等部分地区地质灾害风险较高；具体如下： 一是低温雨雪冰冻和雪灾风险。广东、四川、云南局地森林火险等级高；",
+          "whyItMatters": "“国家防灾减灾救灾委员会办公室 应急管理部发布2027年1月全国自然灾害风险形势”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
+          "userRelevance": "对于“国家防灾减灾救灾委员会办公室 应急管理部发布2027年1月全国自然灾害风险形势”，如果你所在地区出现同类预警，应优先确认当地通知、交通变化和避险要求；其他地区通常无需因此改变日常安排。",
+          "whatToWatch": "接下来要看“国家防灾减灾救灾委员会办公室 应急管理部发布2027年1月全国自然灾害风险形势”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
+        },
+        "sourceLinks": [
+          {
+            "title": "应急管理部",
+            "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202701/t20270101_744606.shtml",
+            "sourceId": "mem-cn",
+            "publishedAt": "2027-01-01T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2027-01-02T09:47:04.980Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2027-01-02T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-mem-cn-y13gfg",
+        "title": "国务院安委办、国家防减救灾办、应急管理部调度元旦假期安全防范工作",
+        "oneLine": "风险提醒：1月1日，国务院安委办、国家防减救灾办、应急管理部视频调度元旦假期安全防范工作，部署各地各有关部门抓实抓细安全防范责任措施，确保安全形势持续稳定，为人民群众欢度节日营造平安祥和的社会环境。",
+        "importance": "B",
+        "credibility": "官方来源",
+        "tags": [
+          "B",
+          "risk",
+          "industry",
+          "disaster",
+          "publicSafety",
+          "china"
+        ],
+        "industries": [
+          "generalPublic",
+          "localLife",
+          "operationsGrowth"
+        ],
+        "section": "risk",
+        "body": {
+          "background": "会议强调，要以高度的政治责任感做好安全防范工作，紧盯重点行业领域，精准研判风险，有针对性地对矿山、化工、消防、烟花爆竹、工贸、交通运输、建筑施工等重点行业领域开展排查整治，坚决防范遏制重特大事故发生。要盯紧看牢关键点位，强化人群密集场所安全管控，加强节庆装饰消防安全管理，压紧压实大型活动场所运营方和主办方的主体责任，聚焦消防安全、用电安全、人流管控等重点环节，全面开展隐患排查，确保问题提前整改和动态清零；利用各类平台渠道广泛开展节日安全科普宣传，引导公众自觉遵守安全管理规定，文明有序参与节庆活动。",
+          "keyProgress": "会议要求，要全力做好防灾减灾救灾各项工作，深入研判、科学防范超强厄尔尼诺事件致灾风险，加强低温雨雪冰冻、强对流天气等防范应对；全力防控森林草原火灾，及时发布火险形势预测信息，严格野外火源管控，预置装备、物资和力量，出现火情打早打小打了；深入细致做好受灾群众安置和基本生活保障，加快推进灾后重建，确保安全温暖过冬。要严格值班值守和信息报送，强化应急救援力量前置驻防，及时高效处置各类险情。",
+          "whyItMatters": "“国务院安委办、国家防减救灾办、应急管理部调度元旦假期安全防范工作”的直接价值是帮助你判断是否需要调整出行、居住或工作安排。影响地区、持续时间、预警等级和官方避险建议比事件热度更重要。",
+          "userRelevance": "对于“国务院安委办、国家防减救灾办、应急管理部调度元旦假期安全防范工作”，如果你所在地区出现同类预警，应优先确认当地通知、交通变化和避险要求；其他地区通常无需因此改变日常安排。",
+          "whatToWatch": "接下来要看“国务院安委办、国家防减救灾办、应急管理部调度元旦假期安全防范工作”的影响范围是否扩大、预警等级是否变化，以及是否出现与你所在城市相关的提醒。"
+        },
+        "sourceLinks": [
+          {
+            "title": "应急管理部",
+            "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202701/t20270101_744602.shtml",
+            "sourceId": "mem-cn",
+            "publishedAt": "2027-01-01T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2027-01-02T09:47:04.980Z",
+            "sourceMethod": "web",
+            "verificationStatus": "confirmed"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2027-01-02T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-1m9t69i",
+        "title": "2026年上海边检机关累计查验出入境人员超4395.7万人次 “邮轮游上海”拓展消费空间 2027-01-02 今日上海",
+        "oneLine": "政策变化：根据国家移民管理局的要求，自2027年1月1日零时起，全国口岸启用新一代出入境边防检查验讫章，停用旧版验讫章。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "local",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "localLife",
+          "generalPublic",
+          "operationsGrowth"
+        ],
+        "section": "local",
+        "body": {
+          "background": "其中，享受各类免签政策入境的外籍人员达501.3万人次，占入境外籍人员总量的近七成。记者 周昱帆 通讯员 曹乃文 2026年，上海口岸人员和货物跨境流动持续活跃，上海边检机关累计查验出入境人员超4395.7万人次，同比增长2.4%；查验出入境（港）交通运输工具29.8万架（艘）次。",
+          "keyProgress": "外籍人员来华热度持续攀升，过去一年，上海边检机关累计查验出入境外籍人员超1509万人次，同比增长19.5%。邮轮口岸成为上海入境旅游市场新的增长点。2026年6月和12月，上海先后迎来&ldquo;无目的地海上游&rdquo;试点航次，旅客既可以凭护照办理登轮，也可以通过申办一次性出入境通行证查验通行，为邮轮旅游市场拓展了新的消费空间。其中，出入境外籍人员达1340万人次，同比增长21%，外籍人员占比创口岸历史新高。",
+          "whyItMatters": "“2026年上海边检机关累计查验出入境人员超4395.7万人次 邮轮游上海拓展消费空间 202”可能改变个人办事、出行、公共服务或行业规则。提前确认适用范围和生效时间，可以减少信息滞后带来的判断偏差。",
+          "userRelevance": "作为中国居民，你需要留意“2026年上海边检机关累计查验出入境人员超4395.7万人次 邮轮游上海拓展消费空间 202”是否改变办事、出行或公共服务规则；如果你从事本地生活、运营增长，还应关注行业执行细则。",
+          "whatToWatch": "接下来要看“2026年上海边检机关累计查验出入境人员超4395.7万人次 邮轮游上海拓展消费空间 202”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "直辖市·上海本地公开信息",
+            "url": "https://www.shanghai.gov.cn/nw4411/20270102/a9ec1fab7c734189865807dce8aa1ca2.html",
+            "sourceId": "city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7",
+            "publishedAt": "2027-01-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2027-01-02T09:49:22.073Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [],
+        "generatedAt": "2027-01-02T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-j9iq8x",
+        "title": "长春大冬会火炬传递活动举行",
+        "oneLine": "政策变化：admin | 退出 用户中心 0 本报长春1月1日讯（记者 李莹）今天，以“逐梦冰雪 长驻青春”为主题的长春2027第33届世界大学生冬季运动会（长春大冬会）火炬传递活动，在长春、吉林两市举行。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "本次传递以火炬“吉翔”为载体，承载国际大体联“知识之火”的精神内核，立足大冬会青春特质与吉林冰雪产业发展根基，串联两市16个标志性点位，由120棒火炬手接力完成。8时30分，长春大冬会火炬传递启动仪式在吉林大学地质宫门前广场举行。8时45分，随着首棒火炬手武大靖迈步向前，这场跨越长吉双城的冰雪接力正式开跑。",
+          "keyProgress": "据了解，长春大冬会共选拔120棒火炬手，覆盖多元群体，饱含时代温度。其中，有赓续红色血脉、传承精神根脉的先辈后人。东北抗日先驱杨靖宇曾孙马铖明、赵一曼曾外孙女朱文娟、罗登贤孙子罗超等英烈家属接力前行，让革命薪火在新时代接续传递；王大珩外孙女王奇真、匡亚明孙子匡鹏举、饶斌孙女饶平、黄大年女儿黄潇等长春科教与实业发展奠基先辈的后人踏上赛道，延续科教兴城、实业报国的精神脉络；",
+          "whyItMatters": "“长春大冬会火炬传递活动举行”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“长春大冬会火炬传递活动举行”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“长春大冬会火炬传递活动举行”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561418.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2027-01-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2027-01-02T09:47:16.028Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561418.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561418.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561418.html"
+          }
+        ],
+        "generatedAt": "2027-01-02T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-1scmwpd",
+        "title": "加快构建新时代立德树人新格局",
+        "oneLine": "政策变化：全国教育工作会议将“深入落实立德树人根本任务”列为八项重大任务之首，《教育发展“十五五”规划》落实战略任务第一部分即“塑造立德树人新格局”，要求高质量实施新时代立德树人工程。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "铸魂，用党的创新理论筑牢育人根本 新时代新征程，学校育人环境、学生特点发生显著变化，迫切需要坚持守正创新推动思政课建设内涵式发展，强化高校党组织政治功能和组织功能。一组数据、一系列举措，聚焦重点：接续开展新时代高校党建示范创建和质量创优工作，创建培育示范高校47个、标杆院系487个、样板党支部4510个；教师党支部书记“双带头人”培育工程深入实施，5.9万名“双带头人”党支部书记围绕党建联建、科技赋能开展“强国行”专项行动；",
+          "keyProgress": "admin | 退出 用户中心 0 2026年“六一”前夕，习近平总书记给中共一大纪念馆、南湖革命纪念馆少先队红领巾讲解员回信，勉励孩子们“传承红色基因，增长知识本领，磨练意志品质，做党和人民的红孩子，在新征程上跑好历史接力赛”；教师节前夕，总书记勉励全国广大教师“落实立德树人根本任务，大力弘扬教育家精神”；年末，总书记对高校思想政治工作作出重要指示，强调实施新时代立德树人工程，努力培养合格的社会主义建设者和接班人。讲好新时代思政课，要求课程建设与时代同行、与发展同行、与青春同行—— 这一年，教育部开设“习近平总书记足迹”专题实践页面，组织师生到实践基地上好“行走的思政课”“场馆里的思政课”；",
+          "whyItMatters": "“加快构建新时代立德树人新格局”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“加快构建新时代立德树人新格局”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“加快构建新时代立德树人新格局”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561415.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2027-01-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2027-01-02T09:47:16.028Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561415.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561415.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561415.html"
+          }
+        ],
+        "generatedAt": "2027-01-02T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-l1uqcg",
+        "title": "20所试点校推进学科美育改革",
+        "oneLine": "政策变化：会议解读了《西城区学科美育教学改革工作推进方案》，明确西城区将以“首善之首，大美西城”为追求，发挥历史文化、红色文化、戏曲非遗和科技教育资源优势，推动学科美育走向常态课堂，形成全员、全学科、全过程美育格局，打造可复制、可推广的学科美育“西城范本”。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "admin | 退出 用户中心 0 本报讯（记者 施剑松）日前，北京市西城区学科美育教学改革工作推进会召开。2026年，西城区被确定为教育部学科美育教学改革试点单位。西城区教委随即成立工作组，制定改革方案、推选试点校、确定先行学科。",
+          "keyProgress": "西城区教委副主任芦乃静说，西城区将树立“大美育、全育人”理念，推动学科美育从“有形覆盖”转向“有效浸润”，赋能全区教育高质量发展。会上，西城区教委副主任陈海东宣布了西城区首批20所学科美育教学改革试点校名单；西城区教委体卫艺科科长毕正勇作解读；北京小学党委副书记、校长李明新作交流发言；",
+          "whyItMatters": "“20所试点校推进学科美育改革”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“20所试点校推进学科美育改革”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“20所试点校推进学科美育改革”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561428.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2027-01-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2027-01-02T09:47:16.028Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561428.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561428.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561428.html"
+          }
+        ],
+        "generatedAt": "2027-01-02T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-1d5xaz0",
+        "title": "着力推进教材体系建设高质量发展",
+        "oneLine": "政策变化：2026年11月，《教材管理条例（征求意见稿）》公开征求意见，推动长期分散在各领域、各学段的规范要求整合汇聚，以统一立法明晰各方权责、划定质量底线、健全退出与动态管理机制，把成熟治理经验上升为刚性制度安排，为体系化建设提供稳定法治依托。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "全国教材工作会议指出，新时代以来教材工作“取得历史性成就、发生格局性变化”，加快构建中国特色高质量教材体系是当前和今后一个时期的重点任务。持续深化习近平总书记地方重大实践与重要论述进课程教材，开展6场巡回指导活动，遴选培育39个地方和学校典型经验、47个课堂教学课例，设计11条实践研学线路。面向基础学科和关键核心技术领域，“101计划”持续拓展布局、推出高水平本科核心教材：公共卫生与预防医学等领域在2026年举行核心教材发布活动，多个学科持续把重大科研突破、前沿进展转化进教学内容；",
+          "keyProgress": "2026年9月召开的全国教材工作会议系统总结了教材建设的主要成就和基本经验，并对教材体系建设高质量发展提出更高要求。这一重要判断，充分肯定了新时代教材工作在思想引领、制度完善和体系建设上的深刻变化，极大增强了广大教材工作者的信心，也表明教材工作已从夯基垒台、立柱架梁转入更加注重质量提升的新阶段。面对多线重点任务交汇推进的现实格局，会议突出系统谋划，要求教材建设更好把握教育的政治属性、人民属性、战略属性，紧紧围绕立德树人根本任务，加快构建中国特色高质量教材体系。深入推进大中小学思政课教材一体化改革创新，加快编写修订习近平总书记分领域思想概论教材，及时推进习近平党建思想和党的二十届五中全会精神进大中小学教材。",
+          "whyItMatters": "“着力推进教材体系建设高质量发展”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“着力推进教材体系建设高质量发展”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“着力推进教材体系建设高质量发展”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561417.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2027-01-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2027-01-02T09:47:16.028Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561417.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561417.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561417.html"
+          }
+        ],
+        "generatedAt": "2027-01-02T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-1r4d83k",
+        "title": "六方面发力，抢抓春招等关键窗口期！",
+        "oneLine": "最新进展：六方面发力，抢抓春招等关键窗口期。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "据了解，在开展2026届高校毕业生就业工作过程中，北京各高校探索形成了一批务实管用的做法。北京部署2027届高校毕业生就业工作，着力抓好六方面工作。强化“投资于人”导向，推动资源投入向人才培养倾斜，充分发挥中小微企业和服务业吸纳就业的重要作用，加大就业政策宣传力度。",
+          "keyProgress": "要打破传统校园边界，重构“大学校”育人空间，深入实施“双千”计划，校企共建“微专业”，健全就业形势研判和数据核查机制。北京信息科技大学书记校长常态化召开“招生—培养—就业”工作会，推动人才供给与社会需求精准适配等。多办“小而精、专而优”的专场，落实“备会制度”，引导毕业生投身新职业，培育更多“超级个体”，支持创业带动就业。推进就业公共服务进校园，深化校地供需对接，创新人工智能赋能就业，建强教研阵地，做实生涯教育，扩大全国大学生职业规划大赛参与覆盖面。",
+          "whyItMatters": "“六方面发力，抢抓春招等关键窗口期”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“六方面发力，抢抓春招等关键窗口期”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“六方面发力，抢抓春招等关键窗口期”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561419.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2027-01-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2027-01-02T09:47:16.028Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561419.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561419.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561419.html"
+          }
+        ],
+        "generatedAt": "2027-01-02T02:00:00.000Z"
+      },
+      {
+        "id": "draft-real-jyb-education-1fx7stb",
+        "title": "干部成“能手” 共富有“帮手”",
+        "oneLine": "最新进展：干部成“能手” 共富有“帮手”。",
+        "importance": "B",
+        "credibility": "待确认",
+        "tags": [
+          "B",
+          "industry",
+          "education",
+          "policy",
+          "china"
+        ],
+        "industries": [
+          "teacher",
+          "educationResearch",
+          "generalPublic"
+        ],
+        "section": "industry",
+        "body": {
+          "background": "围绕当地主导产业苔藓微景观制作，针对产品单一、量少、质劣等问题，先后两期组织89名镇村干部、村民开展苔藓艺术创新应用及赏析、园林植物造景设计等课程培训。培训结束后一个月、半年、一年3个节点，学院配合市委组织部组织开展技能项目落地演练，建立干部“一人一档”技能档案，乡村干部“学了什么、干了什么、干成什么”一目了然。“金叶子”技能团导师吴丽芳正带着干部、茶农打磨“荒野茶”加工技艺。",
+          "keyProgress": "在丽水职业技术学院党委书记周一红看来，干部技能学院不是办几期培训班，而是要补齐山区干部“懂行政也要懂产业、懂业务还要懂市场”的能力短板。刚参加丽水“农三师”乡村振兴实训营的青田县冯源村书记陈吾军告诉记者，“青田稻鱼共生”传统农耕模式已传承1300多年，学习新课程后，又学到了种质保护、产业链延伸及农遗文化推广等内容，上课采取“理论+研讨+现场教学”模式，既实用又增长了知识。师资分高层专家、专业教师、一线实操能手3类，并大量吸纳优秀乡镇书记、村支书等一线人员作为指导师，“昨天还在田埂上直播，今天就可能登台开讲”。有了这些基础资源，基层干部的学习不仅接上了市场，更接了“地气”。",
+          "whyItMatters": "“干部成能手 共富有帮手”可能影响学校治理、教师工作、课程安排或学生发展。教育从业者可以据此提前关注具体对象、地方执行方式和工作要求。",
+          "userRelevance": "如果你从事教师、教育研究或学校管理，可以重点关注“干部成能手 共富有帮手”的具体对象、执行方式和地方落地节奏；其他用户可把它作为教育环境背景了解。",
+          "whatToWatch": "接下来要看“干部成能手 共富有帮手”是否补充执行细则、地方落地安排、时间节点或适用人群说明。"
+        },
+        "sourceLinks": [
+          {
+            "title": "中国教育新闻网",
+            "url": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561420.html",
+            "sourceId": "jyb-education",
+            "publishedAt": "2027-01-02T00:00:00+08:00",
+            "language": "zh",
+            "originalLanguage": "zh",
+            "translationStatus": "not-needed",
+            "fetchedAt": "2027-01-02T09:47:16.028Z",
+            "sourceMethod": "web",
+            "verificationStatus": "pending"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyouceshangbuAd/202208/W020240805447891565944.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561420.html"
+          },
+          {
+            "url": "http://www.jyb.cn/rmtxwwyyq/xilanyoucezhongjianAd/202206/W020240805449508966760.jpg",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561420.html"
+          },
+          {
+            "url": "http://www.jyb.cn/images/2018gongan.png",
+            "sourceUrl": "http://www.jyb.cn/rmtzgjyb/202701/t20270102_2111561420.html"
+          }
+        ],
+        "generatedAt": "2027-01-02T02:00:00.000Z"
+      }
+    ],
+    "estimatedReadMinutes": 23,
+    "pageCount": 3,
+    "topCardId": "draft-real-xinhua-world-15fma1o",
+    "generatedAt": "2027-01-02T02:00:00.000Z",
+    "pushSlots": [
+      "08:30",
+      "12:30",
+      "21:30"
+    ],
+    "edition": "morning",
+    "editionLabel": "晨报",
+    "coverageWindow": {
+      "start": "2027-01-01T00:00:00+08:00",
+      "end": "2027-01-02T10:00:00+08:00"
+    },
+    "editionCardIds": [
+      "draft-real-xinhua-world-15fma1o",
+      "draft-real-xinhua-world-lxecn5",
+      "draft-real-xinhua-world-13xhwlo",
+      "draft-real-xinhua-world-1f3zbqo",
+      "draft-real-xinhua-world-1liporh",
+      "draft-real-xinhua-world-1j8qo1z",
+      "draft-real-mem-cn-1xg1am3",
+      "draft-real-mem-cn-y13gfg",
+      "draft-real-city-news-rss:%E4%B8%AD%E5%9B%BD-%E4%B8%8A%E6%B5%B7-1m9t69i",
+      "draft-real-jyb-education-j9iq8x",
+      "draft-real-jyb-education-1scmwpd",
+      "draft-real-jyb-education-l1uqcg",
+      "draft-real-jyb-education-1d5xaz0",
+      "draft-real-jyb-education-1r4d83k",
+      "draft-real-jyb-education-1fx7stb"
+    ],
+    "carriedCardIds": []
+  }
+}
